@@ -19,4 +19,7 @@ MAX_RETRIES = 1  # how many times the Critic may send work back
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "mock").strip().lower()
 LLM_MODEL = os.getenv("LLM_MODEL", "").strip()
+# Used when the main provider fails: a local Qwen model through Ollama. Set to "none" to turn it off.
+LLM_FALLBACK = os.getenv("LLM_FALLBACK", "ollama").strip().lower()
+LLM_FALLBACK_MODEL = os.getenv("LLM_FALLBACK_MODEL", "").strip()
 LLM_TIMEOUT = float(os.getenv("LLM_TIMEOUT", "45"))
