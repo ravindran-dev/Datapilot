@@ -12,9 +12,13 @@ show the local fallback, ask one question beforehand so Qwen is already loaded.
 | 2:10 | Ask *Which region grew fastest?* | "The Planner picked the trend tool; pandas computed the growth." |
 | 2:40 | Ask *What about East?* | "Memory: SQLite holds the previous plan, so the follow-up is understood." |
 | 3:10 | Open **Agent trace** | "Each agent, its tool, the arguments and the time taken." |
+| 3:30 | Open **How was this computed?** under the answer | "The exact pandas steps. You can check any number yourself." |
+| 3:40 | Click the **revenue** column, then **Clean data** | "Explore without the AI, and clean into a copy; the original is never changed." |
 | 3:50 | **Report**, then **Export PDF** | "The same verified content as a report." |
 | 4:20 | **New file**, drop a non-CSV file renamed to `.csv` | "Bad input gives a clear message, not a crash." |
 | 4:40 | Summarise | "Typed tools, no code execution, a Critic that checks numbers, and it still works offline." |
+
+**If time is short,** skip the bad-file step.
 
 # 15 likely viva questions
 

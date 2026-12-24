@@ -14,10 +14,15 @@ from pydantic import BaseModel, Field
 from .. import config
 from ..agents.graph import run
 from ..agents.rules import suggestions
+from ..agents.visualizer import chart_for
 from ..llm import client
 from ..memory import store
 from ..report import pdf
+from ..tools.analysis import ToolError, pretty, run_tool
+from ..tools.clean import clean, to_safe_csv
+from ..tools.explain import to_pandas
 from ..tools.loader import DataFileError, load_path, parse_bytes
+from ..tools.profile import profile_dataset
 
 router = APIRouter(prefix="/api")
 log = logging.getLogger("datapilot")
@@ -108,6 +113,62 @@ def get(sid: str):
             "suggestions": suggestions(s["profile"]) if s["profile"] else []}
 
 
+# ---------- explore and clean (no AI model involved) ----------
+
+class CleanBody(BaseModel):
+    remove_duplicates: bool = True
+    fill_missing: bool = False
+
+
+@router.get("/sessions/{sid}/column")
+def column(sid: str, name: str):
+    s = session_or_404(sid)
+    df = load_path(s["path"])
+    if name not in df.columns:
+        raise HTTPException(404, "There is no such column.")
+    info = next(c for c in profile_dataset(df)["columns"] if c["name"] == name)
+    kind = info["kind"]
+    if kind == "numeric":
+        call = ("distribution", {"column": name})
+    elif kind == "datetime":
+        span = (df[name].max() - df[name].min()).days
+        call = ("trend", {"date": name, "freq": "month" if span > 90 else "day"})
+    else:
+        call = ("top_n", {"metric": name, "group": name, "agg": "count", "n": 12})
+    chart, note = None, ""
+    try:
+        result = run_tool(df, *call)
+        chart = chart_for({**result, "id": "r0", "code": to_pandas(df, result["tool"], result["args"])})
+        if chart and kind not in ("numeric", "datetime"):
+            chart |= {"title": f"Most common values of {pretty(name)}", "y_name": "rows",
+                      "series": [{"name": "rows", "data": chart["series"][0]["data"]}]}
+    except ToolError as exc:
+        note = str(exc)
+    return {"info": info, "chart": chart, "note": note}
+
+
+@router.post("/sessions/{sid}/clean")
+def clean_data(sid: str, body: CleanBody):
+    s = session_or_404(sid)
+    df, done = clean(load_path(s["path"]), body.remove_duplicates, body.fill_missing)
+    if not done:
+        raise HTTPException(400, "There is nothing to clean with these options.")
+    stem = Path(s["name"]).stem.removesuffix(" (cleaned)")
+    try:
+        new = new_session(f"{stem} (cleaned).csv", df.to_csv(index=False).encode())
+    except DataFileError as exc:
+        raise HTTPException(400, str(exc)) from exc
+    return new | {"changes": done}
+
+
+@router.get("/sessions/{sid}/data.csv")
+def download_data(sid: str):
+    s = session_or_404(sid)
+    stem = re.sub(r"[^A-Za-z0-9_-]", "_", Path(s["name"]).stem)[:60] or "data"
+    return Response(to_safe_csv(load_path(s["path"])), media_type="text/csv",
+                    headers={"Content-Disposition": f'attachment; filename="{stem}.csv"'})
+
+
 # ---------- agents ----------
 
 def sse(events) -> StreamingResponse:
@@ -172,7 +233,7 @@ def chat(sid: str, body: ChatBody):
     def save(final, trace):
         store.add_message(sid, "user", question)
         store.add_message(sid, "assistant", final["text"],
-                          {k: final[k] for k in ("charts", "steps", "answered", "tables", "notes")} | {"trace": trace})
+                          {k: final[k] for k in ("charts", "steps", "answered", "tables", "notes", "code")} | {"trace": trace})
 
     state = {"mode": "question", "path": s["path"], "question": question, "history": history, "last_steps": last}
     if s["profile"]:  # memory: no need to profile again

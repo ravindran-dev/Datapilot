@@ -137,7 +137,7 @@ export default function Workspace({ id, status }: { id: string; status: Status |
 
       <div className="grid min-h-0 flex-1 xl:grid-cols-[280px_minmax(0,1fr)_370px]">
         <aside className={cn("scroll min-h-0 overflow-y-auto p-4 xl:border-r xl:border-line", column("data"))} aria-label="Dataset">
-          {session ? <DatasetPanel name={session.name} profile={profile} preview={session.preview} /> : <Skeleton className="h-80" />}
+          {session ? <DatasetPanel id={id} name={session.name} profile={profile} preview={session.preview} /> : <Skeleton className="h-80" />}
         </aside>
 
         <main className={cn("scroll min-h-0 overflow-y-auto p-4 sm:p-5", column("dashboard"))}>

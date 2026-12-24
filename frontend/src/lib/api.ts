@@ -1,4 +1,4 @@
-import type { Sample, Session, Status, StreamEvent } from "./types";
+import type { ColumnDetail, Sample, Session, Status, StreamEvent } from "./types";
 
 export class ApiError extends Error {
   constructor(message: string, public status = 0) { super(message); }
@@ -32,6 +32,9 @@ export const api = {
     return get<{ id: string }>("/api/sessions", { method: "POST", body: form });
   },
   session: (id: string) => get<Session>(`/api/sessions/${id}`),
+  column: (id: string, name: string) => get<ColumnDetail>(`/api/sessions/${id}/column?name=${encodeURIComponent(name)}`),
+  clean: (id: string, options: { remove_duplicates: boolean; fill_missing: boolean }) =>
+    get<{ id: string; changes: string[] }>(`/api/sessions/${id}/clean`, json(options)),
   report: (id: string, images: Record<string, string>) => send(`/api/sessions/${id}/report`, json({ images })).then((r) => r.blob()),
 };
 

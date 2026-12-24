@@ -1,7 +1,7 @@
 # Phase 4: Test report
 
 ## Automated tests
-`python run.py test`: **71 tests passed** on Linux (Python 3.13), 24 December 2026.
+`python run.py test`: **90 tests passed** on Linux (Python 3.13), 24 December 2026.
 
 | Area | What is checked |
 |---|---|
@@ -9,6 +9,7 @@
 | Files | semicolon CSV, Excel, day-first dates, empty, binary, wrong type, ragged rows |
 | Agents | all samples end to end, rule planner choices, follow-ups, declining unrelated questions |
 | Critic and LLM | wrong numbers and names, retry, fallback order, bad replies, using a scripted fake model |
+| Extra features | shown pandas code gives the same numbers as the tools, cleaning, CSV safety |
 | API | upload to PDF, friendly errors, safe file names, markup in data, foreign host names |
 
 ## Interface checks

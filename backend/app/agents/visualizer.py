@@ -21,7 +21,7 @@ def chart_for(r: dict) -> dict | None:
     rows, tool, args = r["rows"], r["tool"], r["args"]
     if not rows or tool in ("aggregate", "describe"):
         return None  # a single number or a table needs no chart
-    spec: dict = {"id": f"c{r['id'][1:]}", "result_id": r["id"], "title": r["title"], "notes": list(r["notes"]),
+    spec: dict = {"id": f"c{r['id'][1:]}", "result_id": r["id"], "title": r["title"], "notes": list(r["notes"]), "code": r.get("code", ""),
                   "table": {"columns": r["columns"], "rows": rows[:200]}}
     measure = pretty(args.get("metric") or "rows")
 

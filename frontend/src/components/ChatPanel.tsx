@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowUp, Loader2 } from "lucide-react";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Message } from "@/lib/types";
-import { DataTable, ErrorBox } from "./bits";
+import { Code, DataTable, ErrorBox } from "./bits";
 import ChartCard from "./ChartCard";
 import { Button } from "./ui/button";
 
@@ -40,6 +40,12 @@ export default function ChatPanel({ messages, pending, error, onRetry, onAsk, su
             <p className={`${bubble} w-fit bg-raised`}>{m.content}</p>
             {m.tables?.map((t) => <DataTable key={t.title} columns={t.columns} rows={t.rows} />)}
             {m.charts?.map((c) => <ChartCard key={c.id} chart={c} compact />)}
+            {!!m.code?.length && (
+              <details className="text-xs">
+                <summary className="w-fit rounded text-muted hover:text-text">How was this computed?</summary>
+                <div className="mt-2 space-y-2">{m.code.map((c, j) => <Code key={j} code={c.code} title={c.title} />)}</div>
+              </details>
+            )}
           </motion.div>
         ))}
         {pending && (

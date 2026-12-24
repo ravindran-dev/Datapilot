@@ -15,8 +15,15 @@ See the [proposal](01-proposal.md), [literature review](02-literature-review.md)
   verification, one retry, reporting, session memory and PDF export.
 - A React dashboard with KPI cards, interactive charts, an agent trace and a report preview.
 - Fallback from Gemini to a local Qwen model to built-in rules.
+- "How was this computed?" (the pandas code behind each result, verified by tests), a column explorer,
+  and data cleaning into a new copy with CSV download.
 
 ## Screenshots
+### How was this computed?
+![Pandas code](screenshots/13-explain.png)
+### Column explorer and cleaning
+![Column explorer](screenshots/14-column.png)
+![Clean data](screenshots/15-clean.png)
 ### Upload
 ![Landing page](screenshots/01-landing.png)
 ### Dashboard

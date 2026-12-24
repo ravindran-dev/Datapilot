@@ -20,6 +20,7 @@ def reporter(state: State):
         reason = state["errors"][0].split(": ", 1)[-1] if state.get("errors") else ""
         text = plan["reply"] or f"I couldn't work that out from this dataset. {reason} Try rephrasing the question.".replace("  ", " ")
     final = {"text": text, "insights": insights, "charts": state.get("charts", []), "steps": plan["steps"],
+             "code": [{"title": r["title"], "code": r.get("code", "")} for r in results],
              "notes": list(dict.fromkeys(n for r in results for n in r["notes"])),
              "tables": [{"title": r["title"], "columns": r["columns"], "rows": r["rows"][:25]} for r in results
                         if r["tool"] == "describe"],

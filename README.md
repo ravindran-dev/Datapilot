@@ -6,6 +6,14 @@ pandas.
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
 
+## Features
+- Upload CSV or Excel, or pick a sample; six agents analyse it with a live trace.
+- KPI cards, interactive charts (change type, expand, PNG, data table) and insight cards.
+- Chat with follow-ups, and a PDF report.
+- **How was this computed?** shows the pandas code behind a chart or answer. Tests run that code and compare.
+- **Column explorer:** click a column for its statistics and chart, without the AI model.
+- **Clean data:** remove duplicates or fill gaps into a new copy, then download it as CSV.
+
 ## You need
 - Python 3.11 or newer
 - Node.js 20.19 or newer (only to build the interface)
@@ -32,6 +40,9 @@ Order of use: **Gemini**, then **local Qwen** if Gemini fails, then **built-in r
 skipped for a minute. Set `LLM_PROVIDER=mock` to use no model at all. Never commit `.env`.
 
 With the local fallback, run `ollama pull qwen3.5:4b` once. Its first answer can be slow while it loads.
+
+**Free-tier limits:** Gemini's free daily limits differ a lot between models and can be as low as 20 requests.
+Check yours at <https://aistudio.google.com/rate-limit> before a demo.
 
 ## Sample data
 `samples/` holds three **synthetic** datasets made by `samples/generate.py` with fixed seeds.

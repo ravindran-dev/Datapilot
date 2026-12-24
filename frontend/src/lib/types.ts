@@ -13,7 +13,7 @@ export interface Chart {
   id: string; result_id: string; title: string; type: ChartType; options: ChartType[]; notes: string[];
   table: { columns: string[]; rows: Row[] };
   categories?: string[]; series?: { name: string; data: (number | null)[] }[];
-  x_name?: string; y_name?: string; points?: number[][] | number[]; cells?: number[][]; box?: number[];
+  x_name?: string; y_name?: string; code?: string; points?: number[][] | number[]; cells?: number[][]; box?: number[];
 }
 export interface Insight { result_id: string; title: string; text: string }
 export interface Table { title: string; columns: string[]; rows: Row[] }
@@ -32,11 +32,14 @@ export type StreamEvent =
   | { type: "done" }
   | { type: "error"; message: string };
 export interface Message {
-  role: "user" | "assistant"; content: string; charts?: Chart[]; tables?: Table[]; notes?: string[]; trace?: TraceEvent[];
+  role: "user" | "assistant"; content: string; code?: { title: string; code: string }[]; charts?: Chart[]; tables?: Table[]; notes?: string[]; trace?: TraceEvent[];
 }
 export interface Session {
   id: string; name: string; profile: Profile | null; kpis: Kpi[] | null; overview: Result | null;
   trace: TraceEvent[]; messages: Message[]; preview: { columns: string[]; rows: (string | null)[][] }; suggestions: string[];
+}
+export interface ColumnDetail {
+  info: Column & { stats?: Record<string, string | number> }; chart: Chart | null; note: string;
 }
 export interface Status { mode: "llm" | "offline"; provider: string; model: string; fallback: string | null; note: string | null }
 export interface Sample { key: string; name: string; description: string; rows: number }

@@ -4,6 +4,7 @@ import time
 
 from ..llm.client import LLMError, get_llm
 from ..tools.analysis import ToolError, run_tool
+from ..tools.explain import to_pandas
 from ..tools.loader import load_path
 from .prompts import ANALYST, results_text
 from .state import Draft, State
@@ -27,6 +28,7 @@ def run_steps(state: State) -> tuple[list[dict], list[str]]:
         try:
             out = run_tool(df, step["tool"], step["args"])
             out["id"] = f"r{len(results) + 1}"
+            out["code"] = to_pandas(df, out["tool"], out["args"])
             results.append(out)
             note, ok = out["title"], True
         except ToolError as exc:

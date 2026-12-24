@@ -63,3 +63,12 @@ export function DataTable({ columns, rows, className }: { columns: string[]; row
     </div>
   );
 }
+
+export function Code({ code, title }: { code: string; title?: string }) {
+  return (
+    <div>
+      {title && <p className="mb-1 text-[11px] text-muted">{title}</p>}
+      <pre tabIndex={0} className="num scroll overflow-auto rounded-lg border border-line bg-raised p-3 text-[11px] leading-relaxed"><code>{code}</code></pre>
+    </div>
+  );
+}
