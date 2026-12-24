@@ -10,6 +10,7 @@ default a local Qwen model in Ollama), then the built-in rules.
 import json
 import os
 import re
+import threading
 import time
 from typing import Callable, TypeVar
 
@@ -30,6 +31,11 @@ class LLMError(RuntimeError):
 
 COOLDOWN_SECONDS = 60
 _failed_at: dict[str, float] = {}  # provider -> when it last failed
+_warming: set[str] = set()
+
+
+def ollama_url() -> str:
+    return os.getenv("OLLAMA_URL", "http://localhost:11434")
 
 
 class LLM:
@@ -49,9 +55,36 @@ class LLM:
             return ("https://api.groq.com/openai/v1/chat/completions", {"Authorization": f"Bearer {self._key}"},
                     {"model": self.model, "messages": messages, "temperature": 0.1,
                      "response_format": {"type": "json_object"}})
-        return (os.getenv("OLLAMA_URL", "http://localhost:11434") + "/api/chat", {},
-                {"model": self.model, "messages": messages, "format": "json", "stream": False, "think": False,
+        return (ollama_url() + "/api/chat", {},
+                {"model": self.model, "messages": messages, "format": "json", "stream": False, "think": False, "keep_alive": "30m",
                  "options": {"temperature": 0.1, "num_ctx": 8192}})
+
+    def loaded(self) -> bool:
+        """Can it answer quickly? A local model that is not in memory yet can take minutes to load."""
+        if self.provider != "ollama":
+            return True
+        try:
+            running = httpx.get(ollama_url() + "/api/ps", timeout=3).json().get("models", [])
+        except (httpx.HTTPError, ValueError):
+            return True  # let the real request report what is wrong
+        return any(m.get("name") == self.model for m in running)
+
+    def warm_up(self) -> None:
+        """Load a local model in the background so that the next request can use it."""
+        if self.model in _warming:
+            return
+        _warming.add(self.model)
+
+        def load():
+            try:  # a request with no prompt only loads the model
+                httpx.post(ollama_url() + "/api/generate", json={"model": self.model, "keep_alive": "30m",
+                                                                 "options": {"num_ctx": 8192}}, timeout=600)
+            except httpx.HTTPError:
+                pass
+            finally:
+                _warming.discard(self.model)
+
+        threading.Thread(target=load, daemon=True).start()
 
     def _thinking(self) -> dict:
         """Gemini 3 and newer think deeply by default. Our tasks are short, so ask for less and answer sooner."""
@@ -115,6 +148,13 @@ class FallbackLLM:
         ready = [m for m in self.models if now - _failed_at.get(m.provider, -COOLDOWN_SECONDS) >= COOLDOWN_SECONDS]
         errors = []
         for i, llm in enumerate(ready or self.models[-1:]):
+            # As a backup, a local model must not make the user wait for it to load.
+            if llm is not self.models[0] and not llm.loaded():
+                llm.warm_up()
+                errors.append(f"{llm.model} is still loading")
+                if notify and i + 1 >= len(ready) and len(errors) == 1:
+                    notify(f"{llm.model} is still loading")
+                continue
             try:
                 reply = llm.complete_json(system, user, schema)
             except LLMError as exc:

@@ -103,6 +103,14 @@ class FakeLLM(LLM):
         super().__init__("fake", "fake-model")
         self.replies, self.prompts = list(replies), []
 
+    is_loaded, warmed = True, False
+
+    def loaded(self):
+        return self.is_loaded
+
+    def warm_up(self):
+        self.warmed = True
+
     def complete_text(self, system, user):
         self.prompts.append(user)
         reply = self.replies.pop(0)
@@ -245,3 +253,14 @@ def test_counting_coolest_and_units():
     assert coolest["text"].startswith("Bengaluru")
     rain, _ = ask("Which city gets the most rain?", path)
     assert "(mm) (mm)" not in rain["text"] and "°c" not in coolest["text"]
+
+
+def test_an_unloaded_backup_model_does_not_block(monkeypatch, no_cooldown):
+    gemini = fake_named("gemini", LLMError("gemini returned error 503"))
+    qwen = fake_named("ollama")
+    qwen.is_loaded = False
+    for module in (planner_module, analyst_module):
+        monkeypatch.setattr(module, "get_llm", lambda: FallbackLLM([gemini, qwen]))
+    final, events = ask("How many units were sold?")
+    assert final["answered"] and "Total units" in final["text"]  # the rules answered at once
+    assert qwen.warmed and not qwen.prompts

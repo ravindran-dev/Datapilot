@@ -37,9 +37,10 @@ LLM_FALLBACK=ollama
 ```
 
 Order of use: **Gemini**, then **local Qwen** if Gemini fails, then **built-in rules**. A failed model is
-skipped for a minute. Set `LLM_PROVIDER=mock` to use no model at all. Never commit `.env`.
+skipped for a minute. If Qwen is not in memory yet, the rules answer at once while it loads for next time. Set `LLM_PROVIDER=mock` to use no model at all. Never commit `.env`.
 
-With the local fallback, run `ollama pull qwen3.5:4b` once. Its first answer can be slow while it loads.
+With the local fallback, run `ollama pull qwen3.5:4b` once. Loading it took about 2.5 minutes on the
+development laptop (model stored on a USB drive).
 
 **Free-tier limits:** Gemini's free daily limits differ a lot between models and can be as low as 20 requests.
 Check yours at <https://aistudio.google.com/rate-limit> before a demo.

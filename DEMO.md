@@ -1,7 +1,8 @@
 # Five-minute demo
 
-**Before you start:** run `python run.py`, open the page once, and check the badge at the top. If you will
-show the local fallback, ask one question beforehand so Qwen is already loaded.
+**Before you start:** run `python run.py`, open the page once, and check the badge at the top. To have the
+Qwen backup ready, run `ollama run qwen3.5:4b --keepalive 60m ""` a few minutes before. Without that, the
+built-in rules answer if Gemini fails.
 
 | Time | Do | Say |
 |---|---|---|
