@@ -193,3 +193,11 @@ def test_chain_follows_the_settings(monkeypatch):
     assert client.status()["model"] == "qwen3.5:4b" and "not set" in client.status()["note"]
     monkeypatch.setattr(config, "LLM_FALLBACK", "none")
     assert client.get_llm() is None and client.status()["mode"] == "offline"
+
+
+def test_readable_names_and_no_month_to_month_growth_claims():
+    events = list(run({"mode": "overview", "path": str(SAMPLES_DIR / "student_marks.csv")}))
+    text = json.dumps(events)
+    assert "average average" not in text.lower() and "Top 2" not in text
+    final, _ = ask("revenue trend by month")
+    assert "peaked in" in final["text"] and "grew" not in final["text"]

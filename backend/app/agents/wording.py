@@ -67,11 +67,16 @@ def explain(r: dict) -> tuple[str, str]:
             text = f"{f['fastest_label']} grew fastest" if f["fastest_growth_pct"] > 0 else f"No group grew; {f['fastest_label']} fell least"
             text += f": its {name.lower()} {change(f['fastest_growth_pct'])} {span}. {f['slowest_label']} was slowest; it {change(f['slowest_growth_pct'])}."
             return f"{f['fastest_label']} grew fastest" if f["fastest_growth_pct"] > 0 else f"{f['fastest_label']} fell least", text
+        peak = f"It peaked in {f.get('peak_period')} at {fmt(f.get('peak_value'))} and was lowest in " \
+               f"{f.get('low_period')} at {fmt(f.get('low_value'))}."
+        if a.get("freq", "month") != "year" and f["periods"] > 2:
+            # Comparing one month with another is not "growth", so describe the high and low points.
+            return f"{name} peaked in {f.get('peak_period')}", f"{name}{where} {span}: " + peak[0].lower() + peak[1:]
         text = ""
         if g:
             only = next(iter(g.values()))
             text = f"{name}{where} {change(only['growth_pct'])} {span}, from {fmt(only['first'])} to {fmt(only['last'])}. "
-        text += f"It peaked in {f.get('peak_period')} at {fmt(f.get('peak_value'))} and was lowest in {f.get('low_period')} at {fmt(f.get('low_value'))}."
+        text += peak
         return f"{name} peaked in {f.get('peak_period')}", text
     if tool == "outliers":
         col = pretty(r["column"])

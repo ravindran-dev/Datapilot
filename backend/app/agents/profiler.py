@@ -5,6 +5,7 @@ from ..tools.profile import default_agg, profile_dataset
 from .rules import primary_metrics
 from .state import State
 from .trace import emit, traced
+from .wording import fmt
 
 
 def build_kpis(df, profile: dict) -> list[dict]:
@@ -14,10 +15,8 @@ def build_kpis(df, profile: dict) -> list[dict]:
         agg = default_agg(metric)
         r = run_tool(df, "aggregate", {"metric": metric, "agg": agg})
         stats = next(c["stats"] for c in profile["columns"] if c["name"] == metric)
-        hint = f"Average {stats['mean']:,} per row" if agg == "sum" else f"Range {stats['min']:,} to {stats['max']:,}"
-        name = label(metric, agg)
-        kpis.append({"label": "Average " + name[len("Average average "):] if name.startswith("Average average ") else name,
-                     "value": r["facts"]["value"], "hint": hint})
+        hint = f"Average {fmt(stats['mean'])} per row" if agg == "sum" else f"Range {fmt(stats['min'])} to {fmt(stats['max'])}"
+        kpis.append({"label": label(metric, agg), "value": r["facts"]["value"], "hint": hint})
     return kpis
 
 

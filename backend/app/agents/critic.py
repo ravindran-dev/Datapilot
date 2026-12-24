@@ -94,6 +94,7 @@ def critic(state: State):
     if problems and attempt < MAX_RETRIES:
         return {"problems": problems, "retry_target": "analyst", "attempt": attempt + 1}, \
             "Sent back to the Analyst: " + "; ".join(problems[:3]), inputs
-    summary = f"Replaced {len(rejected)} unverified claim{'s' if len(rejected) != 1 else ''} with computed wording" if rejected \
-        else f"All {inputs['claims']} claims and {len(charts)} charts match the computed numbers"
+    count = lambda n, word: f"{n} {word}{'' if n == 1 else 's'}"  # noqa: E731
+    summary = f"Replaced {count(len(rejected), 'unverified claim')} with computed wording" if rejected \
+        else f"Checked {count(inputs['claims'], 'claim')} and {count(len(charts), 'chart')}: all match the computed numbers"
     return {"rejected": rejected, "charts": charts, "problems": [], "retry_target": ""}, summary, inputs

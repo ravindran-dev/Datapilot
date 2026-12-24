@@ -5,7 +5,7 @@ typed tool calls the LLM would. It is also the safety net when the LLM fails.
 """
 import re
 
-from ..tools.analysis import MONTHS, pretty
+from ..tools.analysis import MONTHS, label, pretty
 from ..tools.profile import by_kind, default_agg, tokens
 
 AGG_WORDS = {"total": "sum", "sum": "sum", "overall": "sum", "average": "mean", "avg": "mean", "mean": "mean",
@@ -64,7 +64,9 @@ def overview_plan(profile: dict) -> tuple[list[dict], str]:
         steps.append({"tool": "trend", "args": {"date": dates[0], **measure, "freq": "year", "group": groups[0]}})
     if len(groups) > 1 and main:
         widest = max(groups[1:], key=lambda g: next(c["unique"] for c in profile["columns"] if c["name"] == g))
-        steps.append({"tool": "top_n", "args": {"metric": main, "agg": default_agg(main), "group": widest, "n": 5}})
+        size = next(c["unique"] for c in profile["columns"] if c["name"] == widest)
+        args = {"metric": main, "agg": default_agg(main), "group": widest}
+        steps.append({"tool": "top_n", "args": {**args, "n": 5}} if size > 5 else {"tool": "group_by", "args": args})
     if len(metrics) > 1:
         steps.append({"tool": "correlation", "args": {}})
     if main:
@@ -300,8 +302,8 @@ def suggestions(profile: dict) -> list[str]:
     dates = [c["name"] for c in by_kind(profile, "datetime")]
     out = []
     if metrics:
-        main, word = pretty(metrics[0]), {"sum": "total", "mean": "average"}[default_agg(metrics[0])]
-        measure = main if main.startswith("average") else f"{word} {main}"
+        main = pretty(metrics[0])
+        measure = label(metrics[0], default_agg(metrics[0])).lower()
         if groups:
             out.append(f"Which {pretty(groups[0])} has the highest {measure}?")
             if dates and span_days(profile, dates[0]) >= 700:

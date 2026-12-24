@@ -134,8 +134,9 @@ def stream_run(sid: str, state: dict, save) -> StreamingResponse:
                     store.update_session(sid, profile=event["profile"], kpis=event["kpis"])
                 if event["type"] == "final":
                     final = {k: v for k, v in event.items() if k != "type"}
-                    save(final, trace)
                 events.put(event)
+            if final:  # saved after the last agent has finished, so the trace is complete
+                save(final, trace)
             events.put({"type": "done"})
         except Exception:
             log.exception("agent run failed")

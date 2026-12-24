@@ -24,12 +24,30 @@ MAX_GROUPS = 30
 
 # ---------- helpers ----------
 
+UNITS = {"pct": "(%)", "c": "(°C)", "mm": "(mm)", "kmh": "(km/h)"}
+
+
 def pretty(name: str) -> str:
-    return str(name).replace("_", " ").strip()
+    """Column name for people: 'temp_max_c' becomes 'temp max (°C)'."""
+    words = str(name).replace("_", " ").split()
+    if len(words) > 1 and words[-1].lower() in UNITS:
+        words[-1] = UNITS[words[-1].lower()]
+    return " ".join(words)
+
+
+def plural(word: str) -> str:
+    if word.endswith("y") and word[-2:-1] not in "aeiou":
+        return word[:-1] + "ies"
+    return word if word.endswith("s") else word + "s"
 
 
 def label(metric: str | None, agg: str) -> str:
-    return f"{AGG_WORD[agg]} {pretty(metric)}" if metric else "Number of rows"
+    if not metric:
+        return "Number of rows"
+    name, word = pretty(metric), AGG_WORD[agg]
+    if name.lower().startswith(word.lower() + " "):  # "average_marks" averaged is still "Average marks"
+        return name[:1].upper() + name[1:]
+    return f"{word} {name}"
 
 
 def num(value: Any, digits: int = 2) -> float | int | None:
@@ -215,7 +233,7 @@ def top_n(df: pd.DataFrame, a: S.TopNArgs) -> dict:
     picked = values.sort_values(ascending=a.ascending, kind="stable").head(a.n)
     rows = [{group: str(g), "value": num(v)} for g, v in picked.items()]
     facts = {"top_label": rows[0][group], "top_value": rows[0]["value"], "groups": len(values)}
-    return result(f"{side} {len(rows)} {pretty(group)} by {label(metric, a.agg).lower()}{filter_text(a.filters)}",
+    return result(f"{side} {len(rows)} {plural(pretty(group))} by {label(metric, a.agg).lower()}{filter_text(a.filters)}",
                   [group, "value"], rows, facts, x=group, ascending=a.ascending)
 
 
@@ -333,7 +351,9 @@ def distribution(df: pd.DataFrame, a: S.DistributionArgs) -> dict:
     if s.empty:
         raise ToolError(f"Column '{col}' has no values here.")
     counts, edges = np.histogram(s, bins=a.bins)
-    rows = [{"range": f"{num(edges[i])} to {num(edges[i + 1])}", "count": int(c)} for i, c in enumerate(counts)]
+    digits = 0 if edges[-1] - edges[0] >= 100 else 1 if edges[-1] - edges[0] >= 10 else 2
+    edge = [f"{e:,.{digits}f}" for e in edges]
+    rows = [{"range": f"{edge[i]} to {edge[i + 1]}", "count": int(c)} for i, c in enumerate(counts)]
     peak = rows[int(counts.argmax())]
     facts = {"count": len(s), "mean": num(s.mean()), "median": num(s.median()), "min": num(s.min()), "max": num(s.max()),
              "std": num(s.std()), "most_common_range": peak["range"], "most_common_count": peak["count"]}

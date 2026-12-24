@@ -69,6 +69,7 @@ def build(session: dict, messages: list[dict], images: dict[str, str]) -> bytes:
     title = base["Title"].clone("t", fontName=bold, fontSize=20, alignment=0, textColor=colors.HexColor("#0f172a"))
     h2 = base["Heading2"].clone("h2", fontName=bold, fontSize=13, textColor=INDIGO, spaceBefore=12)
     h3 = base["Heading3"].clone("h3", fontName=bold, fontSize=11)
+    h2.keepWithNext = 1  # never leave a section heading alone at the foot of a page
 
     out = io.BytesIO()
     doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm,
