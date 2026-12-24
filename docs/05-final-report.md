@@ -41,15 +41,22 @@ See the [proposal](01-proposal.md), [literature review](02-literature-review.md)
 ![Friendly error](screenshots/10-bad-file.png)
 
 ## Results
-In offline mode, 26 of 27 questions were correct on the first run and 27 of 27 after one fix; see the test
-report for the limits of that figure. The Gemini and baseline comparisons are **not yet measured**. The
-model connections have so far been tested only with a scripted fake model.
+| System | Correct of 27 | Median time |
+|---|---|---|
+| DataPilot agents (Gemini) | 27 | 2.295 s |
+| Single-prompt baseline (same model) | 6 | 2.781 s |
+| DataPilot offline rules, first run | 26 | under 0.1 s |
+
+See the [test report](04-test-report.md) for the method and its limits.
 
 ## Lessons
 - Comparing the first and last month looked like "growth" but was misleading; monthly trends now report
   the high and low points.
 - A vague word such as "score" can hijack column matching; named columns now win.
 - Looking at the screens found problems that passing tests did not.
+- Live models found problems a fake model did not: invalid tool calls, an answer invented without running
+  any tool, and totals that silently left out rows with a missing group.
+- Free API tiers can be very small. A local model and offline rules keep a demo running.
 
 ## Future enhancements
 1. Join several files and read from databases.

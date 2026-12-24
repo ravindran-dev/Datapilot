@@ -28,14 +28,29 @@ can still pass.
 |---|---|---|---|---|
 | DataPilot, built-in rules, first run | 26/27 | 96.3% | 0.03 s | 0.114 s |
 | DataPilot, built-in rules, after one fix | 27/27 | 100.0% | 0.037 s | 0.115 s |
-| DataPilot with Gemini | not yet measured | | | |
-| Single-prompt baseline (Gemini) | not yet measured | | | |
+| **DataPilot agents, `gemini-3.5-flash-lite`** | 27/27 | 100.0% | 2.295 s | 7.838 s |
+| Single-prompt baseline, same model | 7/27 (6 on reading) | 25.9% (22.2%) | 2.781 s | 9.083 s |
 
-To fill the last two rows: add the key to `.env`, then run `python eval/run_eval.py agents --delay 5` and
-`python eval/run_eval.py baseline --delay 5`.
+### Agents against a single prompt
+Both used the same Gemini model at the `low` thinking level, on 24 December 2026. The baseline was given the
+whole CSV and the question in one prompt and had to work out the answer itself.
+
+- The baseline mostly failed on arithmetic over many rows: totals, counts and averages. For example it gave
+  a total revenue of 41,549,413 (correct: 81,626,210) and 129 AIML students (correct: 112).
+- DataPilot asks the model only to choose a tool; pandas does the arithmetic.
+- The automatic scorer passed one wrong baseline answer (`w01`: it said Mumbai, and mentioned Bengaluru
+  later), so 6 of 27 is the fair figure. All 27 agent replies were also read by hand and are correct.
+- **Limits of this comparison:** one run each, a small fast model, and a low thinking level. A larger model,
+  more thinking or a code-execution tool would likely raise the baseline. The questions are about
+  computation, which is where DataPilot's design helps most.
+- One agent question was retried after a Gemini server error. Runs in which the model did not answer were
+  never scored. Times are for the successful attempt.
+
+To repeat: `python eval/run_eval.py agents --delay 9` and `python eval/run_eval.py baseline --delay 12`.
 
 **Read the offline figures with care.** The questions and the rules were written by the same author, so
-they favour the rules. New phrasings will do worse. Times cover the agent graph only, not the browser.
+they favour the rules. The rules were also adjusted after this run for "coolest" and "how many days":
+the first scorer had passed a "coolest city" reply that led with the hottest one. New phrasings will do worse. Times cover the agent graph only, not the browser.
 
 ## Failure found
 `m03`, "What is the average programming score?", answered with the overall average marks column, because
@@ -77,3 +92,37 @@ the word "score" was treated as a synonym for it. A named column now takes prior
 | f01 | sales | What about East? | pass | pass | 0.037 |
 | f02 | sales | What about 2024? | pass | pass | 0.065 |
 | f03 | weather | And in Delhi? | pass | pass | 0.035 |
+
+## Per question (Gemini)
+| ID | Question | Agents | Baseline, checked by hand |
+|---|---|---|---|
+| s01 | What is the total revenue? | pass | FAIL |
+| s02 | Which region made the most money? | pass | FAIL |
+| s03 | Which region grew fastest? | pass | FAIL |
+| s04 | What was the total profit in 2025? | pass | FAIL |
+| s05 | How many units did we sell in total? | pass | FAIL |
+| s06 | Which product earns the most revenue? | pass | pass |
+| s07 | What is the average discount percentage? | pass | FAIL |
+| s08 | How much revenue came from the Online channel? | pass | FAIL |
+| s09 | How many duplicate rows are in this data? | pass | FAIL |
+| m01 | Which department has the best average maths marks? | pass | pass |
+| m02 | How many students failed? | pass | FAIL |
+| m03 | What is the average programming score? | pass | FAIL |
+| m04 | What percentage of students passed? | pass | FAIL |
+| m05 | How strongly are study hours and maths marks related? | pass | FAIL |
+| m06 | How many students have attendance below 60? | pass | pass |
+| m07 | What is the highest physics mark? | pass | pass |
+| m08 | How many students are in the AIML department? | pass | FAIL |
+| w01 | Which city gets the most rain? | pass | FAIL |
+| w02 | What is the hottest temperature ever recorded in Delhi? | pass | pass |
+| w03 | What is the average humidity in Mumbai? | pass | FAIL |
+| w04 | Which month sees the most rainfall? | pass | pass |
+| w05 | How many days had heavy rain? | pass | FAIL |
+| w06 | Total rainfall in Chennai in 2024? | pass | FAIL |
+| w07 | Which city is coolest on average by daytime high? | pass | FAIL |
+| f01 | What about East? | pass | FAIL |
+| f02 | What about 2024? | pass | FAIL |
+| f03 | And in Delhi? | pass | FAIL |
+
+## Platforms
+The workflow in `.github/workflows/test.yml` installs, tests, starts and uses the app on Ubuntu and Windows.

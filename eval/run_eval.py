@@ -64,7 +64,7 @@ def agents(dataset: str, question: str, history: list, last_steps):
 
 
 def baseline(llm, dataset: str, question: str, history: list, _):
-    csv = (SAMPLES / f"{dataset}.csv").read_text()
+    csv = (SAMPLES / f"{dataset}.csv").read_text(encoding="utf-8")
     notices = []
     if llm.provider == "ollama":  # a small local model cannot hold the whole file
         csv = "\n".join(csv.splitlines()[:120])
@@ -129,7 +129,7 @@ def main():
     }
     out = ROOT / "eval" / "results" / f"{args.mode}.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2, ensure_ascii=False))
+    out.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(summary, indent=2))
 
 

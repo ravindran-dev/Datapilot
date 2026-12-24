@@ -59,8 +59,9 @@ Even a fooled model can only call read-only analysis tools.
 **12. How are outliers found?** Values outside 1.5 × the interquartile range below Q1 or above Q3. They are
 reported, not removed.
 
-**13. How did you evaluate it?** 27 questions with answers computed separately in pandas, measuring accuracy
-and response time. The same runner can score a single-prompt baseline. See `docs/04-test-report.md` for what has been measured.
+**13. How did you evaluate it?** 27 questions with answers computed separately in pandas. With the same
+Gemini model, the agents answered 27/27 and a single prompt holding the whole file answered 6/27. It was one
+run with a small model, mostly on computation questions. See `docs/04-test-report.md`.
 
 **14. Why server-sent events and not WebSockets?** Updates only flow from server to browser, and SSE is
 plain HTTP, so it is simpler.
