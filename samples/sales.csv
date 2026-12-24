@@ -1,0 +1,1607 @@
+order_id,order_date,region,category,product,channel,units,unit_price,discount_pct,revenue,profit
+ORD-10976,2024-01-01,South,Electronics,Smartwatch,Retail,4,6500,5,24700.0,6678.54
+ORD-10813,2024-01-01,North,Stationery,Notebook Pack,Retail,7,320,5,2128.0,531.4
+ORD-11270,2024-01-01,East,Furniture,Office Chair,Retail,4,7200,20,23040.0,2185.23
+ORD-11182,2024-01-02,South,Electronics,Headphones,Retail,7,2400,10,15120.0,3972.46
+ORD-10658,2024-01-02,South,Furniture,Office Chair,Online,6,7200,20,34560.0,7092.02
+ORD-11537,2024-01-02,North,Electronics,Smartwatch,,4,6500,10,23400.0,4351.81
+ORD-11578,2024-01-03,South,Accessories,Backpack,Retail,3,1500,20,3600.0,858.64
+ORD-10342,2024-01-03,North,Electronics,Laptop,Online,5,54000,5,256500.0,56176.19
+ORD-10638,2024-01-03,West,Accessories,Backpack,Online,3,1500,20,3600.0,715.15
+ORD-10607,2024-01-04,South,Electronics,Smartwatch,Online,6,6500,0,39000.0,5288.86
+ORD-10862,2024-01-05,South,Stationery,Notebook Pack,Online,4,320,5,1216.0,197.94
+ORD-11046,2024-01-05,West,Furniture,Office Chair,Online,4,7200,5,27360.0,7720.23
+ORD-10617,2024-01-05,North,Furniture,Office Chair,Online,3,7200,20,17280.0,2251.6
+ORD-11032,2024-01-06,West,Electronics,Smartwatch,Online,6,6500,10,35100.0,9500.19
+ORD-10914,2024-01-07,South,Electronics,Smartwatch,Online,6,6500,0,39000.0,12142.01
+ORD-11314,2024-01-08,West,Electronics,Headphones,Retail,5,2400,5,11400.0,2422.48
+ORD-11524,2024-01-09,East,Furniture,Study Desk,Online,7,9800,10,61740.0,4398.21
+ORD-10882,2024-01-10,North,Electronics,Smartwatch,Online,2,6500,20,10400.0,2374.05
+ORD-11451,2024-01-10,North,Electronics,Headphones,Online,7,2400,10,15120.0,2488.52
+ORD-10352,2024-01-10,North,Accessories,Backpack,Online,5,1500,10,6750.0,1799.6
+ORD-10830,2024-01-11,North,Furniture,Office Chair,Partner,7,7200,15,42840.0,6757.01
+ORD-10293,2024-01-11,East,Electronics,Headphones,Online,7,2400,0,16800.0,3891.34
+ORD-11086,2024-01-11,North,Stationery,Notebook Pack,Online,6,320,0,1920.0,439.16
+ORD-10450,2024-01-13,East,Furniture,Study Desk,Online,6,9800,10,52920.0,15827.68
+ORD-10771,2024-01-13,North,Electronics,Smartwatch,Retail,4,6500,10,23400.0,4110.3
+ORD-10831,2024-01-13,South,Furniture,Office Chair,Retail,8,7200,15,48960.0,12564.92
+ORD-10906,2024-01-14,North,Accessories,Backpack,Retail,6,1500,10,8100.0,1218.06
+ORD-10566,2024-01-14,West,Furniture,Study Desk,Retail,7,9800,0,68600.0,18632.31
+ORD-11306,2024-01-15,North,Furniture,Office Chair,Retail,3,7200,5,20520.0,3755.25
+ORD-10046,2024-01-16,South,Stationery,Notebook Pack,Online,5,320,15,1360.0,270.28
+ORD-11048,2024-01-16,North,Furniture,Study Desk,Retail,5,9800,5,46550.0,11637.5
+ORD-10363,2024-01-17,West,Electronics,Laptop,Online,5,54000,0,270000.0,63313.03
+ORD-10186,2024-01-18,South,Accessories,Backpack,Retail,5,1500,5,7125.0,1971.55
+ORD-11587,2024-01-18,North,Furniture,Office Chair,Retail,8,7200,0,57600.0,19499.25
+ORD-11098,2024-01-19,West,Furniture,Study Desk,Online,5,9800,0,49000.0,7480.32
+ORD-10221,2024-01-19,South,Furniture,Office Chair,Online,2,7200,10,12960.0,3071.7
+ORD-10593,2024-01-19,North,Accessories,Backpack,Online,1,1500,0,1500.0,258.12
+ORD-10820,2024-01-19,West,Electronics,Headphones,Online,8,2400,0,19200.0,4478.88
+ORD-10137,2024-01-19,North,Stationery,Notebook Pack,Retail,3,320,5,912.0,200.81
+ORD-10741,2024-01-19,North,Stationery,Notebook Pack,Retail,1,320,0,320.0,77.59
+ORD-11124,2024-01-19,East,Accessories,Backpack,Online,1,1500,10,1350.0,265.78
+ORD-11509,2024-01-19,South,Stationery,Notebook Pack,Partner,6,320,5,1824.0,415.34
+ORD-10332,2024-01-21,North,Furniture,Office Chair,Online,4,7200,10,25920.0,
+ORD-11417,2024-01-21,East,Stationery,Notebook Pack,Online,5,320,5,1520.0,363.32
+ORD-10709,2024-01-22,West,Stationery,Notebook Pack,Partner,4,320,15,1088.0,144.61
+ORD-11494,2024-01-22,South,Electronics,Smartwatch,Retail,4,6500,10,23400.0,4578.81
+ORD-11176,2024-01-22,North,Furniture,Office Chair,Online,3,7200,0,21600.0,2985.55
+ORD-11347,2024-01-23,West,Stationery,Notebook Pack,Online,1,320,10,288.0,37.91
+ORD-11536,2024-01-23,South,Electronics,Headphones,Online,5,2400,0,12000.0,2714.43
+ORD-11017,2024-01-23,North,Furniture,Study Desk,Online,4,9800,5,37240.0,9642.98
+ORD-10522,2024-01-23,West,Electronics,Headphones,Retail,7,2400,10,15120.0,2579.19
+ORD-10587,2024-01-24,West,Stationery,Notebook Pack,Retail,3,320,0,960.0,323.42
+ORD-11060,2024-01-25,North,Accessories,Backpack,Partner,7,1500,15,8925.0,1086.37
+ORD-10732,2024-01-25,West,Electronics,Headphones,Retail,16,2400,0,38400.0,11112.32
+ORD-11321,2024-01-26,North,Electronics,Smartwatch,Retail,4,6500,0,26000.0,7983.83
+ORD-10133,2024-01-26,North,Electronics,Smartwatch,Online,2,6500,0,13000.0,3234.58
+ORD-11045,2024-01-27,East,Accessories,Backpack,Retail,5,1500,10,6750.0,2076.89
+ORD-10755,2024-01-27,West,Electronics,Laptop,Retail,3,54000,5,153900.0,41048.23
+ORD-10037,2024-01-27,West,Stationery,Notebook Pack,Online,8,320,10,2304.0,521.95
+ORD-10460,2024-01-28,North,Electronics,Headphones,Online,4,2400,0,9600.0,2837.35
+ORD-11224,2024-01-29,West,Electronics,Laptop,Online,1,54000,10,48600.0,9604.42
+ORD-11011,2024-01-29,West,Electronics,Laptop,Online,3,54000,15,137700.0,28900.37
+ORD-10551,2024-01-29,East,Furniture,Study Desk,Online,7,9800,0,68600.0,13568.77
+ORD-10815,2024-01-30,East,Electronics,Headphones,Online,6,2400,5,13680.0,3288.26
+ORD-10769,2024-01-31,South,Electronics,Headphones,Partner,3,2400,0,7200.0,1579.25
+ORD-10429,2024-01-31,West,Accessories,Backpack,Online,3,1500,0,4500.0,451.83
+ORD-11118,2024-01-31,West,Electronics,Headphones,Online,2,2400,0,4800.0,1021.67
+ORD-11239,2024-02-02,East,Electronics,Smartwatch,Online,4,6500,0,26000.0,6216.47
+ORD-11482,2024-02-03,North,Furniture,Office Chair,Online,4,7200,5,27360.0,
+ORD-10837,2024-02-03,South,Electronics,Headphones,Online,3,2400,0,7200.0,2008.58
+ORD-11368,2024-02-03,East,Electronics,Laptop,Retail,7,54000,5,359100.0,76974.27
+ORD-11069,2024-02-04,East,Electronics,Headphones,Online,2,2400,0,4800.0,1443.9
+ORD-10347,2024-02-05,South,Electronics,Headphones,Partner,1,2400,5,2280.0,753.0
+ORD-10805,2024-02-06,North,Electronics,Laptop,Online,1,54000,0,54000.0,12662.46
+ORD-10207,2024-02-06,West,Stationery,Notebook Pack,Online,7,320,0,2240.0,525.94
+ORD-11042,2024-02-07,West,Accessories,Backpack,Online,2,1500,15,2550.0,504.11
+ORD-11539,2024-02-07,North,Accessories,Backpack,Retail,7,1500,10,9450.0,1851.54
+ORD-11160,2024-02-09,West,Furniture,Office Chair,Retail,5,7200,20,28800.0,
+ORD-11477,2024-02-10,West,Electronics,Headphones,Online,2,2400,10,4320.0,595.91
+ORD-11407,2024-02-11,South,Electronics,Smartwatch,Online,8,6500,0,52000.0,16705.18
+ORD-10847,2024-02-12,North,Electronics,Headphones,Online,2,2400,5,4560.0,1441.15
+ORD-10687,2024-02-12,West,Electronics,Headphones,Retail,2,2400,15,4080.0,628.63
+ORD-10884,2024-02-13,East,Electronics,Headphones,Retail,7,2400,0,16800.0,4804.63
+ORD-11327,2024-02-14,East,Electronics,Laptop,Online,6,54000,5,307800.0,77200.49
+ORD-10600,2024-02-14,South,Furniture,Study Desk,Retail,3,9800,15,24990.0,
+ORD-11444,2024-02-15,South,Accessories,Backpack,Online,8,1500,10,10800.0,1925.02
+ORD-10171,2024-02-16,West,Accessories,Backpack,Retail,1,1500,5,1425.0,313.21
+ORD-11138,2024-02-16,South,Accessories,Backpack,Retail,2,1500,0,3000.0,753.57
+ORD-11122,2024-02-17,East,Accessories,Backpack,Retail,6,1500,0,9000.0,2095.24
+ORD-11392,2024-02-17,West,Stationery,Notebook Pack,Retail,7,320,5,2128.0,737.38
+ORD-11424,2024-02-19,North,Electronics,Smartwatch,Retail,1,6500,5,6175.0,1382.43
+ORD-10908,2024-02-19,South,Electronics,Laptop,Online,5,54000,0,270000.0,73297.59
+ORD-10063,2024-02-19,North,Electronics,Headphones,Online,5,2400,10,10800.0,1909.32
+ORD-11364,2024-02-19,East,Accessories,Backpack,Retail,2,1500,0,3000.0,831.0
+ORD-10883,2024-02-20,North,Furniture,Office Chair,Online,1,7200,0,7200.0,1378.81
+ORD-11195,2024-02-20,West,Electronics,Laptop,Online,6,54000,10,291600.0,64036.74
+ORD-10886,2024-02-20,North,Electronics,Headphones,Retail,3,2400,0,7200.0,1858.58
+ORD-10206,2024-02-20,East,Stationery,Notebook Pack,Online,1,320,5,304.0,65.27
+ORD-11384,2024-02-20,East,Accessories,Backpack,Online,8,1500,10,10800.0,2329.67
+ORD-11442,2024-02-20,East,Electronics,Smartwatch,Retail,2,6500,0,13000.0,3368.59
+ORD-11511,2024-02-22,North,Electronics,Headphones,Retail,7,2400,0,16800.0,3309.13
+ORD-10071,2024-02-22,East,Electronics,Smartwatch,Online,8,6500,0,52000.0,11344.18
+ORD-10349,2024-02-23,South,Electronics,Headphones,Online,5,2400,10,10800.0,2479.79
+ORD-11168,2024-02-23,East,Electronics,Laptop,Retail,6,54000,5,307800.0,54868.81
+ORD-11362,2024-02-23,East,Stationery,Notebook Pack,Online,5,320,20,1280.0,146.09
+ORD-10226,2024-02-23,South,Electronics,Laptop,Retail,8,54000,20,345600.0,21028.91
+ORD-10666,2024-02-24,East,Electronics,Smartwatch,Retail,4,6500,5,24700.0,2968.55
+ORD-11028,2024-02-24,South,Electronics,Smartwatch,Online,3,6500,20,15600.0,3592.97
+ORD-10411,2024-02-25,West,Stationery,Notebook Pack,Partner,8,320,0,2560.0,581.77
+ORD-10498,2024-02-25,West,Stationery,Notebook Pack,Retail,6,320,20,1536.0,116.22
+ORD-11527,2024-02-27,South,Electronics,Headphones,,4,2400,20,7680.0,749.88
+ORD-10662,2024-02-29,West,Accessories,Backpack,Online,4,1500,0,6000.0,1084.1
+ORD-11544,2024-02-29,West,Electronics,Headphones,Retail,7,2400,5,15960.0,4235.26
+ORD-11054,2024-02-29,South,Electronics,Headphones,Online,5,2400,5,11400.0,2616.96
+ORD-10671,2024-02-29,South,Electronics,Headphones,Retail,2,2400,0,4800.0,1468.7
+ORD-10077,2024-03-01,North,Accessories,Backpack,Partner,8,1500,10,10800.0,2454.76
+ORD-11316,2024-03-01,South,Electronics,Smartwatch,Retail,6,6500,5,37050.0,6177.17
+ORD-10179,2024-03-01,South,Electronics,Headphones,Online,1,2400,5,2280.0,577.01
+ORD-10115,2024-03-01,North,Electronics,Laptop,Retail,8,54000,0,432000.0,119964.23
+ORD-11159,2024-03-03,North,Electronics,Smartwatch,Online,1,6500,0,6500.0,1228.84
+ORD-11063,2024-03-03,South,Electronics,Smartwatch,Partner,4,6500,0,26000.0,5498.68
+ORD-10604,2024-03-04,East,Electronics,Smartwatch,Partner,4,6500,5,24700.0,4474.82
+ORD-10845,2024-03-05,East,Furniture,Office Chair,Retail,2,7200,0,14400.0,3844.57
+ORD-10535,2024-03-05,North,Electronics,Headphones,Online,2,2400,10,4320.0,1055.09
+ORD-10648,2024-03-05,West,Stationery,Notebook Pack,Retail,6,320,0,1920.0,
+ORD-11099,2024-03-05,North,Electronics,Headphones,Online,3,2400,0,7200.0,1686.13
+ORD-11594,2024-03-05,South,Electronics,Smartwatch,Online,3,6500,10,17550.0,3112.05
+ORD-10740,2024-03-06,North,Electronics,Smartwatch,Online,6,6500,20,31200.0,9950.34
+ORD-10657,2024-03-07,East,Furniture,Study Desk,Retail,8,9800,0,78400.0,18641.26
+ORD-10308,2024-03-07,South,Electronics,Headphones,Online,3,2400,0,7200.0,1439.25
+ORD-11374,2024-03-08,North,Accessories,Backpack,Retail,6,1500,20,7200.0,1320.75
+ORD-11383,2024-03-09,North,Stationery,Notebook Pack,Online,3,320,0,960.0,182.47
+ORD-10189,2024-03-09,South,Electronics,Headphones,Partner,2,2400,0,4800.0,1190.57
+ORD-10213,2024-03-09,West,Accessories,Backpack,Online,7,1500,0,10500.0,2748.66
+ORD-10030,2024-03-10,West,Accessories,Backpack,Online,6,1500,0,9000.0,1822.77
+ORD-10234,2024-03-11,South,Furniture,Office Chair,Retail,3,7200,5,20520.0,5710.62
+ORD-11139,2024-03-12,South,Electronics,Smartwatch,Online,6,6500,0,39000.0,11323.55
+ORD-10075,2024-03-14,West,Accessories,Backpack,Online,7,1500,5,9975.0,3174.0
+ORD-11346,2024-03-15,South,Accessories,Backpack,Online,4,1500,10,5400.0,977.88
+ORD-11085,2024-03-15,South,Stationery,Notebook Pack,Retail,1,320,0,320.0,106.35
+ORD-10679,2024-03-16,North,Accessories,Backpack,Online,6,1500,0,9000.0,3019.12
+ORD-10078,2024-03-17,East,Accessories,Backpack,Partner,1,1500,15,1275.0,195.14
+ORD-10208,2024-03-17,North,Furniture,Office Chair,Online,1,7200,15,6120.0,1149.93
+ORD-10735,2024-03-18,North,Accessories,Backpack,Online,2,1500,10,2700.0,517.81
+ORD-10219,2024-03-19,East,Furniture,Office Chair,Retail,4,7200,0,28800.0,5971.19
+ORD-11200,2024-03-20,East,Furniture,Office Chair,Online,7,7200,5,47880.0,13500.28
+ORD-10009,2024-03-20,East,Electronics,Headphones,Retail,8,2400,0,19200.0,5017.73
+ORD-11556,2024-03-20,West,Stationery,Notebook Pack,Retail,7,320,20,1792.0,331.95
+ORD-10247,2024-03-20,North,Electronics,Headphones,Online,3,2400,0,7200.0,1229.57
+ORD-10240,2024-03-20,North,Electronics,Laptop,Retail,6,54000,15,275400.0,42422.24
+ORD-10223,2024-03-21,East,Furniture,Study Desk,Online,6,9800,0,58800.0,18049.77
+ORD-10978,2024-03-21,North,Accessories,Backpack,Online,1,1500,0,1500.0,348.33
+ORD-10391,2024-03-21,North,Electronics,Smartwatch,Retail,2,6500,5,12350.0,3296.59
+ORD-11483,2024-03-21,West,Electronics,Headphones,Online,4,2400,0,9600.0,2537.52
+ORD-10839,2024-03-21,East,Electronics,Headphones,Online,8,2400,10,17280.0,2924.67
+ORD-11521,2024-03-21,West,Accessories,Backpack,Partner,7,1500,20,8400.0,903.13
+ORD-11381,2024-03-22,South,Furniture,Office Chair,Online,8,7200,0,57600.0,18229.49
+ORD-10277,2024-03-22,East,Electronics,Headphones,Partner,5,2400,5,11400.0,1416.95
+ORD-11325,2024-03-23,West,Stationery,Notebook Pack,Online,7,320,15,1904.0,309.1
+ORD-10784,2024-03-23,South,Furniture,Office Chair,Online,4,7200,10,25920.0,3744.59
+ORD-11140,2024-03-24,North,Furniture,Office Chair,Partner,1,7200,5,6840.0,1449.86
+ORD-10336,2024-03-24,West,Furniture,Office Chair,Online,7,7200,5,47880.0,8544.59
+ORD-11096,2024-03-25,North,Electronics,Headphones,Online,6,2400,10,12960.0,2663.54
+ORD-10258,2024-03-26,West,Electronics,Smartwatch,Retail,5,6500,10,29250.0,7577.76
+ORD-10294,2024-03-26,East,Furniture,Office Chair,Online,2,7200,10,12960.0,3059.71
+ORD-10776,2024-03-26,West,Electronics,Laptop,Partner,4,54000,0,216000.0,46426.86
+ORD-11158,2024-03-26,East,Stationery,Notebook Pack,Partner,5,320,15,1360.0,214.89
+ORD-10841,2024-03-27,South,Furniture,Study Desk,Retail,6,9800,5,55860.0,11455.74
+ORD-10796,2024-03-28,North,Accessories,Backpack,Retail,1,1500,5,1425.0,320.02
+ORD-10598,2024-03-28,East,Furniture,Office Chair,Online,1,7200,15,6120.0,
+ORD-10672,2024-03-28,West,Furniture,Study Desk,Online,6,9800,0,58800.0,11963.66
+ORD-10808,2024-03-29,South,Accessories,Backpack,Partner,1,1500,10,1350.0,326.5
+ORD-10929,2024-03-29,West,Furniture,Study Desk,Retail,2,9800,0,19600.0,3973.09
+ORD-11216,2024-03-30,East,Furniture,Office Chair,Online,3,7200,20,17280.0,3006.62
+ORD-11246,2024-03-31,West,Electronics,Headphones,Online,2,2400,15,4080.0,659.36
+ORD-10775,2024-03-31,West,Electronics,Headphones,Partner,2,2400,0,4800.0,1368.51
+ORD-10180,2024-04-01,East,Stationery,Notebook Pack,Retail,4,320,5,1216.0,254.42
+ORD-10270,2024-04-01,West,Electronics,Laptop,Retail,6,54000,0,324000.0,78569.75
+ORD-10276,2024-04-01,South,Furniture,Study Desk,Online,2,9800,5,18620.0,4892.28
+ORD-10116,2024-04-01,North,Electronics,Laptop,Retail,6,54000,10,291600.0,49264.54
+ORD-10655,2024-04-02,South,Electronics,Laptop,Partner,3,54000,5,153900.0,34573.89
+ORD-10948,2024-04-02,East,Electronics,Smartwatch,Online,1,6500,20,5200.0,327.75
+ORD-10303,2024-04-02,East,Electronics,Smartwatch,Retail,4,6500,10,23400.0,3275.08
+ORD-11027,2024-04-03,North,Accessories,Backpack,Retail,4,1500,10,5400.0,1362.53
+ORD-10900,2024-04-03,South,Accessories,Backpack,Retail,6,1500,5,8550.0,1546.47
+ORD-10074,2024-04-03,West,Electronics,Headphones,Partner,1,2400,0,2400.0,514.96
+ORD-11107,2024-04-03,South,Furniture,Office Chair,Retail,8,7200,5,54720.0,14436.72
+ORD-10480,2024-04-04,South,Stationery,Notebook Pack,Retail,3,320,5,912.0,148.49
+ORD-10048,2024-04-04,East,Electronics,Smartwatch,Online,7,6500,10,40950.0,8319.37
+ORD-11305,2024-04-04,North,Furniture,Study Desk,Retail,1,9800,10,8820.0,1683.52
+ORD-10217,2024-04-06,West,Furniture,Study Desk,Partner,3,9800,0,29400.0,6426.7
+ORD-10931,2024-04-06,North,Stationery,Notebook Pack,Retail,4,320,10,1152.0,220.36
+ORD-10794,2024-04-06,North,Furniture,Study Desk,Online,4,9800,0,39200.0,9845.46
+ORD-10969,2024-04-07,East,Electronics,Laptop,Online,4,54000,10,194400.0,42715.25
+ORD-10126,2024-04-07,West,Electronics,Laptop,Online,6,54000,5,307800.0,48261.95
+ORD-10182,2024-04-07,North,Accessories,Backpack,Partner,4,1500,0,6000.0,1327.31
+ORD-10661,2024-04-10,South,Accessories,Backpack,Partner,7,1500,5,9975.0,2941.47
+ORD-11163,2024-04-10,West,Electronics,Laptop,Retail,48,54000,15,2203200.0,283590.48
+ORD-11428,2024-04-11,South,Furniture,Office Chair,Online,7,7200,10,45360.0,8348.98
+ORD-10082,2024-04-11,North,Furniture,Office Chair,Online,2,7200,15,12240.0,1967.95
+ORD-11339,2024-04-11,West,Electronics,Headphones,Online,3,2400,0,7200.0,1818.94
+ORD-10682,2024-04-11,North,Electronics,Smartwatch,Retail,5,6500,0,32500.0,7186.8
+ORD-11031,2024-04-13,East,Electronics,Laptop,Online,8,54000,0,432000.0,105621.14
+ORD-10565,2024-04-13,North,Stationery,Notebook Pack,Partner,2,320,15,544.0,111.33
+ORD-11261,2024-04-14,West,Electronics,Laptop,Online,8,54000,0,432000.0,80541.5
+ORD-11388,2024-04-14,North,Electronics,Smartwatch,Online,1,6500,0,6500.0,1134.68
+ORD-10853,2024-04-14,East,Accessories,Backpack,Online,5,1500,0,7500.0,2103.1
+ORD-10902,2024-04-14,South,Electronics,Laptop,Online,4,54000,5,205200.0,38135.38
+ORD-10974,2024-04-15,West,Furniture,Office Chair,Retail,8,7200,15,48960.0,7099.09
+ORD-11329,2024-04-15,West,Stationery,Notebook Pack,Online,2,320,10,576.0,103.45
+ORD-10162,2024-04-16,East,Furniture,Study Desk,Online,4,9800,0,39200.0,10681.38
+ORD-11275,2024-04-16,North,Electronics,Headphones,Online,1,2400,10,2160.0,321.23
+ORD-11542,2024-04-16,North,Stationery,Notebook Pack,Retail,2,320,10,576.0,73.73
+ORD-10762,2024-04-18,West,Stationery,Notebook Pack,Online,3,320,0,960.0,257.69
+ORD-10664,2024-04-18,South,Accessories,Backpack,Online,5,1500,15,6375.0,1126.35
+ORD-10145,2024-04-20,West,Electronics,Headphones,Retail,1,2400,0,2400.0,460.65
+ORD-10399,2024-04-20,East,Stationery,Notebook Pack,Online,1,320,0,320.0,62.96
+ORD-10288,2024-04-20,South,Accessories,Backpack,Online,3,1500,0,4500.0,1178.47
+ORD-10989,2024-04-21,East,Electronics,Laptop,Online,1,54000,10,48600.0,9104.78
+ORD-10632,2024-04-21,West,Accessories,Backpack,Online,8,1500,0,12000.0,3291.86
+ORD-10036,2024-04-22,North,Stationery,Notebook Pack,Online,5,320,10,1440.0,305.76
+ORD-10595,2024-04-22,North,Furniture,Study Desk,Online,3,9800,0,29400.0,7482.74
+ORD-10250,2024-04-22,North,Stationery,Notebook Pack,Retail,4,320,10,1152.0,308.42
+ORD-10606,2024-04-23,South,Stationery,Notebook Pack,Online,5,320,5,1520.0,430.07
+ORD-10043,2024-04-24,North,Electronics,Smartwatch,Online,2,6500,0,13000.0,3368.17
+ORD-11129,2024-04-24,West,Stationery,Notebook Pack,,8,320,10,2304.0,318.06
+ORD-10958,2024-04-24,West,Stationery,Notebook Pack,Online,7,320,10,2016.0,374.55
+ORD-11583,2024-04-24,North,Furniture,Office Chair,Retail,1,7200,0,7200.0,1857.74
+ORD-11051,2024-04-25,South,Stationery,Notebook Pack,Partner,2,320,0,640.0,161.99
+ORD-11146,2024-04-26,North,Electronics,Smartwatch,Online,7,6500,15,38675.0,7489.24
+ORD-11515,2024-04-26,North,Electronics,Headphones,Partner,8,2400,10,17280.0,3332.15
+ORD-10344,2024-04-27,West,Electronics,Headphones,Online,2,2400,10,4320.0,938.22
+ORD-10393,2024-04-27,South,Stationery,Notebook Pack,Online,3,320,0,960.0,208.07
+ORD-10812,2024-04-27,West,Furniture,Study Desk,Retail,5,9800,15,41650.0,5038.85
+ORD-10786,2024-04-27,North,Stationery,Notebook Pack,Retail,1,320,0,320.0,
+ORD-11007,2024-04-28,East,Stationery,Notebook Pack,Retail,1,320,0,320.0,87.46
+ORD-10584,2024-04-28,East,Accessories,Backpack,Retail,4,1500,0,6000.0,1564.95
+ORD-10787,2024-04-28,South,Furniture,Office Chair,Retail,8,7200,0,57600.0,11608.01
+ORD-11153,2024-04-28,West,Furniture,Office Chair,Online,6,7200,0,43200.0,8090.15
+ORD-11186,2024-04-29,West,Electronics,Headphones,Retail,2,2400,20,3840.0,607.25
+ORD-10499,2024-04-29,West,Accessories,Backpack,Partner,3,1500,0,4500.0,911.47
+ORD-11492,2024-04-29,East,Electronics,Laptop,Retail,3,54000,10,145800.0,41778.4
+ORD-11135,2024-05-01,West,Electronics,Laptop,Retail,1,54000,5,51300.0,10564.24
+ORD-10149,2024-05-01,North,Stationery,Notebook Pack,Retail,6,320,5,1824.0,390.12
+ORD-10988,2024-05-01,West,Electronics,Smartwatch,Online,6,6500,0,39000.0,8177.12
+ORD-11561,2024-05-02,North,Stationery,Notebook Pack,Online,7,320,0,2240.0,568.55
+ORD-10472,2024-05-02,South,Electronics,Smartwatch,Retail,4,6500,5,24700.0,6870.27
+ORD-11043,2024-05-02,South,Electronics,Smartwatch,Online,4,6500,0,26000.0,7233.82
+ORD-10880,2024-05-02,West,Furniture,Office Chair,Retail,1,7200,0,7200.0,
+ORD-11366,2024-05-03,South,Furniture,Office Chair,Retail,8,7200,10,51840.0,15989.68
+ORD-10734,2024-05-04,West,Furniture,Office Chair,Online,8,7200,0,57600.0,14910.59
+ORD-10398,2024-05-04,East,Electronics,Headphones,Retail,5,2400,10,10800.0,2148.23
+ORD-10979,2024-05-04,East,Accessories,Backpack,Partner,2,1500,0,3000.0,912.72
+ORD-10135,2024-05-04,East,Electronics,Smartwatch,Retail,7,6500,10,40950.0,6154.24
+ORD-11462,2024-05-07,West,Accessories,Backpack,Online,6,1500,10,8100.0,1519.85
+ORD-11084,2024-05-07,South,Accessories,Backpack,Retail,2,1500,0,3000.0,881.63
+ORD-11013,2024-05-08,East,Stationery,Notebook Pack,Retail,2,320,10,576.0,143.4
+ORD-11018,2024-05-08,North,Stationery,Notebook Pack,Partner,5,320,0,1600.0,439.16
+ORD-10086,2024-05-09,North,Accessories,Backpack,Online,1,1500,10,1350.0,182.6
+ORD-10849,2024-05-11,South,Electronics,Smartwatch,Online,1,6500,10,5850.0,1962.13
+ORD-10525,2024-05-12,South,Furniture,Office Chair,,7,7200,5,47880.0,10667.86
+ORD-10325,2024-05-12,North,Furniture,Office Chair,Retail,5,7200,0,36000.0,8651.86
+ORD-10859,2024-05-13,North,Furniture,Office Chair,Retail,5,7200,5,34200.0,6579.0
+ORD-10952,2024-05-13,North,Furniture,Office Chair,Online,4,7200,0,28800.0,7562.36
+ORD-10848,2024-05-13,East,Stationery,Notebook Pack,Retail,2,320,0,640.0,174.11
+ORD-10124,2024-05-14,West,Furniture,Office Chair,Online,4,7200,10,25920.0,6286.59
+ORD-10591,2024-05-15,North,Stationery,Notebook Pack,Retail,4,320,10,1152.0,225.53
+ORD-10427,2024-05-15,West,Electronics,Headphones,Retail,6,2400,0,14400.0,2727.8
+ORD-10364,2024-05-15,West,Stationery,Notebook Pack,Online,6,320,0,1920.0,463.18
+ORD-10421,2024-05-16,South,Electronics,Laptop,Online,4,54000,0,216000.0,70018.29
+ORD-10935,2024-05-16,South,Electronics,Headphones,Retail,3,2400,10,6480.0,913.11
+ORD-11399,2024-05-16,North,Accessories,Backpack,Online,2,1500,10,2700.0,451.23
+ORD-10569,2024-05-16,South,Electronics,Headphones,Online,3,2400,5,6840.0,1312.41
+ORD-10538,2024-05-17,East,Electronics,Headphones,Retail,6,2400,10,12960.0,2048.26
+ORD-10924,2024-05-17,South,Stationery,Notebook Pack,Online,5,320,15,1360.0,296.65
+ORD-11064,2024-05-18,East,Stationery,Notebook Pack,Online,6,320,10,1728.0,304.34
+ORD-11174,2024-05-18,West,Furniture,Office Chair,Retail,7,7200,15,42840.0,8043.25
+ORD-10747,2024-05-18,East,Electronics,Smartwatch,Online,1,6500,0,6500.0,1617.6
+ORD-11379,2024-05-18,East,Electronics,Headphones,Partner,3,2400,5,6840.0,831.41
+ORD-10802,2024-05-19,East,Stationery,Notebook Pack,Online,2,320,15,544.0,57.47
+ORD-11181,2024-05-21,West,Electronics,Laptop,Online,3,54000,0,162000.0,36387.54
+ORD-10297,2024-05-21,West,Furniture,Office Chair,Retail,2,7200,15,12240.0,2248.8
+ORD-10529,2024-05-21,South,Stationery,Notebook Pack,Retail,5,320,5,1520.0,286.75
+ORD-10488,2024-05-22,West,Electronics,Headphones,Online,6,2400,5,13680.0,3564.01
+ORD-11101,2024-05-23,South,Furniture,Office Chair,Online,5,7200,15,30600.0,7184.43
+ORD-11345,2024-05-23,East,Accessories,Backpack,Partner,1,1500,0,1500.0,441.84
+ORD-10561,2024-05-23,East,Electronics,Laptop,Online,2,54000,10,97200.0,14491.11
+ORD-10998,2024-05-23,East,Accessories,Backpack,,6,1500,0,9000.0,2970.27
+ORD-10615,2024-05-23,South,Electronics,Laptop,Online,1,54000,0,54000.0,14637.12
+ORD-10202,2024-05-24,West,Electronics,Laptop,Retail,6,54000,10,291600.0,82060.42
+ORD-10856,2024-05-25,South,Electronics,Headphones,Online,7,2400,10,15120.0,2492.99
+ORD-11172,2024-05-25,South,Stationery,Notebook Pack,Retail,6,320,0,1920.0,372.55
+ORD-10668,2024-05-25,West,Electronics,Smartwatch,Online,1,6500,5,6175.0,866.98
+ORD-11560,2024-05-25,East,Stationery,Notebook Pack,Online,6,320,10,1728.0,403.19
+ORD-10817,2024-05-26,South,Electronics,Smartwatch,Online,5,6500,5,30875.0,7707.18
+ORD-10291,2024-05-26,East,Electronics,Smartwatch,Online,2,6500,0,13000.0,4348.13
+ORD-10072,2024-05-26,West,Furniture,Office Chair,Online,3,7200,0,21600.0,5834.94
+ORD-11143,2024-05-26,North,Electronics,Headphones,Retail,3,2400,10,6480.0,1617.7
+ORD-11376,2024-05-26,North,Electronics,Headphones,Retail,7,2400,0,16800.0,2905.51
+ORD-10534,2024-05-27,East,Furniture,Study Desk,Partner,2,9800,5,18620.0,4520.34
+ORD-11448,2024-05-27,North,Electronics,Headphones,Partner,5,2400,0,12000.0,3149.97
+ORD-10631,2024-05-28,West,Electronics,Smartwatch,Online,2,6500,10,11700.0,1918.75
+ORD-11199,2024-05-28,West,Stationery,Notebook Pack,Online,8,320,20,2048.0,255.41
+ORD-10008,2024-05-28,West,Electronics,Smartwatch,Retail,2,6500,0,13000.0,2992.88
+ORD-10430,2024-05-28,East,Electronics,Headphones,Online,8,2400,10,17280.0,4142.89
+ORD-11297,2024-05-28,South,Stationery,Notebook Pack,Retail,8,320,10,2304.0,480.79
+ORD-11502,2024-05-29,South,Electronics,Smartwatch,Online,5,6500,5,30875.0,7731.94
+ORD-11441,2024-05-29,South,Accessories,Backpack,Online,5,1500,0,7500.0,1508.1
+ORD-11145,2024-05-29,West,Furniture,Office Chair,Partner,7,7200,10,45360.0,10556.91
+ORD-10231,2024-05-30,West,Furniture,Office Chair,Retail,8,7200,20,46080.0,9334.51
+ORD-10035,2024-05-30,West,Stationery,Notebook Pack,Retail,6,320,0,1920.0,477.09
+ORD-10983,2024-05-31,East,Stationery,Notebook Pack,Retail,3,320,10,864.0,98.48
+ORD-11267,2024-05-31,North,Stationery,Notebook Pack,Retail,6,320,0,1920.0,579.21
+ORD-11443,2024-06-01,West,Stationery,Notebook Pack,Online,6,320,5,1824.0,366.54
+ORD-11151,2024-06-02,East,Stationery,Notebook Pack,Retail,1,320,0,320.0,64.01
+ORD-11323,2024-06-03,West,Furniture,Study Desk,Retail,5,9800,5,46550.0,9824.24
+ORD-10021,2024-06-03,West,Accessories,Backpack,Online,7,1500,0,10500.0,2433.55
+ORD-11467,2024-06-03,North,Accessories,Backpack,Online,1,1500,5,1425.0,310.6
+ORD-11238,2024-06-03,South,Furniture,Office Chair,Partner,8,7200,0,57600.0,14473.53
+ORD-10629,2024-06-03,West,Furniture,Office Chair,Partner,4,7200,15,24480.0,3943.31
+ORD-11203,2024-06-04,East,Accessories,Backpack,Retail,8,1500,20,9600.0,2997.23
+ORD-10710,2024-06-04,South,Electronics,Headphones,Retail,7,2400,5,15960.0,3171.83
+ORD-11050,2024-06-05,South,Furniture,Office Chair,Online,2,7200,5,13680.0,2023.49
+ORD-11577,2024-06-05,West,Accessories,Backpack,Retail,6,1500,0,9000.0,2492.24
+ORD-11290,2024-06-05,West,Furniture,Office Chair,Online,8,7200,0,57600.0,13180.03
+ORD-11538,2024-06-06,West,Electronics,Smartwatch,Retail,7,6500,0,45500.0,10233.96
+ORD-10024,2024-06-06,West,Electronics,Headphones,Online,5,2400,0,12000.0,2244.48
+ORD-11397,2024-06-07,West,Electronics,Smartwatch,Partner,5,6500,0,32500.0,6855.32
+ORD-10757,2024-06-08,East,Stationery,Notebook Pack,Online,1,320,10,288.0,46.88
+ORD-11014,2024-06-08,North,Electronics,Headphones,Online,8,2400,0,19200.0,6863.71
+ORD-10511,2024-06-09,South,Accessories,Backpack,Online,7,1500,0,10500.0,2814.25
+ORD-10560,2024-06-09,West,Electronics,Headphones,Retail,1,2400,10,2160.0,293.23
+ORD-10184,2024-06-09,East,Furniture,Study Desk,Retail,7,9800,10,61740.0,11391.49
+ORD-10911,2024-06-09,West,Furniture,Study Desk,Partner,7,9800,5,65170.0,16058.3
+ORD-11341,2024-06-10,East,Stationery,Notebook Pack,Online,2,320,10,576.0,125.57
+ORD-10125,2024-06-11,South,Electronics,Headphones,Online,1,2400,15,2040.0,353.88
+ORD-11097,2024-06-11,South,Stationery,Notebook Pack,Retail,6,320,5,1824.0,433.01
+ORD-10736,2024-06-12,South,Electronics,Headphones,Retail,4,2400,10,8640.0,1092.35
+ORD-10649,2024-06-12,South,Stationery,Notebook Pack,Partner,4,320,0,1280.0,255.49
+ORD-11053,2024-06-12,North,Electronics,Laptop,Online,8,54000,0,432000.0,101958.7
+ORD-11474,2024-06-13,South,Electronics,Headphones,Retail,2,2400,0,4800.0,912.25
+ORD-10016,2024-06-15,East,Electronics,Headphones,Retail,2,2400,0,4800.0,1256.54
+ORD-10737,2024-06-15,South,Accessories,Backpack,Online,2,1500,15,2550.0,641.89
+ORD-11262,2024-06-15,South,Stationery,Notebook Pack,Online,1,320,15,272.0,57.29
+ORD-10622,2024-06-15,East,Stationery,Notebook Pack,Online,7,320,5,2128.0,554.88
+ORD-10482,2024-06-15,East,Furniture,Office Chair,Online,6,7200,0,43200.0,14074.41
+ORD-10034,2024-06-16,East,Electronics,Laptop,Online,2,54000,0,108000.0,24094.61
+ORD-10392,2024-06-17,West,Stationery,Notebook Pack,Retail,3,320,10,864.0,139.07
+ORD-10348,2024-06-17,North,Electronics,Smartwatch,Retail,3,6500,15,16575.0,2770.96
+ORD-10614,2024-06-18,South,Electronics,Headphones,,4,2400,10,8640.0,2096.33
+ORD-10692,2024-06-19,East,Electronics,Headphones,Online,7,2400,5,15960.0,2784.49
+ORD-10899,2024-06-20,North,Electronics,Smartwatch,Online,1,6500,15,5525.0,1133.72
+ORD-10798,2024-06-21,East,Electronics,Headphones,Online,8,2400,20,15360.0,1725.74
+ORD-10417,2024-06-22,East,Accessories,Backpack,Online,3,1500,0,4500.0,1196.2
+ORD-11367,2024-06-24,South,Furniture,Office Chair,Retail,6,7200,0,43200.0,16749.95
+ORD-11530,2024-06-24,North,Furniture,Study Desk,Online,5,9800,0,49000.0,14255.92
+ORD-10980,2024-06-24,South,Electronics,Laptop,,1,54000,0,54000.0,13212.94
+ORD-10982,2024-06-24,North,Electronics,Laptop,Online,5,54000,0,270000.0,63824.82
+ORD-10051,2024-06-25,West,Electronics,Headphones,Online,5,2400,0,12000.0,3257.22
+ORD-10142,2024-06-25,North,Electronics,Smartwatch,Retail,3,6500,15,16575.0,4547.02
+ORD-10665,2024-06-26,North,Electronics,Headphones,Retail,1,2400,0,2400.0,658.09
+ORD-11525,2024-06-26,East,Electronics,Laptop,Retail,4,54000,20,172800.0,24874.39
+ORD-11137,2024-06-26,West,Electronics,Headphones,Online,4,2400,5,9120.0,961.27
+ORD-10603,2024-06-27,South,Furniture,Study Desk,Online,5,9800,15,41650.0,11333.13
+ORD-10806,2024-06-27,South,Electronics,Headphones,Online,8,2400,5,18240.0,2662.85
+ORD-11445,2024-06-28,North,Furniture,Office Chair,Online,3,7200,0,21600.0,7497.27
+ORD-11506,2024-06-28,North,Accessories,Backpack,Partner,1,1500,0,1500.0,398.6
+ORD-10394,2024-06-28,North,Stationery,Notebook Pack,Partner,2,320,5,608.0,113.26
+ORD-11106,2024-06-29,West,Electronics,Laptop,Retail,3,54000,0,162000.0,38929.96
+ORD-10357,2024-06-29,South,Stationery,Notebook Pack,Online,2,320,20,512.0,78.15
+ORD-10816,2024-06-30,West,Accessories,Backpack,Retail,2,1500,0,3000.0,846.94
+ORD-10005,2024-06-30,West,Accessories,Backpack,Retail,4,1500,15,5100.0,747.36
+ORD-10838,2024-06-30,East,Electronics,Headphones,Online,7,2400,10,15120.0,2346.29
+ORD-10215,2024-06-30,South,Stationery,Notebook Pack,Partner,8,320,20,2048.0,337.19
+ORD-11215,2024-06-30,East,Electronics,Smartwatch,Partner,8,6500,15,44200.0,2246.5
+ORD-10166,2024-07-01,West,Electronics,Laptop,Retail,5,54000,10,243000.0,47207.65
+ORD-10402,2024-07-02,West,Electronics,Smartwatch,Retail,3,6500,0,19500.0,5438.31
+ORD-10167,2024-07-02,West,Accessories,Backpack,Retail,2,1500,10,2700.0,607.67
+ORD-10506,2024-07-02,West,Electronics,Smartwatch,Partner,4,6500,15,22100.0,4467.41
+ORD-10068,2024-07-02,West,Furniture,Office Chair,Partner,3,7200,0,21600.0,5495.32
+ORD-11164,2024-07-02,South,Electronics,Laptop,Online,8,54000,20,345600.0,42924.04
+ORD-10697,2024-07-02,West,Stationery,Notebook Pack,Online,5,320,5,1520.0,364.59
+ORD-11119,2024-07-03,West,Electronics,Headphones,Partner,7,2400,20,13440.0,3173.22
+ORD-11249,2024-07-03,East,Electronics,Headphones,Partner,3,2400,5,6840.0,1227.63
+ORD-10955,2024-07-03,East,Electronics,Headphones,Retail,4,2400,5,9120.0,2564.91
+ORD-11340,2024-07-05,West,Electronics,Smartwatch,Partner,3,6500,15,16575.0,1822.21
+ORD-10700,2024-07-05,West,Accessories,Backpack,Online,4,1500,5,5700.0,918.13
+ORD-11132,2024-07-05,West,Furniture,Office Chair,Online,5,7200,10,32400.0,7604.12
+ORD-11479,2024-07-05,North,Furniture,Study Desk,Retail,4,9800,20,31360.0,7608.89
+ORD-10609,2024-07-05,South,Stationery,Notebook Pack,Retail,8,320,15,2176.0,330.29
+ORD-11309,2024-07-06,North,Electronics,Smartwatch,Retail,6,6500,0,39000.0,9646.41
+ORD-10318,2024-07-06,South,Electronics,Laptop,Online,7,54000,0,378000.0,91085.94
+ORD-10168,2024-07-06,West,Furniture,Study Desk,Online,6,9800,0,58800.0,11876.63
+ORD-10951,2024-07-06,West,Accessories,Backpack,Online,8,1500,0,12000.0,1946.07
+ORD-10406,2024-07-07,North,Electronics,Smartwatch,Online,2,6500,0,13000.0,3388.29
+ORD-11083,2024-07-07,North,Electronics,Headphones,Retail,7,2400,20,13440.0,1737.21
+ORD-10134,2024-07-08,South,Stationery,Notebook Pack,Online,3,320,0,960.0,344.44
+ORD-10545,2024-07-10,West,Electronics,Smartwatch,Retail,5,6500,10,29250.0,7164.62
+ORD-11183,2024-07-11,North,Stationery,Notebook Pack,Retail,3,320,15,816.0,153.46
+ORD-10033,2024-07-11,West,Accessories,Backpack,Online,6,1500,0,9000.0,1827.58
+ORD-10400,2024-07-12,East,Electronics,Laptop,Online,5,54000,0,270000.0,49941.82
+ORD-10044,2024-07-12,South,Electronics,Headphones,Retail,3,2400,0,7200.0,2026.77
+ORD-11006,2024-07-13,West,Furniture,Office Chair,Retail,7,7200,10,45360.0,5938.66
+ORD-10904,2024-07-13,South,Electronics,Headphones,Retail,7,2400,15,14280.0,2039.22
+ORD-10896,2024-07-14,West,Electronics,Headphones,Retail,8,2400,15,16320.0,3711.62
+ORD-10510,2024-07-15,East,Stationery,Notebook Pack,Retail,2,320,0,640.0,89.56
+ORD-10946,2024-07-15,South,Electronics,Smartwatch,Partner,3,6500,0,19500.0,4566.53
+ORD-10172,2024-07-15,East,Electronics,Laptop,Online,7,54000,0,378000.0,114027.11
+ORD-10548,2024-07-16,East,Electronics,Headphones,Online,3,2400,15,6120.0,1028.71
+ORD-10056,2024-07-17,South,Furniture,Office Chair,Online,3,7200,10,19440.0,2668.54
+ORD-10113,2024-07-17,South,Electronics,Laptop,Retail,3,54000,5,153900.0,36460.26
+ORD-11065,2024-07-17,South,Electronics,Headphones,Retail,6,2400,10,12960.0,1596.05
+ORD-10150,2024-07-19,North,Stationery,Notebook Pack,Partner,4,320,0,1280.0,216.0
+ORD-10926,2024-07-20,South,Furniture,Study Desk,Online,8,9800,15,66640.0,14567.85
+ORD-11022,2024-07-21,East,Electronics,Smartwatch,Partner,6,6500,0,39000.0,9475.72
+ORD-11421,2024-07-21,East,Furniture,Study Desk,Retail,2,9800,0,19600.0,5817.35
+ORD-10768,2024-07-22,West,Accessories,Backpack,Retail,7,1500,10,9450.0,1849.83
+ORD-11081,2024-07-22,West,Accessories,Backpack,Online,8,1500,20,9600.0,1857.52
+ORD-10405,2024-07-23,South,Furniture,Office Chair,,7,7200,10,45360.0,10147.23
+ORD-10540,2024-07-24,North,Stationery,Notebook Pack,Online,8,320,15,2176.0,387.21
+ORD-11475,2024-07-24,North,Stationery,Notebook Pack,Retail,2,320,5,608.0,135.15
+ORD-11568,2024-07-26,West,Stationery,Notebook Pack,Online,1,320,0,320.0,57.7
+ORD-11228,2024-07-27,South,Electronics,Headphones,Retail,2,2400,5,4560.0,661.13
+ORD-10205,2024-07-27,West,Electronics,Smartwatch,Online,7,6500,0,45500.0,9637.63
+ORD-10564,2024-07-27,North,Electronics,Smartwatch,Retail,6,6500,15,33150.0,6407.69
+ORD-11576,2024-07-27,South,Electronics,Smartwatch,Retail,8,6500,20,41600.0,7425.72
+ORD-10188,2024-07-28,West,Stationery,Notebook Pack,Online,5,320,0,1600.0,340.3
+ORD-10264,2024-07-29,South,Furniture,Office Chair,Online,7,7200,20,40320.0,7255.65
+ORD-11404,2024-07-29,East,Furniture,Study Desk,Partner,8,9800,0,78400.0,20611.38
+ORD-10401,2024-07-29,South,Electronics,Headphones,Online,3,2400,0,7200.0,2154.66
+ORD-11370,2024-07-30,North,Electronics,Headphones,Retail,4,2400,0,9600.0,2969.37
+ORD-11067,2024-07-31,East,Electronics,Smartwatch,Online,7,6500,10,40950.0,7516.53
+ORD-11423,2024-08-02,East,Electronics,Laptop,Partner,4,54000,10,194400.0,42473.28
+ORD-10923,2024-08-04,West,Accessories,Backpack,Retail,8,1500,10,10800.0,3008.84
+ORD-11079,2024-08-05,East,Stationery,Notebook Pack,Online,4,320,10,1152.0,200.77
+ORD-10224,2024-08-06,West,Furniture,Study Desk,Online,2,9800,5,18620.0,4897.96
+ORD-10262,2024-08-06,South,Electronics,Headphones,Online,5,2400,10,10800.0,2673.33
+ORD-10501,2024-08-07,North,Electronics,Smartwatch,Retail,2,6500,10,11700.0,2142.23
+ORD-10147,2024-08-07,East,Accessories,Backpack,Retail,4,1500,15,5100.0,1072.56
+ORD-11501,2024-08-07,North,Stationery,Notebook Pack,Partner,1,320,0,320.0,56.04
+ORD-10843,2024-08-07,West,Electronics,Smartwatch,Retail,4,6500,5,24700.0,5716.09
+ORD-11541,2024-08-08,South,Electronics,Headphones,Online,4,2400,10,8640.0,903.69
+ORD-10990,2024-08-08,West,Electronics,Smartwatch,Online,4,6500,5,24700.0,5238.18
+ORD-10712,2024-08-09,North,Electronics,Smartwatch,Retail,4,6500,0,26000.0,6140.64
+ORD-11062,2024-08-09,West,Furniture,Office Chair,Online,1,7200,20,5760.0,739.35
+ORD-10055,2024-08-09,East,Stationery,Notebook Pack,Retail,2,320,10,576.0,66.92
+ORD-11257,2024-08-09,East,Furniture,Study Desk,Partner,8,9800,15,66640.0,13393.29
+ORD-11294,2024-08-11,South,Stationery,Notebook Pack,Online,5,320,0,1600.0,358.1
+ORD-11213,2024-08-11,South,Electronics,Smartwatch,Online,2,6500,10,11700.0,3585.49
+ORD-10333,2024-08-12,East,Electronics,Smartwatch,Partner,5,6500,5,30875.0,7320.19
+ORD-11549,2024-08-13,North,Furniture,Office Chair,Online,2,7200,5,13680.0,3578.39
+ORD-10109,2024-08-13,East,Accessories,Backpack,Retail,5,1500,20,6000.0,1277.3
+ORD-11279,2024-08-13,West,Electronics,Smartwatch,Online,7,6500,0,45500.0,9908.71
+ORD-10441,2024-08-13,North,Electronics,Headphones,Retail,4,2400,0,9600.0,2626.92
+ORD-11591,2024-08-14,North,Electronics,Headphones,Retail,8,2400,15,16320.0,2766.6
+ORD-11389,2024-08-14,West,Electronics,Headphones,Retail,1,2400,0,2400.0,635.81
+ORD-10176,2024-08-15,South,Electronics,Headphones,Online,7,2400,15,14280.0,2355.54
+ORD-10458,2024-08-15,North,Furniture,Study Desk,Partner,5,9800,20,39200.0,4507.78
+ORD-10028,2024-08-15,East,Accessories,Backpack,Online,5,1500,10,6750.0,557.34
+ORD-11121,2024-08-16,West,Electronics,Smartwatch,Online,1,6500,0,6500.0,2092.21
+ORD-10328,2024-08-16,South,Electronics,Laptop,Online,1,54000,0,54000.0,13021.96
+ORD-11254,2024-08-16,West,Furniture,Study Desk,Online,2,9800,10,17640.0,3846.13
+ORD-10090,2024-08-17,South,Accessories,Backpack,Online,6,1500,10,8100.0,2168.91
+ORD-10915,2024-08-17,West,Electronics,Smartwatch,Online,3,6500,20,15600.0,2556.88
+ORD-11563,2024-08-18,East,Electronics,Smartwatch,Online,6,6500,15,33150.0,4714.31
+ORD-10611,2024-08-19,East,Furniture,Office Chair,Online,5,7200,0,36000.0,8190.73
+ORD-11033,2024-08-20,North,Furniture,Office Chair,Partner,8,7200,5,54720.0,14268.08
+ORD-10597,2024-08-20,West,Stationery,Notebook Pack,Retail,8,320,0,2560.0,640.41
+ORD-10298,2024-08-20,South,Electronics,Laptop,Online,5,54000,5,256500.0,54825.72
+ORD-11600,2024-08-22,East,Electronics,Smartwatch,Online,6,6500,0,39000.0,8516.31
+ORD-10324,2024-08-22,North,Electronics,Headphones,Retail,1,2400,5,2280.0,439.03
+ORD-10281,2024-08-23,West,Stationery,Notebook Pack,Online,7,320,5,2128.0,395.64
+ORD-11281,2024-08-23,West,Accessories,Backpack,Retail,4,1500,10,5400.0,520.13
+ORD-10500,2024-08-24,South,Electronics,Headphones,Retail,7,2400,5,15960.0,3311.59
+ORD-10913,2024-08-24,South,Electronics,Headphones,Retail,7,2400,5,15960.0,2936.57
+ORD-10790,2024-08-25,East,Electronics,Laptop,Retail,6,54000,0,324000.0,85074.48
+ORD-11237,2024-08-25,East,Electronics,Laptop,Online,4,54000,0,216000.0,46985.5
+ORD-10623,2024-08-25,West,Stationery,Notebook Pack,Retail,5,320,0,1600.0,437.2
+ORD-11545,2024-08-26,West,Electronics,Headphones,Partner,1,2400,10,2160.0,577.2
+ORD-11058,2024-08-26,South,Electronics,Headphones,Online,1,2400,0,2400.0,574.39
+ORD-10491,2024-08-26,East,Furniture,Study Desk,Online,4,9800,15,33320.0,3169.2
+ORD-10636,2024-08-27,East,Electronics,Smartwatch,Partner,2,6500,5,12350.0,2407.87
+ORD-10793,2024-08-28,West,Electronics,Smartwatch,Retail,1,6500,5,6175.0,1482.22
+ORD-10670,2024-08-29,South,Furniture,Study Desk,Online,8,9800,15,66640.0,11127.01
+ORD-10434,2024-08-30,North,Electronics,Smartwatch,Retail,3,6500,0,19500.0,4628.29
+ORD-10881,2024-08-30,North,Electronics,Headphones,Retail,6,2400,5,13680.0,2986.27
+ORD-10173,2024-08-30,West,Accessories,Backpack,Online,2,1500,0,3000.0,822.22
+ORD-10343,2024-08-31,North,Electronics,Smartwatch,Retail,7,6500,15,38675.0,9528.46
+ORD-10521,2024-09-01,East,Stationery,Notebook Pack,Partner,4,320,10,1152.0,185.08
+ORD-10964,2024-09-01,South,Electronics,Smartwatch,Online,5,6500,5,30875.0,12182.6
+ORD-11197,2024-09-02,North,Accessories,Backpack,Online,2,1500,20,2400.0,304.8
+ORD-11152,2024-09-02,North,Electronics,Headphones,Online,6,2400,5,13680.0,3228.25
+ORD-10238,2024-09-03,East,Furniture,Study Desk,Online,6,9800,0,58800.0,15124.5
+ORD-10263,2024-09-04,North,Electronics,Smartwatch,Partner,2,6500,15,11050.0,2014.1
+ORD-10986,2024-09-04,West,Electronics,Smartwatch,Online,4,6500,0,26000.0,7035.8
+ORD-10404,2024-09-05,West,Furniture,Office Chair,Online,2,7200,10,12960.0,2471.09
+ORD-10355,2024-09-05,East,Stationery,Notebook Pack,,8,320,10,2304.0,485.91
+ORD-10610,2024-09-06,South,Furniture,Study Desk,Online,3,9800,0,29400.0,6096.69
+ORD-10811,2024-09-06,North,Furniture,Study Desk,Online,7,9800,5,65170.0,10563.46
+ORD-11269,2024-09-07,North,Stationery,Notebook Pack,Retail,1,320,5,304.0,20.18
+ORD-10887,2024-09-08,North,Stationery,Notebook Pack,Partner,8,320,15,2176.0,422.97
+ORD-11092,2024-09-08,East,Furniture,Office Chair,Retail,2,7200,0,14400.0,3260.86
+ORD-10060,2024-09-09,East,Furniture,Study Desk,Online,6,9800,0,58800.0,17933.23
+ORD-11128,2024-09-09,North,Electronics,Smartwatch,Online,3,6500,0,19500.0,5839.3
+ORD-11012,2024-09-11,West,Furniture,Office Chair,Online,1,7200,15,6120.0,1036.45
+ORD-10621,2024-09-11,North,Electronics,Headphones,Partner,6,2400,10,12960.0,1497.91
+ORD-10586,2024-09-11,East,Furniture,Office Chair,Partner,6,7200,0,43200.0,7099.15
+ORD-10770,2024-09-11,North,Electronics,Laptop,Online,3,54000,0,162000.0,29034.87
+ORD-10738,2024-09-11,East,Stationery,Notebook Pack,Partner,2,320,15,544.0,57.61
+ORD-10699,2024-09-11,West,Electronics,Laptop,Retail,7,54000,5,359100.0,52389.77
+ORD-10305,2024-09-12,East,Electronics,Laptop,Retail,3,54000,5,153900.0,38111.64
+ORD-10650,2024-09-12,West,Electronics,Headphones,Partner,8,2400,0,19200.0,4212.48
+ORD-10721,2024-09-12,South,Furniture,Study Desk,Online,1,9800,20,7840.0,898.02
+ORD-10132,2024-09-12,South,Electronics,Smartwatch,Online,1,6500,10,5850.0,1291.39
+ORD-11157,2024-09-13,North,Electronics,Laptop,Online,6,54000,5,307800.0,77984.96
+ORD-11229,2024-09-14,North,Accessories,Backpack,Online,2,1500,5,2850.0,671.39
+ORD-10960,2024-09-14,South,Accessories,Backpack,Online,6,1500,0,9000.0,1485.37
+ORD-11071,2024-09-14,West,Stationery,Notebook Pack,Partner,4,320,10,1152.0,203.49
+ORD-11289,2024-09-14,West,Electronics,Laptop,Online,1,54000,0,54000.0,15517.75
+ORD-11220,2024-09-16,South,Furniture,Study Desk,Partner,8,9800,0,78400.0,18424.25
+ORD-10452,2024-09-17,West,Accessories,Backpack,Retail,2,1500,20,2400.0,398.77
+ORD-10042,2024-09-17,South,Electronics,Headphones,Retail,3,2400,5,6840.0,1582.54
+ORD-10228,2024-09-17,North,Accessories,Backpack,Retail,1,1500,5,1425.0,250.79
+ORD-10462,2024-09-18,West,Furniture,Office Chair,Partner,6,7200,5,41040.0,12253.51
+ORD-10973,2024-09-18,North,Electronics,Laptop,Partner,4,54000,5,205200.0,48822.59
+ORD-10418,2024-09-18,East,Stationery,Notebook Pack,Retail,1,320,5,304.0,57.67
+ORD-10445,2024-09-19,South,Electronics,Headphones,Online,6,2400,10,12960.0,2861.03
+ORD-10869,2024-09-20,North,Electronics,Headphones,Online,6,2400,10,12960.0,2069.8
+ORD-11212,2024-09-20,West,Electronics,Headphones,Online,6,2400,10,12960.0,3047.14
+ORD-10272,2024-09-22,West,Furniture,Office Chair,Partner,3,7200,0,21600.0,5078.92
+ORD-10999,2024-09-22,North,Furniture,Office Chair,Online,4,7200,5,27360.0,6389.52
+ORD-10761,2024-09-24,North,Furniture,Office Chair,Retail,5,7200,0,36000.0,7644.7
+ORD-11478,2024-09-24,South,Electronics,Smartwatch,Online,5,6500,0,32500.0,9221.76
+ORD-10961,2024-09-24,North,Stationery,Notebook Pack,Retail,3,320,0,960.0,169.38
+ORD-10169,2024-09-25,North,Accessories,Backpack,Partner,6,1500,15,7650.0,1725.38
+ORD-10528,2024-09-25,South,Electronics,Headphones,Partner,2,2400,5,4560.0,952.64
+ORD-11127,2024-09-27,North,Accessories,Backpack,Online,4,1500,5,5700.0,1730.38
+ORD-10532,2024-09-27,North,Electronics,Headphones,Retail,4,2400,5,9120.0,2176.4
+ORD-10854,2024-09-28,West,Electronics,Smartwatch,Online,2,6500,0,13000.0,4238.6
+ORD-11517,2024-09-29,North,Accessories,Backpack,Online,6,1500,5,8550.0,2515.77
+ORD-10828,2024-09-30,North,Electronics,Headphones,Online,8,2400,15,16320.0,2388.3
+ORD-11178,2024-09-30,North,Stationery,Notebook Pack,Online,8,320,10,2304.0,494.33
+ORD-10487,2024-10-01,West,Electronics,Smartwatch,Online,8,6500,0,52000.0,11144.07
+ORD-10685,2024-10-01,North,Stationery,Notebook Pack,Retail,4,320,5,1216.0,188.9
+ORD-11569,2024-10-02,East,Stationery,Notebook Pack,Retail,11,320,5,3344.0,839.14
+ORD-10045,2024-10-02,North,Electronics,Headphones,Retail,11,2400,0,26400.0,7242.11
+ORD-10723,2024-10-02,East,Electronics,Laptop,Online,5,54000,0,270000.0,52245.78
+ORD-10410,2024-10-02,South,Electronics,Smartwatch,Retail,8,6500,0,52000.0,14689.2
+ORD-10866,2024-10-02,West,Electronics,Headphones,Online,6,2400,20,11520.0,3086.91
+ORD-10351,2024-10-03,West,Electronics,Headphones,Partner,8,2400,0,19200.0,4574.6
+ORD-11288,2024-10-04,North,Electronics,Laptop,Retail,4,54000,0,216000.0,43352.29
+ORD-11570,2024-10-05,East,Stationery,Notebook Pack,Partner,8,320,15,2176.0,452.7
+ORD-11248,2024-10-05,North,Furniture,Office Chair,Online,5,7200,5,34200.0,8826.7
+ORD-10101,2024-10-06,North,Furniture,Office Chair,Online,9,7200,0,64800.0,16834.36
+ORD-10279,2024-10-06,South,Electronics,Smartwatch,Retail,9,6500,0,58500.0,17503.02
+ORD-10026,2024-10-07,North,Electronics,Headphones,Retail,7,2400,10,15120.0,2728.3
+ORD-10052,2024-10-08,East,Accessories,Backpack,Retail,11,1500,10,14850.0,2856.09
+ORD-10850,2024-10-08,South,Furniture,Study Desk,Retail,9,9800,15,74970.0,17454.72
+ORD-10408,2024-10-08,West,Furniture,Office Chair,Retail,6,7200,0,43200.0,12858.45
+ORD-11513,2024-10-09,North,Electronics,Smartwatch,Retail,8,6500,20,41600.0,8904.26
+ORD-10788,2024-10-09,North,Electronics,Headphones,Retail,9,2400,20,17280.0,3142.76
+ORD-10290,2024-10-10,North,Electronics,Smartwatch,Retail,9,6500,10,52650.0,9751.51
+ORD-10530,2024-10-12,South,Electronics,Laptop,Online,11,54000,0,594000.0,175016.98
+ORD-11198,2024-10-13,North,Electronics,Smartwatch,Partner,9,6500,0,58500.0,8701.62
+ORD-11354,2024-10-13,East,Furniture,Study Desk,Online,6,9800,0,58800.0,11271.87
+ORD-11265,2024-10-13,East,Stationery,Notebook Pack,Retail,11,320,0,3520.0,717.5
+ORD-10319,2024-10-14,South,Furniture,Office Chair,Online,9,7200,15,55080.0,11094.56
+ORD-10792,2024-10-15,East,Electronics,Headphones,Online,10,2400,10,21600.0,3833.51
+ORD-11380,2024-10-15,West,Electronics,Headphones,Online,8,2400,10,17280.0,5016.73
+ORD-10453,2024-10-16,North,Furniture,Study Desk,Online,8,9800,0,78400.0,17027.36
+ORD-10108,2024-10-16,North,Furniture,Office Chair,Partner,9,7200,0,64800.0,11809.19
+ORD-10193,2024-10-17,North,Electronics,Headphones,Online,7,2400,0,16800.0,3752.1
+ORD-10842,2024-10-17,North,Furniture,Study Desk,Retail,8,9800,5,74480.0,16082.65
+ORD-11066,2024-10-17,West,Electronics,Headphones,Online,10,2400,0,24000.0,3810.72
+ORD-11348,2024-10-18,South,Stationery,Notebook Pack,Retail,9,320,10,2592.0,491.26
+ORD-10667,2024-10-18,South,Electronics,Headphones,Partner,7,2400,10,15120.0,3481.33
+ORD-11166,2024-10-18,North,Electronics,Laptop,Online,6,54000,20,259200.0,35561.35
+ORD-10826,2024-10-18,South,Accessories,Backpack,Retail,5,1500,15,6375.0,1406.01
+ORD-10143,2024-10-19,West,Electronics,Laptop,,4,54000,10,194400.0,42371.48
+ORD-10575,2024-10-19,West,Electronics,Smartwatch,Online,10,6500,5,61750.0,17915.15
+ORD-10157,2024-10-21,East,Electronics,Headphones,Retail,6,2400,0,14400.0,2547.62
+ORD-10677,2024-10-21,East,Electronics,Headphones,Retail,9,2400,20,17280.0,4106.43
+ORD-10630,2024-10-22,South,Furniture,Study Desk,Retail,9,9800,0,88200.0,18394.18
+ORD-10518,2024-10-23,North,Electronics,Headphones,Partner,7,2400,10,15120.0,3399.82
+ORD-10673,2024-10-23,North,Electronics,Smartwatch,Online,4,6500,15,22100.0,2349.0
+ORD-10728,2024-10-23,West,Furniture,Office Chair,Retail,7,7200,15,42840.0,10808.01
+ORD-10094,2024-10-23,West,Stationery,Notebook Pack,Online,10,320,5,3040.0,612.1
+ORD-11144,2024-10-23,West,Electronics,Laptop,Partner,6,54000,5,307800.0,43436.71
+ORD-11426,2024-10-24,South,Furniture,Office Chair,Partner,9,7200,20,51840.0,-451.09
+ORD-10962,2024-10-24,North,Electronics,Headphones,Online,4,2400,0,9600.0,
+ORD-10477,2024-10-24,West,Stationery,Notebook Pack,Retail,7,320,5,2128.0,380.67
+ORD-10073,2024-10-24,West,Electronics,Headphones,Online,7,2400,15,14280.0,3353.57
+ORD-10941,2024-10-25,South,Electronics,Smartwatch,Retail,9,6500,20,46800.0,8620.43
+ORD-11507,2024-10-25,East,Furniture,Office Chair,,7,7200,10,45360.0,7176.95
+ORD-10857,2024-10-26,North,Furniture,Office Chair,Retail,5,7200,0,36000.0,8368.76
+ORD-10618,2024-10-26,South,Electronics,Headphones,Retail,11,2400,10,23760.0,3503.1
+ORD-10835,2024-10-26,North,Accessories,Backpack,Retail,8,1500,20,9600.0,2501.39
+ORD-10654,2024-10-26,South,Electronics,Smartwatch,,7,6500,5,43225.0,10387.11
+ORD-11082,2024-10-26,North,Electronics,Laptop,Retail,4,54000,0,216000.0,42535.86
+ORD-10782,2024-10-27,West,Accessories,Backpack,Retail,8,1500,5,11400.0,3617.95
+ORD-10197,2024-10-27,West,Electronics,Smartwatch,Retail,6,6500,15,33150.0,8075.86
+ORD-10438,2024-10-27,West,Electronics,Smartwatch,Online,8,6500,0,52000.0,11757.08
+ORD-11438,2024-10-28,West,Furniture,Office Chair,Retail,6,7200,5,41040.0,8813.38
+ORD-11465,2024-10-29,North,Stationery,Notebook Pack,Retail,10,320,0,3200.0,797.09
+ORD-11487,2024-10-29,South,Electronics,Headphones,Online,11,2400,10,23760.0,5030.05
+ORD-10905,2024-10-30,South,Stationery,Notebook Pack,Retail,5,320,0,1600.0,351.69
+ORD-10496,2024-10-30,West,Stationery,Notebook Pack,Retail,7,320,5,2128.0,528.05
+ORD-10350,2024-10-30,West,Electronics,Laptop,Partner,7,54000,15,321300.0,52712.85
+ORD-11285,2024-10-30,South,Furniture,Study Desk,Online,6,9800,15,49980.0,9604.86
+ORD-11283,2024-11-01,West,Stationery,Notebook Pack,Retail,48,320,0,15360.0,4058.72
+ORD-11209,2024-11-02,East,Accessories,Backpack,Online,5,1500,10,6750.0,1136.21
+ORD-10117,2024-11-02,East,Electronics,Headphones,Online,4,2400,0,9600.0,2911.72
+ORD-10639,2024-11-02,West,Accessories,Backpack,Partner,7,1500,15,8925.0,1263.67
+ORD-10183,2024-11-03,North,Electronics,Laptop,Retail,10,54000,0,540000.0,149663.9
+ORD-11480,2024-11-04,South,Electronics,Headphones,Online,11,2400,10,23760.0,5275.06
+ORD-10292,2024-11-04,East,Electronics,Headphones,Partner,6,2400,10,12960.0,3995.21
+ORD-10619,2024-11-04,East,Electronics,Headphones,Retail,8,2400,10,17280.0,
+ORD-10749,2024-11-04,North,Stationery,Notebook Pack,Retail,7,320,10,2016.0,407.75
+ORD-11277,2024-11-04,South,Electronics,Laptop,Online,9,54000,0,486000.0,120582.15
+ORD-10235,2024-11-04,North,Furniture,Study Desk,Retail,8,9800,0,78400.0,24179.47
+ORD-10002,2024-11-05,West,Stationery,Notebook Pack,Retail,7,320,5,2128.0,454.8
+ORD-10373,2024-11-07,North,Electronics,Laptop,Partner,11,54000,5,564300.0,
+ORD-11226,2024-11-07,West,Stationery,Notebook Pack,Online,7,320,0,2240.0,555.41
+ORD-10444,2024-11-08,South,Electronics,Headphones,Online,5,2400,0,12000.0,3255.32
+ORD-10049,2024-11-09,South,Stationery,Notebook Pack,Retail,8,320,0,2560.0,658.68
+ORD-11497,2024-11-12,West,Electronics,Headphones,Online,7,2400,0,16800.0,3596.62
+ORD-10442,2024-11-12,South,Stationery,Notebook Pack,Online,4,320,5,1216.0,208.09
+ORD-11562,2024-11-12,North,Electronics,Laptop,Retail,4,54000,15,183600.0,20409.64
+ORD-11565,2024-11-12,North,Electronics,Laptop,Online,10,54000,0,540000.0,97317.54
+ORD-11328,2024-11-12,South,Electronics,Laptop,Retail,7,54000,15,321300.0,68757.61
+ORD-10675,2024-11-13,West,Electronics,Laptop,Online,8,54000,20,345600.0,59614.61
+ORD-10541,2024-11-13,North,Furniture,Study Desk,Retail,10,9800,0,98000.0,24660.55
+ORD-10875,2024-11-13,East,Electronics,Headphones,Retail,8,2400,5,18240.0,2613.08
+ORD-11481,2024-11-14,East,Furniture,Office Chair,Retail,4,7200,15,24480.0,6563.12
+ORD-11514,2024-11-14,South,Electronics,Smartwatch,Retail,11,6500,15,60775.0,6967.87
+ORD-10470,2024-11-15,South,Accessories,Backpack,Retail,11,1500,15,14025.0,2535.91
+ORD-11596,2024-11-16,West,Electronics,Headphones,,8,2400,5,18240.0,4268.75
+ORD-10323,2024-11-17,North,Stationery,Notebook Pack,Partner,4,320,0,1280.0,254.99
+ORD-11078,2024-11-18,West,Accessories,Backpack,Retail,4,1500,20,4800.0,1255.34
+ORD-10273,2024-11-18,West,Electronics,Headphones,Retail,8,2400,0,19200.0,4063.36
+ORD-10003,2024-11-18,North,Electronics,Headphones,Online,6,2400,5,13680.0,3064.27
+ORD-11023,2024-11-18,North,Electronics,Smartwatch,Online,7,6500,0,45500.0,10276.66
+ORD-11268,2024-11-19,North,Electronics,Smartwatch,Retail,11,6500,5,67925.0,14672.64
+ORD-10789,2024-11-19,North,Electronics,Laptop,Online,5,54000,0,270000.0,46884.92
+ORD-10443,2024-11-20,North,Furniture,Office Chair,Retail,7,7200,20,40320.0,8800.37
+ORD-11543,2024-11-20,North,Electronics,Headphones,Retail,7,2400,5,15960.0,3315.23
+ORD-11091,2024-11-22,North,Furniture,Study Desk,Online,5,9800,15,41650.0,4665.97
+ORD-11250,2024-11-22,North,Electronics,Smartwatch,Retail,9,6500,0,58500.0,18571.09
+ORD-10245,2024-11-22,West,Electronics,Laptop,Online,10,54000,5,513000.0,111234.03
+ORD-10821,2024-11-22,South,Stationery,Notebook Pack,Retail,8,320,0,2560.0,559.02
+ORD-10746,2024-11-22,West,Stationery,Notebook Pack,Online,11,320,0,3520.0,813.91
+ORD-10653,2024-11-22,North,Electronics,Smartwatch,Retail,5,6500,0,32500.0,8098.6
+ORD-10473,2024-11-23,North,Electronics,Smartwatch,Partner,6,6500,0,39000.0,10747.95
+ORD-11371,2024-11-25,West,Electronics,Headphones,Retail,4,2400,5,9120.0,1993.28
+ORD-11457,2024-11-25,East,Electronics,Laptop,Retail,5,54000,5,256500.0,69847.52
+ORD-10695,2024-11-25,East,Stationery,Notebook Pack,Online,5,320,0,1600.0,364.78
+ORD-10177,2024-11-25,West,Electronics,Laptop,Online,11,54000,10,534600.0,129733.94
+ORD-10129,2024-11-25,South,Stationery,Notebook Pack,Retail,10,320,0,3200.0,954.69
+ORD-10852,2024-11-26,South,Electronics,Headphones,Partner,8,2400,10,17280.0,2991.19
+ORD-10114,2024-11-27,North,Electronics,Smartwatch,Online,5,6500,10,29250.0,6353.81
+ORD-11519,2024-11-27,East,Electronics,Smartwatch,Online,8,6500,20,41600.0,6316.96
+ORD-10360,2024-11-28,West,Electronics,Smartwatch,Retail,5,6500,5,30875.0,7246.37
+ORD-11431,2024-11-29,East,Accessories,Backpack,Online,5,1500,0,7500.0,2400.81
+ORD-10814,2024-11-29,North,Electronics,Headphones,Retail,10,2400,5,22800.0,3789.84
+ORD-11077,2024-11-29,South,Electronics,Laptop,Retail,11,54000,0,594000.0,136668.24
+ORD-10928,2024-11-29,West,Furniture,Office Chair,Online,5,7200,15,30600.0,5773.02
+ORD-11041,2024-11-30,East,Furniture,Study Desk,Online,9,9800,5,83790.0,25675.06
+ORD-11470,2024-11-30,North,Stationery,Notebook Pack,Retail,5,320,5,1520.0,309.29
+ORD-11433,2024-11-30,South,Furniture,Study Desk,Online,10,9800,5,93100.0,19296.03
+ORD-10321,2024-11-30,West,Stationery,Notebook Pack,Online,8,320,0,2560.0,648.5
+ORD-10386,2024-12-01,South,Electronics,Smartwatch,Online,3,6500,5,18525.0,3650.83
+ORD-10825,2024-12-01,South,Furniture,Study Desk,Retail,8,9800,5,74480.0,14022.8
+ORD-11104,2024-12-01,West,Electronics,Laptop,Online,1,54000,0,54000.0,12460.96
+ORD-10159,2024-12-01,North,Accessories,Backpack,Online,5,1500,0,7500.0,1788.98
+ORD-10311,2024-12-02,North,Furniture,Office Chair,Online,7,7200,0,50400.0,11996.69
+ORD-10196,2024-12-02,West,Accessories,Backpack,Online,6,1500,15,7650.0,1323.67
+ORD-10187,2024-12-02,South,Electronics,Smartwatch,Retail,5,6500,10,29250.0,5820.77
+ORD-10131,2024-12-03,East,Furniture,Office Chair,,8,7200,0,57600.0,10952.47
+ORD-10550,2024-12-03,West,Electronics,Smartwatch,Online,3,6500,0,19500.0,5672.76
+ORD-10947,2024-12-04,South,Electronics,Headphones,Partner,1,2400,0,2400.0,732.68
+ORD-10454,2024-12-05,South,Stationery,Notebook Pack,Partner,6,320,5,1824.0,302.04
+ORD-10870,2024-12-05,West,Stationery,Notebook Pack,Retail,7,320,15,1904.0,469.32
+ORD-11526,2024-12-06,North,Furniture,Study Desk,Online,2,9800,5,18620.0,3600.12
+ORD-11435,2024-12-06,North,Electronics,Headphones,Online,3,2400,10,6480.0,1437.92
+ORD-11505,2024-12-06,South,Furniture,Study Desk,Retail,3,9800,0,29400.0,9621.86
+ORD-10724,2024-12-07,East,Stationery,Notebook Pack,Online,1,320,5,304.0,73.7
+ORD-10374,2024-12-08,South,Stationery,Notebook Pack,Retail,8,320,10,2304.0,342.64
+ORD-10362,2024-12-08,East,Accessories,Backpack,Retail,8,1500,20,9600.0,1104.8
+ORD-10520,2024-12-08,South,Stationery,Notebook Pack,Partner,6,320,0,1920.0,536.42
+ORD-10275,2024-12-09,East,Stationery,Notebook Pack,Retail,3,320,0,960.0,172.33
+ORD-10378,2024-12-10,East,Electronics,Headphones,Online,3,2400,15,6120.0,1440.71
+ORD-10227,2024-12-10,West,Electronics,Smartwatch,Retail,8,6500,0,52000.0,18132.31
+ORD-10025,2024-12-10,North,Electronics,Headphones,Partner,6,2400,0,14400.0,2649.25
+ORD-11223,2024-12-10,North,Furniture,Study Desk,Online,2,9800,20,15680.0,1687.73
+ORD-11322,2024-12-11,North,Furniture,Office Chair,Partner,2,7200,10,12960.0,1705.5
+ORD-10799,2024-12-12,South,Stationery,Notebook Pack,Online,7,320,0,2240.0,797.65
+ORD-10468,2024-12-13,South,Electronics,Headphones,Online,5,2400,5,11400.0,2661.38
+ORD-11234,2024-12-13,East,Stationery,Notebook Pack,Online,6,320,15,1632.0,279.7
+ORD-10745,2024-12-15,North,Furniture,Office Chair,Partner,8,7200,0,57600.0,10975.44
+ORD-11001,2024-12-16,North,Accessories,Backpack,,2,1500,0,3000.0,827.29
+ORD-10861,2024-12-18,South,Stationery,Notebook Pack,Online,6,320,15,1632.0,359.33
+ORD-10819,2024-12-18,East,Electronics,Headphones,Online,5,2400,10,10800.0,2559.28
+ORD-10471,2024-12-18,West,Accessories,Backpack,Online,8,1500,20,9600.0,1461.23
+ORD-11390,2024-12-18,West,Accessories,Backpack,Online,3,1500,0,4500.0,1502.43
+ORD-11391,2024-12-18,North,Furniture,Office Chair,Online,5,7200,10,32400.0,4482.16
+ORD-11219,2024-12-19,South,Accessories,Backpack,Retail,7,1500,5,9975.0,1703.81
+ORD-10018,2024-12-19,East,Electronics,Laptop,Online,4,54000,0,216000.0,50243.44
+ORD-10779,2024-12-20,North,Accessories,Backpack,Online,1,1500,10,1350.0,216.28
+ORD-10694,2024-12-20,South,Electronics,Headphones,Retail,5,2400,10,10800.0,1412.6
+ORD-10165,2024-12-20,West,Electronics,Smartwatch,Online,4,6500,10,23400.0,2164.99
+ORD-10204,2024-12-21,South,Stationery,Notebook Pack,Retail,1,320,15,272.0,48.66
+ORD-11040,2024-12-21,West,Stationery,Notebook Pack,Online,8,320,0,2560.0,731.57
+ORD-10040,2024-12-22,East,Electronics,Laptop,Retail,5,54000,5,256500.0,69852.87
+ORD-10064,2024-12-24,East,Electronics,Smartwatch,Online,8,6500,10,46800.0,10928.5
+ORD-10579,2024-12-25,East,Furniture,Study Desk,Online,2,9800,0,19600.0,3635.09
+ORD-10020,2024-12-26,North,Electronics,Smartwatch,Online,6,6500,0,39000.0,8248.39
+ORD-11313,2024-12-26,South,Accessories,Backpack,Retail,6,1500,0,9000.0,1863.72
+ORD-10605,2024-12-27,South,Stationery,Notebook Pack,Retail,2,320,5,608.0,160.2
+ORD-11236,2024-12-27,South,Accessories,Backpack,Online,4,1500,5,5700.0,1230.45
+ORD-10829,2024-12-28,East,Electronics,Laptop,Retail,6,54000,10,291600.0,47625.06
+ORD-10807,2024-12-28,South,Electronics,Smartwatch,Online,2,6500,10,11700.0,1730.14
+ORD-10718,2024-12-28,West,Furniture,Office Chair,Retail,7,7200,20,40320.0,6564.6
+ORD-10933,2024-12-29,North,Electronics,Laptop,Partner,7,54000,0,378000.0,100006.15
+ORD-10489,2024-12-29,South,Accessories,Backpack,Online,8,1500,20,9600.0,1560.27
+ORD-11142,2024-12-29,East,Electronics,Headphones,Partner,5,2400,5,11400.0,2223.67
+ORD-10706,2024-12-30,East,Electronics,Headphones,Retail,8,2400,0,19200.0,3876.14
+ORD-10691,2024-12-30,North,Accessories,Backpack,Online,4,1500,0,6000.0,1322.97
+ORD-11584,2024-12-31,West,Electronics,Headphones,Partner,8,2400,0,19200.0,3301.51
+ORD-11463,2024-12-31,North,Electronics,Smartwatch,Online,3,6500,15,16575.0,2597.17
+ORD-10975,2024-12-31,West,Stationery,Notebook Pack,Partner,2,320,5,608.0,113.35
+ORD-10198,2025-01-02,North,Stationery,Notebook Pack,Online,7,320,20,1792.0,186.08
+ORD-10225,2025-01-03,East,Electronics,Headphones,Partner,2,2400,0,4800.0,1187.76
+ORD-11429,2025-01-03,East,Furniture,Office Chair,Online,7,7200,0,50400.0,
+ORD-11162,2025-01-04,East,Stationery,Notebook Pack,Partner,5,320,20,1280.0,166.88
+ORD-11038,2025-01-04,South,Electronics,Headphones,Partner,2,2400,5,4560.0,1397.17
+ORD-10474,2025-01-04,South,Furniture,Office Chair,Retail,5,7200,10,32400.0,4934.48
+ORD-10128,2025-01-04,East,Electronics,Smartwatch,Partner,2,6500,20,10400.0,1741.06
+ORD-10377,2025-01-05,South,Electronics,Smartwatch,Online,2,6500,5,12350.0,2885.32
+ORD-10050,2025-01-06,North,Electronics,Headphones,Online,8,2400,0,19200.0,5102.96
+ORD-10107,2025-01-06,South,Accessories,Backpack,Online,6,1500,15,7650.0,1037.47
+ORD-10777,2025-01-07,South,Electronics,Smartwatch,Online,7,6500,0,45500.0,8784.18
+ORD-11434,2025-01-07,West,Accessories,Backpack,Retail,1,1500,10,1350.0,225.28
+ORD-10381,2025-01-09,West,Furniture,Study Desk,Online,8,9800,0,78400.0,21964.73
+ORD-10136,2025-01-09,South,Electronics,Headphones,Partner,3,2400,5,6840.0,1350.19
+ORD-11335,2025-01-09,West,Electronics,Headphones,Retail,2,2400,0,4800.0,745.8
+ORD-11495,2025-01-09,North,Stationery,Notebook Pack,Online,1,320,0,320.0,63.67
+ORD-11280,2025-01-10,South,Electronics,Headphones,Online,8,2400,0,19200.0,5187.96
+ORD-11471,2025-01-10,South,Electronics,Smartwatch,Partner,6,6500,15,33150.0,9108.65
+ORD-11535,2025-01-10,North,Electronics,Headphones,Retail,8,2400,0,19200.0,4759.4
+ORD-10942,2025-01-10,North,Accessories,Backpack,,6,1500,15,7650.0,1367.36
+ORD-11319,2025-01-11,North,Furniture,Office Chair,Partner,4,7200,5,27360.0,8418.72
+ORD-10185,2025-01-12,North,Electronics,Headphones,Retail,7,2400,20,13440.0,1613.03
+ORD-11150,2025-01-12,South,Electronics,Headphones,Online,7,2400,5,15960.0,3227.03
+ORD-11365,2025-01-13,West,Accessories,Backpack,Online,5,1500,5,7125.0,1445.98
+ORD-10524,2025-01-14,East,Stationery,Notebook Pack,Online,1,320,0,320.0,92.8
+ORD-10322,2025-01-14,South,Electronics,Headphones,Retail,6,2400,0,14400.0,3935.17
+ORD-10892,2025-01-14,South,Furniture,Study Desk,Online,3,9800,5,27930.0,4641.03
+ORD-10936,2025-01-15,West,Stationery,Notebook Pack,Online,6,320,0,1920.0,538.67
+ORD-10519,2025-01-15,East,Electronics,Headphones,Online,8,2400,20,15360.0,1096.64
+ORD-10756,2025-01-16,South,Stationery,Notebook Pack,Online,2,320,0,640.0,168.36
+ORD-10237,2025-01-16,East,Electronics,Headphones,Retail,2,2400,20,3840.0,573.1
+ORD-10968,2025-01-16,East,Furniture,Office Chair,Retail,7,7200,0,50400.0,11916.06
+ORD-10426,2025-01-16,South,Stationery,Notebook Pack,Online,1,320,5,304.0,55.03
+ORD-10286,2025-01-17,South,Furniture,Study Desk,Retail,7,9800,15,58310.0,13142.55
+ORD-10054,2025-01-19,South,Accessories,Backpack,Online,5,1500,10,6750.0,1383.21
+ORD-11105,2025-01-19,North,Electronics,Smartwatch,Retail,4,6500,10,23400.0,4387.86
+ORD-10588,2025-01-20,North,Stationery,Notebook Pack,Online,7,320,5,2128.0,384.55
+ORD-10335,2025-01-20,West,Stationery,Notebook Pack,Online,1,320,5,304.0,63.24
+ORD-11422,2025-01-20,North,Stationery,Notebook Pack,Retail,4,320,10,1152.0,149.75
+ORD-11486,2025-01-20,East,Electronics,Laptop,Partner,2,54000,10,97200.0,15112.54
+ORD-11242,2025-01-20,West,Furniture,Study Desk,Online,5,9800,20,39200.0,4811.68
+ORD-10420,2025-01-20,North,Stationery,Notebook Pack,Online,7,320,5,2128.0,534.85
+ORD-11342,2025-01-21,West,Furniture,Office Chair,Retail,1,7200,0,7200.0,2099.04
+ORD-10625,2025-01-21,North,Electronics,Headphones,Partner,6,2400,5,13680.0,3032.97
+ORD-11266,2025-01-21,West,Electronics,Laptop,Partner,6,54000,5,307800.0,51320.16
+ORD-11192,2025-01-21,North,Accessories,Backpack,Retail,1,1500,0,1500.0,308.52
+ORD-11386,2025-01-22,West,Accessories,Backpack,Online,5,1500,0,7500.0,2016.24
+ORD-11021,2025-01-23,West,Accessories,Backpack,Retail,1,1500,10,1350.0,282.4
+ORD-10836,2025-01-23,West,Furniture,Office Chair,Retail,4,7200,5,27360.0,7808.79
+ORD-10508,2025-01-24,West,Stationery,Notebook Pack,Online,1,320,5,304.0,75.46
+ORD-10725,2025-01-25,South,Furniture,Office Chair,Online,3,7200,0,21600.0,5596.39
+ORD-11052,2025-01-25,East,Electronics,Smartwatch,Online,4,6500,20,20800.0,4814.44
+ORD-10970,2025-01-25,West,Electronics,Laptop,Online,4,54000,10,194400.0,43870.23
+ORD-10485,2025-01-25,South,Electronics,Smartwatch,Partner,4,6500,5,24700.0,5913.84
+ORD-10599,2025-01-25,West,Electronics,Smartwatch,Partner,2,6500,10,11700.0,2323.56
+ORD-10539,2025-01-25,West,Stationery,Notebook Pack,Retail,1,320,5,304.0,60.86
+ORD-10943,2025-01-25,South,Electronics,Smartwatch,Online,3,6500,10,17550.0,3558.68
+ORD-10633,2025-01-26,South,Electronics,Smartwatch,Partner,6,6500,0,39000.0,8587.97
+ORD-10965,2025-01-26,South,Electronics,Smartwatch,Online,5,6500,15,27625.0,5705.66
+ORD-10062,2025-01-26,North,Furniture,Office Chair,Retail,3,7200,15,18360.0,4560.76
+ORD-11210,2025-01-27,North,Electronics,Headphones,Online,4,2400,0,9600.0,2327.86
+ORD-11036,2025-01-28,West,Electronics,Laptop,Retail,7,54000,10,340200.0,58746.56
+ORD-10612,2025-01-29,South,Stationery,Notebook Pack,Retail,4,320,0,1280.0,341.82
+ORD-10626,2025-01-29,North,Electronics,Headphones,Retail,3,2400,5,6840.0,1368.92
+ORD-10239,2025-01-29,East,Accessories,Backpack,Online,6,1500,0,9000.0,2270.82
+ORD-10774,2025-01-30,South,Accessories,Backpack,Partner,2,1500,0,3000.0,600.72
+ORD-11357,2025-01-31,East,Accessories,Backpack,Online,7,1500,5,9975.0,2319.86
+ORD-11375,2025-02-01,South,Accessories,Backpack,Partner,3,1500,10,4050.0,484.37
+ORD-11378,2025-02-01,North,Electronics,Laptop,Online,2,54000,10,97200.0,19505.61
+ORD-11189,2025-02-01,North,Electronics,Smartwatch,Online,2,6500,0,13000.0,3036.47
+ORD-11464,2025-02-02,West,Electronics,Smartwatch,Retail,3,6500,10,17550.0,2787.99
+ORD-11520,2025-02-02,West,Electronics,Smartwatch,Online,5,6500,20,26000.0,4189.88
+ORD-11518,2025-02-02,North,Electronics,Laptop,Partner,4,54000,10,194400.0,40628.41
+ORD-10059,2025-02-03,South,Electronics,Laptop,Retail,7,54000,0,378000.0,61421.54
+ORD-11400,2025-02-03,West,Electronics,Headphones,Online,4,2400,0,9600.0,2783.52
+ORD-10382,2025-02-03,South,Stationery,Notebook Pack,,8,320,0,2560.0,524.03
+ORD-11326,2025-02-03,North,Stationery,Notebook Pack,Online,2,320,10,576.0,105.33
+ORD-10903,2025-02-04,North,Electronics,Smartwatch,Partner,4,6500,15,22100.0,5791.21
+ORD-11147,2025-02-05,West,Electronics,Headphones,Partner,3,2400,15,6120.0,1608.42
+ORD-10726,2025-02-05,West,Electronics,Laptop,Online,3,54000,5,153900.0,15576.18
+ORD-10702,2025-02-05,West,Stationery,Notebook Pack,Online,1,320,5,304.0,49.08
+ORD-10220,2025-02-06,East,Accessories,Backpack,Online,7,1500,10,9450.0,1420.87
+ORD-10833,2025-02-07,South,Stationery,Notebook Pack,Retail,6,320,10,1728.0,293.54
+ORD-10646,2025-02-07,South,Furniture,Office Chair,Retail,2,7200,0,14400.0,3066.08
+ORD-11573,2025-02-07,South,Accessories,Backpack,Retail,2,1500,5,2850.0,363.7
+ORD-10433,2025-02-08,South,Electronics,Smartwatch,Online,24,6500,0,156000.0,45348.32
+ORD-11075,2025-02-08,East,Electronics,Headphones,Retail,1,2400,15,2040.0,298.21
+ORD-11125,2025-02-08,North,Electronics,Smartwatch,Online,6,6500,0,39000.0,9740.83
+ORD-10097,2025-02-09,West,Electronics,Smartwatch,Online,1,6500,20,5200.0,1254.35
+ORD-10469,2025-02-09,North,Stationery,Notebook Pack,Retail,7,320,10,2016.0,408.63
+ORD-10379,2025-02-10,East,Furniture,Office Chair,Online,8,7200,10,51840.0,11663.43
+ORD-11123,2025-02-10,East,Accessories,Backpack,Online,4,1500,0,6000.0,991.88
+ORD-11087,2025-02-10,South,Electronics,Smartwatch,Online,3,6500,10,17550.0,3502.4
+ORD-10066,2025-02-11,South,Accessories,Backpack,Retail,7,1500,0,10500.0,1269.1
+ORD-11408,2025-02-12,East,Electronics,Smartwatch,Partner,2,6500,0,13000.0,3199.4
+ORD-10977,2025-02-12,North,Electronics,Headphones,Online,5,2400,15,10200.0,1692.57
+ORD-10571,2025-02-12,North,Accessories,Backpack,Retail,7,1500,0,10500.0,2799.95
+ORD-11508,2025-02-13,West,Furniture,Office Chair,Online,8,7200,0,57600.0,16903.95
+ORD-10753,2025-02-13,South,Electronics,Smartwatch,Online,3,6500,0,19500.0,4081.93
+ORD-10340,2025-02-13,North,Electronics,Smartwatch,Online,3,6500,20,15600.0,1550.4
+ORD-11111,2025-02-13,South,Electronics,Laptop,Online,8,54000,0,432000.0,107048.51
+ORD-10103,2025-02-14,South,Stationery,Notebook Pack,Partner,5,320,5,1520.0,243.02
+ORD-10919,2025-02-14,North,Electronics,Smartwatch,Partner,1,6500,5,6175.0,1775.63
+ORD-10731,2025-02-14,North,Accessories,Backpack,Online,4,1500,5,5700.0,998.62
+ORD-11504,2025-02-14,North,Furniture,Study Desk,Retail,1,9800,10,8820.0,956.43
+ORD-10601,2025-02-15,East,Electronics,Headphones,Retail,1,2400,0,2400.0,631.86
+ORD-10439,2025-02-15,West,Stationery,Notebook Pack,Retail,8,320,0,2560.0,641.61
+ORD-11177,2025-02-16,South,Electronics,Headphones,Online,2,2400,10,4320.0,648.08
+ORD-10106,2025-02-16,North,Electronics,Laptop,Online,3,54000,5,153900.0,37764.34
+ORD-11324,2025-02-16,East,Stationery,Notebook Pack,Retail,7,320,10,2016.0,411.88
+ORD-10313,2025-02-16,South,Accessories,Backpack,Partner,3,1500,10,4050.0,1146.52
+ORD-10533,2025-02-16,West,Electronics,Headphones,Retail,7,2400,5,15960.0,3265.23
+ORD-10304,2025-02-17,South,Furniture,Office Chair,Partner,2,7200,10,12960.0,3403.77
+ORD-10194,2025-02-18,North,Stationery,Notebook Pack,Online,4,320,5,1216.0,279.87
+ORD-11447,2025-02-18,North,Stationery,Notebook Pack,Online,4,320,0,1280.0,320.24
+ORD-11185,2025-02-18,East,Furniture,Study Desk,Online,8,9800,5,74480.0,17207.01
+ORD-11117,2025-02-18,North,Furniture,Office Chair,Online,4,7200,20,23040.0,2681.51
+ORD-10268,2025-02-19,South,Furniture,Office Chair,Retail,6,7200,10,38880.0,6528.63
+ORD-11191,2025-02-19,North,Electronics,Laptop,Online,4,54000,0,216000.0,48534.21
+ORD-10517,2025-02-20,North,Stationery,Notebook Pack,Partner,7,320,20,1792.0,370.83
+ORD-11298,2025-02-21,South,Stationery,Notebook Pack,Online,1,320,5,304.0,55.8
+ORD-10722,2025-02-21,West,Electronics,Smartwatch,Partner,1,6500,0,6500.0,1586.2
+ORD-10233,2025-02-21,North,Furniture,Office Chair,Online,8,7200,15,48960.0,10455.8
+ORD-11241,2025-02-21,North,Furniture,Office Chair,Online,5,7200,5,34200.0,7198.25
+ORD-10582,2025-02-22,North,Furniture,Study Desk,Retail,3,9800,0,29400.0,9054.84
+ORD-10743,2025-02-22,West,Electronics,Headphones,Retail,8,2400,10,17280.0,5041.69
+ORD-11167,2025-02-23,West,Electronics,Laptop,Retail,3,54000,10,145800.0,26247.85
+ORD-10465,2025-02-24,East,Electronics,Headphones,Online,2,2400,0,4800.0,1116.19
+ORD-10681,2025-02-24,East,Electronics,Headphones,Online,2,2400,15,4080.0,471.41
+ORD-11110,2025-02-25,East,Furniture,Office Chair,Online,5,7200,0,36000.0,10347.37
+ORD-11207,2025-02-26,South,Electronics,Smartwatch,Retail,1,6500,5,6175.0,1507.8
+ORD-11278,2025-02-26,South,Furniture,Office Chair,Retail,7,7200,5,47880.0,13436.54
+ORD-10190,2025-02-26,North,Furniture,Study Desk,Partner,2,9800,10,17640.0,3918.22
+ORD-11546,2025-02-27,North,Electronics,Smartwatch,Retail,2,6500,5,12350.0,3308.08
+ORD-11353,2025-02-27,East,Stationery,Notebook Pack,Retail,7,320,5,2128.0,434.14
+ORD-11359,2025-02-27,West,Furniture,Office Chair,Retail,4,7200,5,27360.0,5593.99
+ORD-10098,2025-02-28,West,Furniture,Office Chair,Online,1,7200,20,5760.0,1086.89
+ORD-11244,2025-03-01,West,Electronics,Smartwatch,Retail,1,6500,10,5850.0,957.14
+ORD-11222,2025-03-01,East,Electronics,Headphones,Online,2,2400,10,4320.0,900.87
+ORD-11070,2025-03-01,North,Furniture,Office Chair,Retail,1,7200,0,7200.0,1560.78
+ORD-10301,2025-03-01,North,Electronics,Smartwatch,Online,5,6500,10,29250.0,9282.58
+ORD-11094,2025-03-01,North,Electronics,Headphones,Online,2,2400,10,4320.0,658.71
+ORD-11206,2025-03-01,South,Furniture,Office Chair,Retail,7,7200,10,45360.0,
+ORD-11496,2025-03-02,South,Furniture,Study Desk,Retail,6,9800,20,47040.0,10328.47
+ORD-11360,2025-03-02,South,Stationery,Notebook Pack,Online,8,320,0,2560.0,498.93
+ORD-11282,2025-03-02,North,Stationery,Notebook Pack,Online,3,320,10,864.0,189.11
+ORD-10580,2025-03-03,North,Electronics,Laptop,Online,2,54000,10,97200.0,26216.58
+ORD-11440,2025-03-03,South,Electronics,Headphones,Retail,6,2400,0,14400.0,3126.11
+ORD-10918,2025-03-03,North,Electronics,Laptop,Retail,8,54000,0,432000.0,109616.1
+ORD-11439,2025-03-03,South,Electronics,Headphones,Online,2,2400,5,4560.0,1377.17
+ORD-10244,2025-03-04,North,Stationery,Notebook Pack,Retail,7,320,0,2240.0,363.06
+ORD-10744,2025-03-04,North,Stationery,Notebook Pack,Retail,8,320,5,2432.0,639.94
+ORD-11232,2025-03-04,West,Furniture,Study Desk,Retail,1,9800,0,9800.0,1866.06
+ORD-10112,2025-03-04,North,Electronics,Laptop,Online,6,54000,15,275400.0,30977.01
+ORD-10260,2025-03-04,East,Stationery,Notebook Pack,Retail,8,320,10,2304.0,513.7
+ORD-10963,2025-03-05,West,Electronics,Headphones,Online,4,2400,20,7680.0,684.36
+ORD-10865,2025-03-06,North,Furniture,Study Desk,Online,2,9800,10,17640.0,4448.4
+ORD-10764,2025-03-06,East,Electronics,Headphones,Online,7,2400,0,16800.0,3232.27
+ORD-11301,2025-03-06,East,Electronics,Smartwatch,Retail,8,6500,10,46800.0,11888.77
+ORD-10088,2025-03-07,East,Accessories,Backpack,Retail,1,1500,10,1350.0,246.58
+ORD-11592,2025-03-07,South,Electronics,Laptop,Retail,4,54000,10,194400.0,41261.69
+ORD-10759,2025-03-07,North,Electronics,Smartwatch,Retail,2,6500,0,13000.0,3798.19
+ORD-10316,2025-03-08,East,Electronics,Laptop,Online,5,54000,10,243000.0,52506.53
+ORD-10846,2025-03-09,West,Electronics,Laptop,Online,6,54000,15,275400.0,57518.1
+ORD-10797,2025-03-11,South,Electronics,Headphones,Online,6,2400,0,14400.0,2703.35
+ORD-10996,2025-03-12,South,Electronics,Headphones,Partner,7,2400,15,14280.0,3213.88
+ORD-11141,2025-03-12,South,Electronics,Headphones,Retail,2,2400,5,4560.0,826.1
+ORD-10210,2025-03-13,West,Stationery,Notebook Pack,Partner,5,320,0,1600.0,331.61
+ORD-11074,2025-03-13,South,Electronics,Headphones,Online,6,2400,15,12240.0,2701.79
+ORD-11414,2025-03-13,South,Stationery,Notebook Pack,,3,320,5,912.0,98.31
+ORD-10714,2025-03-14,North,Furniture,Office Chair,Retail,8,7200,5,54720.0,14181.55
+ORD-10907,2025-03-14,East,Electronics,Laptop,Retail,1,54000,10,48600.0,6890.09
+ORD-10459,2025-03-15,East,Furniture,Study Desk,Retail,5,9800,10,44100.0,11936.21
+ORD-11356,2025-03-15,South,Furniture,Office Chair,Online,7,7200,0,50400.0,12970.57
+ORD-10574,2025-03-15,North,Electronics,Smartwatch,Retail,7,6500,15,38675.0,6362.33
+ORD-11252,2025-03-16,West,Electronics,Smartwatch,Online,2,6500,10,11700.0,3387.53
+ORD-10027,2025-03-16,East,Furniture,Office Chair,,1,7200,10,6480.0,1324.93
+ORD-10067,2025-03-16,North,Electronics,Smartwatch,Partner,8,6500,0,52000.0,10240.17
+ORD-10909,2025-03-17,North,Electronics,Laptop,Online,5,54000,15,229500.0,43821.42
+ORD-11292,2025-03-17,South,Stationery,Notebook Pack,Online,2,320,10,576.0,107.12
+ORD-10334,2025-03-18,East,Furniture,Study Desk,Online,5,9800,0,49000.0,8697.46
+ORD-11201,2025-03-18,East,Electronics,Laptop,Retail,3,54000,20,129600.0,23709.9
+ORD-10674,2025-03-18,North,Stationery,Notebook Pack,,4,320,15,1088.0,230.97
+ORD-10329,2025-03-18,East,Accessories,Backpack,Online,5,1500,0,7500.0,1704.61
+ORD-10175,2025-03-18,North,Electronics,Headphones,Retail,8,2400,20,15360.0,332.62
+ORD-11586,2025-03-19,West,Furniture,Office Chair,Online,7,7200,0,50400.0,14239.81
+ORD-11039,2025-03-20,South,Electronics,Headphones,Retail,5,2400,10,10800.0,1867.99
+ORD-10822,2025-03-21,West,Furniture,Office Chair,Retail,3,7200,10,19440.0,3846.5
+ORD-10463,2025-03-22,North,Electronics,Smartwatch,Retail,2,6500,5,12350.0,1930.0
+ORD-10006,2025-03-22,West,Stationery,Notebook Pack,Online,6,320,5,1824.0,339.6
+ORD-10708,2025-03-22,West,Accessories,Backpack,Partner,8,1500,0,12000.0,2652.36
+ORD-11304,2025-03-22,South,Electronics,Smartwatch,Retail,7,6500,0,45500.0,8832.85
+ORD-10804,2025-03-22,East,Electronics,Laptop,Online,8,54000,10,388800.0,102474.71
+ORD-11533,2025-03-22,North,Stationery,Notebook Pack,Partner,5,320,5,1520.0,357.18
+ORD-11103,2025-03-23,South,Accessories,Backpack,Online,6,1500,15,7650.0,885.78
+ORD-10641,2025-03-24,South,Accessories,Backpack,Retail,7,1500,5,9975.0,1645.33
+ORD-10296,2025-03-24,South,Electronics,Smartwatch,Online,6,6500,0,39000.0,7867.67
+ORD-10758,2025-03-25,West,Furniture,Study Desk,Online,8,9800,0,78400.0,19432.16
+ORD-11056,2025-03-25,South,Electronics,Smartwatch,Retail,7,6500,15,38675.0,7606.73
+ORD-10141,2025-03-26,East,Accessories,Backpack,Online,1,1500,0,1500.0,429.95
+ORD-11019,2025-03-27,South,Stationery,Notebook Pack,Retail,6,320,0,1920.0,423.78
+ORD-11214,2025-03-27,North,Electronics,Smartwatch,Retail,4,6500,5,24700.0,3794.45
+ORD-10868,2025-03-29,West,Electronics,Smartwatch,Partner,7,6500,15,38675.0,10133.43
+ORD-10640,2025-03-29,North,Furniture,Office Chair,Online,7,7200,0,50400.0,11417.38
+ORD-10739,2025-03-29,South,Electronics,Headphones,Retail,3,2400,20,5760.0,1379.48
+ORD-11450,2025-03-29,West,Electronics,Headphones,Online,7,2400,0,16800.0,4716.6
+ORD-10953,2025-03-29,South,Stationery,Notebook Pack,Partner,1,320,10,288.0,61.33
+ORD-11564,2025-03-30,North,Accessories,Backpack,Online,2,1500,15,2550.0,629.98
+ORD-10076,2025-03-30,North,Accessories,Backpack,Online,5,1500,0,7500.0,1980.02
+ORD-10512,2025-03-30,South,Furniture,Office Chair,Online,7,7200,5,47880.0,13011.05
+ORD-10505,2025-03-30,North,Furniture,Study Desk,Retail,8,9800,10,70560.0,14229.06
+ORD-10991,2025-03-30,West,Electronics,Laptop,Online,7,54000,0,378000.0,73060.54
+ORD-11115,2025-03-31,West,Furniture,Study Desk,Retail,4,9800,5,37240.0,8931.51
+ORD-10484,2025-04-02,South,Furniture,Study Desk,Retail,7,9800,0,68600.0,15792.54
+ORD-11295,2025-04-04,West,Furniture,Office Chair,Online,1,7200,0,7200.0,1424.39
+ORD-10001,2025-04-04,North,Furniture,Study Desk,Online,6,9800,5,55860.0,8585.64
+ORD-10803,2025-04-04,East,Electronics,Smartwatch,Retail,2,6500,0,13000.0,2796.61
+ORD-10232,2025-04-04,North,Electronics,Laptop,Online,2,54000,0,108000.0,21268.51
+ORD-10590,2025-04-04,West,Electronics,Headphones,Partner,5,2400,15,10200.0,1895.07
+ORD-10299,2025-04-04,South,Stationery,Notebook Pack,Online,6,320,5,1824.0,547.52
+ORD-10925,2025-04-04,South,Furniture,Office Chair,Online,4,7200,0,28800.0,6474.29
+ORD-10897,2025-04-05,South,Furniture,Study Desk,Online,1,9800,0,9800.0,2548.72
+ORD-10894,2025-04-05,West,Furniture,Study Desk,,8,9800,5,74480.0,24061.69
+ORD-10216,2025-04-06,South,Stationery,Notebook Pack,Online,5,320,5,1520.0,234.72
+ORD-10256,2025-04-06,South,Stationery,Notebook Pack,Retail,3,320,5,912.0,221.31
+ORD-10624,2025-04-07,East,Furniture,Office Chair,Online,5,7200,0,36000.0,10456.63
+ORD-10663,2025-04-07,South,Furniture,Study Desk,Retail,1,9800,15,8330.0,1352.16
+ORD-11231,2025-04-08,South,Furniture,Study Desk,Online,8,9800,5,74480.0,24790.27
+ORD-10873,2025-04-09,South,Electronics,Smartwatch,Partner,2,6500,0,13000.0,3286.21
+ORD-10549,2025-04-10,South,Accessories,Backpack,Online,2,1500,0,3000.0,663.28
+ORD-10878,2025-04-10,North,Electronics,Headphones,Online,3,2400,10,6480.0,1733.82
+ORD-11310,2025-04-11,South,Stationery,Notebook Pack,Online,3,320,0,960.0,168.56
+ORD-10243,2025-04-11,South,Electronics,Headphones,Retail,7,2400,0,16800.0,4123.13
+ORD-10413,2025-04-11,North,Furniture,Office Chair,Online,5,7200,20,28800.0,5077.43
+ORD-10940,2025-04-11,North,Accessories,Backpack,Retail,2,1500,0,3000.0,541.24
+ORD-10102,2025-04-13,North,Accessories,Backpack,Retail,1,1500,10,1350.0,172.97
+ORD-10858,2025-04-14,East,Electronics,Laptop,Online,6,54000,10,291600.0,47016.63
+ORD-11559,2025-04-14,South,Electronics,Laptop,Online,6,54000,0,324000.0,
+ORD-10547,2025-04-14,East,Accessories,Backpack,Online,5,1500,20,6000.0,1128.06
+ORD-11264,2025-04-15,West,Stationery,Notebook Pack,Online,2,320,0,640.0,77.37
+ORD-10241,2025-04-16,North,Electronics,Laptop,Online,4,54000,0,216000.0,54885.45
+ORD-10877,2025-04-17,North,Electronics,Headphones,Partner,6,2400,0,14400.0,3646.97
+ORD-10927,2025-04-17,South,Furniture,Study Desk,,2,9800,10,17640.0,3558.31
+ORD-10616,2025-04-17,West,Electronics,Smartwatch,Partner,3,6500,0,19500.0,4207.4
+ORD-10252,2025-04-18,West,Furniture,Office Chair,Partner,3,7200,0,21600.0,4766.98
+ORD-11566,2025-04-18,East,Electronics,Smartwatch,Online,7,6500,20,36400.0,5308.99
+ORD-10651,2025-04-18,West,Electronics,Smartwatch,Retail,2,6500,5,12350.0,2811.11
+ORD-10412,2025-04-19,South,Electronics,Laptop,Partner,1,54000,0,54000.0,11748.08
+ORD-11599,2025-04-20,North,Furniture,Office Chair,Retail,2,7200,10,12960.0,2331.1
+ORD-10494,2025-04-20,South,Electronics,Smartwatch,Retail,5,6500,0,32500.0,5601.59
+ORD-10840,2025-04-20,West,Accessories,Backpack,Partner,2,1500,10,2700.0,670.05
+ORD-10409,2025-04-20,South,Stationery,Notebook Pack,Online,5,320,0,1600.0,264.67
+ORD-11315,2025-04-21,West,Electronics,Laptop,Online,4,54000,20,172800.0,18795.31
+ORD-10513,2025-04-21,West,Electronics,Headphones,Retail,4,2400,0,9600.0,2735.91
+ORD-10161,2025-04-21,West,Electronics,Headphones,Online,2,2400,5,4560.0,911.18
+ORD-10191,2025-04-21,West,Electronics,Laptop,Online,2,54000,0,108000.0,26049.17
+ORD-10879,2025-04-22,West,Furniture,Office Chair,Retail,2,7200,0,14400.0,4722.37
+ORD-10331,2025-04-23,West,Stationery,Notebook Pack,Retail,4,320,0,1280.0,217.96
+ORD-10678,2025-04-23,West,Accessories,Backpack,Partner,4,1500,10,5400.0,775.51
+ORD-10449,2025-04-23,North,Accessories,Backpack,Retail,1,1500,10,1350.0,335.71
+ORD-10212,2025-04-23,South,Accessories,Backpack,Retail,2,1500,10,2700.0,540.31
+ORD-11256,2025-04-23,South,Stationery,Notebook Pack,Online,6,320,0,1920.0,420.42
+ORD-11004,2025-04-24,East,Electronics,Smartwatch,Partner,2,6500,10,11700.0,2826.91
+ORD-11430,2025-04-24,East,Furniture,Study Desk,Online,7,9800,15,58310.0,12208.42
+ORD-10138,2025-04-24,North,Electronics,Smartwatch,Retail,2,6500,0,13000.0,2895.41
+ORD-10284,2025-04-24,South,Accessories,Backpack,Online,4,1500,5,5700.0,1271.18
+ORD-11393,2025-04-25,East,Electronics,Smartwatch,Online,6,6500,10,35100.0,9928.37
+ORD-10542,2025-04-25,North,Electronics,Smartwatch,Online,7,6500,20,36400.0,4402.6
+ORD-10765,2025-04-26,North,Electronics,Smartwatch,Partner,3,6500,0,19500.0,5294.14
+ORD-10994,2025-04-26,South,Electronics,Smartwatch,Online,1,6500,0,6500.0,2005.01
+ORD-10201,2025-04-26,West,Electronics,Laptop,Retail,1,54000,20,43200.0,7790.69
+ORD-11555,2025-04-26,North,Stationery,Notebook Pack,Retail,2,320,10,576.0,129.5
+ORD-10254,2025-04-27,South,Stationery,Notebook Pack,Online,3,320,0,960.0,223.12
+ORD-11469,2025-04-27,North,Stationery,Notebook Pack,Partner,5,320,0,1600.0,305.18
+ORD-10356,2025-04-27,East,Stationery,Notebook Pack,Online,7,320,5,2128.0,322.52
+ORD-11458,2025-04-28,West,Electronics,Headphones,Online,7,2400,10,15120.0,3593.45
+ORD-10507,2025-04-28,East,Furniture,Study Desk,Retail,8,9800,15,66640.0,12018.84
+ORD-10810,2025-04-29,North,Electronics,Headphones,Online,7,2400,5,15960.0,4262.14
+ORD-10504,2025-04-29,South,Electronics,Headphones,Online,3,2400,15,6120.0,1218.67
+ORD-10372,2025-04-29,South,Electronics,Laptop,Retail,2,54000,5,102600.0,21093.5
+ORD-10346,2025-04-29,East,Electronics,Headphones,Online,2,2400,10,4320.0,1024.79
+ORD-11554,2025-04-29,West,Electronics,Laptop,Retail,6,54000,5,307800.0,106376.23
+ORD-10327,2025-04-30,South,Electronics,Laptop,Online,1,54000,15,45900.0,6767.55
+ORD-10555,2025-04-30,East,Electronics,Smartwatch,Online,3,6500,0,19500.0,4451.73
+ORD-10464,2025-05-01,South,Stationery,Notebook Pack,Retail,3,320,0,960.0,218.89
+ORD-11534,2025-05-01,South,Stationery,Notebook Pack,Online,1,320,0,320.0,104.04
+ORD-10367,2025-05-02,East,Electronics,Headphones,Partner,3,2400,0,7200.0,1277.42
+ORD-10339,2025-05-02,South,Electronics,Headphones,Retail,8,2400,0,19200.0,4038.41
+ORD-10266,2025-05-02,South,Electronics,Laptop,Online,5,54000,0,270000.0,79284.52
+ORD-10315,2025-05-02,East,Electronics,Laptop,Online,7,54000,0,378000.0,94773.07
+ORD-10972,2025-05-02,West,Stationery,Notebook Pack,Retail,7,320,5,2128.0,300.1
+ORD-10261,2025-05-03,South,Furniture,Study Desk,Retail,8,9800,5,74480.0,12561.16
+ORD-10690,2025-05-03,North,Accessories,Backpack,Online,1,1500,10,1350.0,268.57
+ORD-10659,2025-05-04,North,Accessories,Backpack,Online,2,1500,15,2550.0,541.82
+ORD-10047,2025-05-04,South,Electronics,Headphones,Online,3,2400,10,6480.0,899.84
+ORD-10945,2025-05-05,South,Stationery,Notebook Pack,Online,7,320,15,1904.0,379.07
+ORD-10154,2025-05-06,West,Electronics,Laptop,Online,5,54000,5,256500.0,74448.02
+ORD-10791,2025-05-06,East,Accessories,Backpack,Online,1,1500,20,1200.0,92.71
+ORD-11401,2025-05-06,West,Furniture,Office Chair,Online,2,7200,10,12960.0,2034.58
+ORD-10253,2025-05-06,West,Furniture,Office Chair,Online,3,7200,15,18360.0,3925.03
+ORD-10944,2025-05-07,West,Electronics,Laptop,Online,7,54000,5,359100.0,71918.91
+ORD-10576,2025-05-07,North,Accessories,Backpack,Online,6,1500,10,8100.0,1378.47
+ORD-10023,2025-05-07,North,Electronics,Smartwatch,Online,3,6500,0,19500.0,4073.32
+ORD-10701,2025-05-07,West,Furniture,Office Chair,Retail,7,7200,20,40320.0,4291.54
+ORD-10358,2025-05-08,North,Accessories,Backpack,Retail,3,1500,15,3825.0,517.38
+ORD-10080,2025-05-08,West,Stationery,Notebook Pack,Online,5,320,5,1520.0,302.21
+ORD-11580,2025-05-09,West,Accessories,Backpack,Partner,7,1500,20,8400.0,1469.56
+ORD-10148,2025-05-10,West,Electronics,Headphones,Online,8,2400,0,19200.0,4844.09
+ORD-11522,2025-05-10,West,Stationery,Notebook Pack,Online,5,320,20,1280.0,228.65
+ORD-10778,2025-05-10,South,Electronics,Headphones,Retail,7,2400,10,15120.0,3079.84
+ORD-10330,2025-05-10,North,Furniture,Study Desk,Online,5,9800,0,49000.0,6265.49
+ORD-11372,2025-05-10,West,Electronics,Smartwatch,Partner,6,6500,0,39000.0,11500.79
+ORD-11149,2025-05-12,North,Electronics,Laptop,Online,8,54000,10,388800.0,75048.68
+ORD-11155,2025-05-13,North,Furniture,Office Chair,Retail,4,7200,10,25920.0,6526.59
+ORD-10366,2025-05-15,West,Furniture,Office Chair,Online,5,7200,5,34200.0,5291.51
+ORD-10466,2025-05-15,North,Stationery,Notebook Pack,Online,6,320,10,1728.0,319.21
+ORD-11272,2025-05-16,North,Furniture,Office Chair,Partner,6,7200,5,41040.0,9639.84
+ORD-10289,2025-05-16,West,Electronics,Smartwatch,Partner,3,6500,0,19500.0,3756.07
+ORD-11093,2025-05-16,South,Accessories,Backpack,Retail,1,1500,20,1200.0,90.83
+ORD-11025,2025-05-16,North,Stationery,Notebook Pack,Retail,2,320,15,544.0,31.56
+ORD-10594,2025-05-17,East,Electronics,Laptop,Retail,6,54000,10,291600.0,39811.42
+ORD-11131,2025-05-17,West,Accessories,Backpack,Online,2,1500,5,2850.0,820.16
+ORD-11351,2025-05-17,North,Furniture,Office Chair,Partner,1,7200,5,6840.0,1545.55
+ORD-11553,2025-05-18,South,Stationery,Notebook Pack,Retail,3,320,20,768.0,140.35
+ORD-10013,2025-05-19,West,Electronics,Headphones,Online,7,2400,10,15120.0,2404.68
+ORD-10890,2025-05-19,East,Electronics,Headphones,Online,6,2400,20,11520.0,1391.9
+ORD-11287,2025-05-19,West,Electronics,Smartwatch,Retail,5,6500,0,32500.0,7833.76
+ORD-10111,2025-05-20,West,Electronics,Smartwatch,Partner,5,6500,0,32500.0,8656.0
+ORD-10717,2025-05-20,East,Stationery,Notebook Pack,Online,2,320,0,640.0,189.6
+ORD-10375,2025-05-21,West,Accessories,Backpack,Online,6,1500,10,8100.0,1622.76
+ORD-10478,2025-05-21,West,Electronics,Smartwatch,Online,5,6500,20,26000.0,2135.48
+ORD-10317,2025-05-21,East,Accessories,Backpack,Retail,2,1500,20,2400.0,427.21
+ORD-10144,2025-05-22,North,Electronics,Laptop,Online,2,54000,5,102600.0,28106.7
+ORD-10553,2025-05-22,North,Furniture,Office Chair,Online,3,7200,0,21600.0,4724.53
+ORD-10436,2025-05-22,North,Electronics,Headphones,Retail,6,2400,0,14400.0,3449.15
+ORD-11411,2025-05-23,West,Furniture,Study Desk,Online,3,9800,0,29400.0,3526.79
+ORD-10314,2025-05-24,West,Furniture,Study Desk,Online,7,9800,10,61740.0,14488.11
+ORD-10285,2025-05-24,North,Electronics,Smartwatch,Online,3,6500,5,18525.0,4033.46
+ORD-11276,2025-05-24,South,Accessories,Backpack,Online,2,1500,15,2550.0,468.05
+ORD-10192,2025-05-25,South,Electronics,Smartwatch,Retail,6,6500,0,39000.0,13086.69
+ORD-10156,2025-05-25,South,Electronics,Laptop,Partner,7,54000,15,321300.0,98940.18
+ORD-10361,2025-05-26,North,Electronics,Smartwatch,Online,5,6500,15,27625.0,6588.68
+ORD-10271,2025-05-26,West,Electronics,Laptop,Online,4,54000,0,216000.0,45528.07
+ORD-10407,2025-05-27,South,Electronics,Headphones,Online,3,2400,10,6480.0,1277.19
+ORD-10414,2025-05-27,West,Electronics,Laptop,Online,6,54000,10,291600.0,65464.94
+ORD-10123,2025-05-28,North,Furniture,Office Chair,Partner,4,7200,0,28800.0,8358.14
+ORD-11002,2025-05-28,North,Electronics,Laptop,Retail,8,54000,0,432000.0,119293.56
+ORD-10476,2025-05-28,South,Stationery,Notebook Pack,Online,7,320,0,2240.0,540.48
+ORD-10997,2025-05-28,South,Stationery,Notebook Pack,Retail,8,320,5,2432.0,594.17
+ORD-10772,2025-05-28,East,Furniture,Office Chair,Retail,3,7200,0,21600.0,6144.53
+ORD-11436,2025-05-30,South,Furniture,Office Chair,Retail,1,7200,5,6840.0,2186.12
+ORD-10893,2025-05-30,North,Electronics,Headphones,Online,5,2400,0,12000.0,3091.99
+ORD-11488,2025-05-31,North,Electronics,Laptop,Online,5,54000,20,216000.0,38625.6
+ORD-10514,2025-06-01,South,Accessories,Backpack,Retail,5,1500,0,7500.0,1784.08
+ORD-11452,2025-06-02,North,Electronics,Laptop,Partner,1,54000,0,54000.0,18285.28
+ORD-10337,2025-06-03,North,Electronics,Headphones,Partner,2,2400,10,4320.0,807.61
+ORD-10713,2025-06-03,North,Accessories,Backpack,Retail,1,1500,0,1500.0,433.38
+ORD-11302,2025-06-03,North,Electronics,Smartwatch,Online,6,6500,15,33150.0,8174.72
+ORD-11403,2025-06-04,North,Electronics,Laptop,Retail,8,54000,0,432000.0,91162.87
+ORD-10527,2025-06-04,North,Furniture,Office Chair,Online,6,7200,5,41040.0,10481.14
+ORD-10781,2025-06-05,West,Stationery,Notebook Pack,Online,8,320,0,2560.0,761.47
+ORD-11175,2025-06-06,East,Accessories,Backpack,Online,7,1500,0,10500.0,1811.94
+ORD-11585,2025-06-07,North,Electronics,Headphones,Online,7,2400,0,16800.0,3476.93
+ORD-10345,2025-06-07,West,Furniture,Office Chair,Partner,4,7200,5,27360.0,6907.65
+ORD-10031,2025-06-07,West,Stationery,Notebook Pack,Retail,1,320,10,288.0,40.0
+ORD-10719,2025-06-08,East,Electronics,Smartwatch,Retail,2,6500,0,13000.0,2645.07
+ORD-11493,2025-06-08,South,Furniture,Office Chair,Online,1,7200,5,6840.0,1694.15
+ORD-10199,2025-06-09,North,Accessories,Backpack,Retail,8,1500,15,10200.0,1534.76
+ORD-11293,2025-06-09,North,Furniture,Study Desk,Retail,7,9800,0,68600.0,23880.05
+ORD-11589,2025-06-10,North,Electronics,Headphones,Online,8,2400,5,18240.0,3945.9
+ORD-10214,2025-06-10,North,Electronics,Laptop,Retail,5,54000,0,270000.0,104213.89
+ORD-10251,2025-06-11,South,Stationery,Notebook Pack,Partner,3,320,15,816.0,160.29
+ORD-10824,2025-06-11,West,Stationery,Notebook Pack,Partner,2,320,0,640.0,159.79
+ORD-10428,2025-06-11,South,Electronics,Headphones,Retail,1,2400,0,2400.0,523.65
+ORD-11193,2025-06-11,East,Electronics,Headphones,Online,3,2400,0,7200.0,1731.35
+ORD-11208,2025-06-12,South,Electronics,Laptop,Retail,3,54000,10,145800.0,34427.87
+ORD-10660,2025-06-12,West,Electronics,Headphones,Online,3,2400,5,6840.0,1029.05
+ORD-10354,2025-06-13,North,Accessories,Backpack,Online,3,1500,10,4050.0,985.26
+ORD-11558,2025-06-13,North,Electronics,Headphones,Retail,2,2400,20,3840.0,576.19
+ORD-10140,2025-06-14,North,Electronics,Laptop,Online,2,54000,0,108000.0,36303.08
+ORD-11271,2025-06-14,East,Electronics,Laptop,Online,3,54000,0,162000.0,39211.15
+ORD-11567,2025-06-15,North,Electronics,Headphones,Retail,1,2400,0,2400.0,468.59
+ORD-10832,2025-06-15,South,Furniture,Office Chair,Online,2,7200,20,11520.0,2345.67
+ORD-10602,2025-06-15,West,Furniture,Study Desk,Online,7,9800,0,68600.0,19517.5
+ORD-10642,2025-06-15,North,Electronics,Laptop,Online,7,54000,0,378000.0,80049.27
+ORD-11473,2025-06-15,West,Stationery,Notebook Pack,Partner,7,320,10,2016.0,393.2
+ORD-11334,2025-06-15,South,Electronics,Smartwatch,Partner,1,6500,0,6500.0,1406.61
+ORD-11466,2025-06-16,South,Electronics,Laptop,Online,3,54000,5,153900.0,14802.61
+ORD-10635,2025-06-16,East,Furniture,Office Chair,Partner,7,7200,0,50400.0,11998.46
+ORD-10267,2025-06-16,West,Electronics,Laptop,Partner,7,54000,10,340200.0,92472.18
+ORD-11485,2025-06-16,West,Electronics,Headphones,Online,5,2400,20,9600.0,1588.81
+ORD-11030,2025-06-17,East,Electronics,Laptop,Online,6,54000,20,259200.0,44190.81
+ORD-10920,2025-06-17,West,Furniture,Office Chair,Retail,2,7200,10,12960.0,3650.33
+ORD-11308,2025-06-17,East,Furniture,Study Desk,Retail,7,9800,10,61740.0,17890.66
+ORD-11352,2025-06-18,East,Electronics,Headphones,Retail,2,2400,10,4320.0,997.07
+ORD-10155,2025-06-18,East,Furniture,Office Chair,Retail,5,7200,10,32400.0,6317.25
+ORD-10120,2025-06-18,East,Electronics,Headphones,Online,1,2400,20,1920.0,310.33
+ORD-11574,2025-06-18,North,Furniture,Study Desk,Online,6,9800,5,55860.0,8722.58
+ORD-10127,2025-06-19,West,Furniture,Office Chair,Retail,6,7200,5,41040.0,7972.8
+ORD-10039,2025-06-21,East,Electronics,Laptop,Online,8,54000,0,432000.0,104926.51
+ORD-11005,2025-06-22,South,Electronics,Laptop,Partner,6,54000,15,275400.0,53719.5
+ORD-10307,2025-06-22,South,Stationery,Notebook Pack,Online,2,320,10,576.0,123.0
+ORD-11253,2025-06-23,West,Electronics,Smartwatch,Partner,7,6500,10,40950.0,11421.3
+ORD-10583,2025-06-23,North,Furniture,Study Desk,Online,3,9800,10,26460.0,4942.77
+ORD-11015,2025-06-23,South,Accessories,Backpack,Online,3,1500,0,4500.0,1139.35
+ORD-10164,2025-06-24,South,Electronics,Headphones,Online,5,2400,0,12000.0,2274.06
+ORD-11510,2025-06-24,South,Stationery,Notebook Pack,Online,6,320,5,1824.0,214.17
+ORD-11300,2025-06-25,South,Furniture,Office Chair,Partner,1,7200,15,6120.0,1459.11
+ORD-10151,2025-06-26,South,Stationery,Notebook Pack,Retail,5,320,5,1520.0,365.09
+ORD-10302,2025-06-26,North,Stationery,Notebook Pack,Online,6,320,0,1920.0,471.23
+ORD-11133,2025-06-27,South,Electronics,Headphones,Partner,8,2400,15,16320.0,2484.87
+ORD-10105,2025-06-27,North,Accessories,Backpack,Retail,4,1500,0,6000.0,1315.9
+ORD-10716,2025-06-27,South,Electronics,Laptop,Online,1,54000,15,45900.0,4296.84
+ORD-10490,2025-06-27,South,Stationery,Notebook Pack,Online,6,320,15,1632.0,388.02
+ORD-11221,2025-06-28,North,Accessories,Backpack,Online,8,1500,10,10800.0,1798.72
+ORD-11109,2025-06-28,North,Electronics,Laptop,Retail,4,54000,5,205200.0,41150.7
+ORD-10070,2025-06-29,North,Electronics,Laptop,Partner,3,54000,0,162000.0,41137.41
+ORD-10069,2025-06-29,South,Stationery,Notebook Pack,Retail,3,320,5,912.0,130.96
+ORD-10385,2025-06-29,North,Electronics,Headphones,,1,2400,5,2280.0,639.5
+ORD-10596,2025-06-30,East,Furniture,Office Chair,Partner,4,7200,0,28800.0,8048.34
+ORD-10119,2025-06-30,South,Stationery,Notebook Pack,Partner,1,320,5,304.0,41.36
+ORD-11593,2025-06-30,South,Accessories,Backpack,Online,2,1500,10,2700.0,552.37
+ORD-10930,2025-07-01,North,Electronics,Smartwatch,Retail,3,6500,10,17550.0,3690.03
+ORD-11516,2025-07-03,West,Stationery,Notebook Pack,Retail,6,320,0,1920.0,508.71
+ORD-10389,2025-07-03,North,Accessories,Backpack,Partner,2,1500,5,2850.0,779.07
+ORD-11057,2025-07-03,West,Electronics,Headphones,Retail,4,2400,15,8160.0,1567.31
+ORD-10388,2025-07-03,West,Furniture,Office Chair,Retail,3,7200,0,21600.0,4397.47
+ORD-11460,2025-07-03,North,Stationery,Notebook Pack,Online,6,320,0,1920.0,594.36
+ORD-11076,2025-07-04,West,Electronics,Laptop,Online,4,54000,5,205200.0,26680.68
+ORD-11476,2025-07-04,East,Electronics,Laptop,Retail,4,54000,20,172800.0,47126.42
+ORD-11230,2025-07-04,South,Accessories,Backpack,Online,1,1500,5,1425.0,85.15
+ORD-10425,2025-07-05,North,Stationery,Notebook Pack,Online,8,320,10,2304.0,600.78
+ORD-11194,2025-07-05,West,Electronics,Headphones,,3,2400,10,6480.0,1028.19
+ORD-10581,2025-07-06,South,Electronics,Smartwatch,Online,8,6500,0,52000.0,10313.76
+ORD-10637,2025-07-06,West,Electronics,Laptop,Retail,1,54000,0,54000.0,11587.91
+ORD-11416,2025-07-07,North,Stationery,Notebook Pack,,6,320,10,1728.0,576.22
+ORD-10780,2025-07-07,South,Furniture,Office Chair,Retail,7,7200,15,42840.0,6994.25
+ORD-11437,2025-07-07,East,Accessories,Backpack,Partner,6,1500,15,7650.0,970.31
+ORD-11547,2025-07-07,West,Accessories,Backpack,Retail,8,1500,10,10800.0,1860.71
+ORD-10783,2025-07-07,West,Electronics,Smartwatch,Retail,6,6500,15,33150.0,5545.45
+ORD-11405,2025-07-08,West,Furniture,Study Desk,Online,6,9800,0,58800.0,10301.86
+ORD-10079,2025-07-08,North,Electronics,Laptop,Online,4,54000,0,216000.0,44772.71
+ORD-10874,2025-07-09,South,Electronics,Headphones,Partner,3,2400,15,6120.0,741.74
+ORD-11406,2025-07-09,North,Furniture,Office Chair,Online,1,7200,0,7200.0,1367.36
+ORD-10446,2025-07-10,South,Accessories,Backpack,Retail,2,1500,0,3000.0,729.11
+ORD-10259,2025-07-10,West,Stationery,Notebook Pack,Online,5,320,10,1440.0,412.83
+ORD-10981,2025-07-10,North,Electronics,Laptop,Partner,1,54000,0,54000.0,8846.02
+ORD-10516,2025-07-11,South,Accessories,Backpack,Online,8,1500,20,9600.0,1211.62
+ORD-10122,2025-07-11,West,Furniture,Office Chair,Retail,7,7200,10,45360.0,7752.72
+ORD-11258,2025-07-12,West,Furniture,Study Desk,Online,4,9800,10,35280.0,5688.96
+ORD-11500,2025-07-12,West,Electronics,Headphones,Online,5,2400,10,10800.0,2824.33
+ORD-10383,2025-07-14,South,Electronics,Headphones,Online,6,2400,5,13680.0,2239.6
+ORD-10652,2025-07-17,North,Accessories,Backpack,Partner,7,1500,5,9975.0,2473.77
+ORD-10922,2025-07-17,North,Accessories,Backpack,Partner,5,1500,10,6750.0,816.4
+ORD-10287,2025-07-17,West,Electronics,Headphones,Online,2,2400,5,4560.0,1098.93
+ORD-11512,2025-07-17,West,Furniture,Study Desk,Online,1,9800,15,8330.0,1801.66
+ORD-11331,2025-07-17,West,Stationery,Notebook Pack,,5,320,0,1600.0,291.74
+ORD-10523,2025-07-18,East,Accessories,Backpack,Online,4,1500,0,6000.0,1393.27
+ORD-10570,2025-07-18,South,Furniture,Office Chair,Retail,1,7200,10,6480.0,1939.74
+ORD-10634,2025-07-19,South,Electronics,Smartwatch,Retail,2,6500,10,11700.0,2371.9
+ORD-10104,2025-07-19,West,Electronics,Headphones,Online,6,2400,20,11520.0,1406.93
+ORD-11227,2025-07-19,North,Stationery,Notebook Pack,Online,7,320,0,2240.0,531.78
+ORD-10326,2025-07-19,East,Accessories,Backpack,Online,3,1500,5,4275.0,966.24
+ORD-11532,2025-07-20,North,Electronics,Laptop,Retail,6,54000,0,324000.0,76424.47
+ORD-11000,2025-07-20,West,Electronics,Laptop,Partner,5,54000,10,243000.0,23711.04
+ORD-10809,2025-07-20,East,Electronics,Headphones,Online,3,2400,20,5760.0,877.28
+ORD-10727,2025-07-20,West,Accessories,Backpack,Partner,7,1500,5,9975.0,2080.56
+ORD-10895,2025-07-21,South,Electronics,Headphones,Online,8,2400,20,15360.0,2286.2
+ORD-11344,2025-07-21,South,Stationery,Notebook Pack,Online,4,320,0,1280.0,264.78
+ORD-11582,2025-07-21,South,Electronics,Headphones,Online,1,2400,0,2400.0,795.48
+ORD-11551,2025-07-22,North,Electronics,Headphones,Online,8,2400,20,15360.0,4611.64
+ORD-10099,2025-07-22,South,Electronics,Laptop,Online,7,54000,20,302400.0,33535.75
+ORD-10269,2025-07-22,South,Accessories,Backpack,Partner,2,1500,0,3000.0,705.17
+ORD-11088,2025-07-23,East,Electronics,Smartwatch,Online,6,6500,5,37050.0,8378.47
+ORD-11449,2025-07-23,South,Electronics,Laptop,Retail,1,54000,5,51300.0,8067.55
+ORD-11358,2025-07-24,South,Accessories,Backpack,Retail,3,1500,15,3825.0,380.28
+ORD-10248,2025-07-24,West,Furniture,Office Chair,Partner,6,7200,0,43200.0,9861.94
+ORD-11395,2025-07-24,East,Electronics,Laptop,Online,7,54000,0,378000.0,67311.96
+ORD-10707,2025-07-24,East,Electronics,Smartwatch,Online,1,6500,0,6500.0,1362.41
+ORD-10451,2025-07-24,South,Furniture,Office Chair,Retail,2,7200,0,14400.0,4231.02
+ORD-10118,2025-07-24,South,Accessories,Backpack,Retail,7,1500,0,10500.0,2720.72
+ORD-11338,2025-07-25,North,Furniture,Study Desk,Online,4,9800,0,39200.0,9738.68
+ORD-10041,2025-07-25,East,Furniture,Office Chair,Retail,7,7200,0,50400.0,11845.99
+ORD-10773,2025-07-25,South,Furniture,Office Chair,Retail,5,7200,20,28800.0,
+ORD-10300,2025-07-27,West,Electronics,Laptop,Retail,7,54000,0,378000.0,87350.56
+ORD-11095,2025-07-28,South,Furniture,Office Chair,Partner,6,7200,5,41040.0,12270.94
+ORD-10860,2025-07-28,North,Stationery,Notebook Pack,Online,3,320,5,912.0,187.54
+ORD-11173,2025-07-29,East,Furniture,Office Chair,Online,5,7200,0,36000.0,8973.38
+ORD-10467,2025-07-29,West,Stationery,Notebook Pack,Online,8,320,0,2560.0,713.28
+ORD-10448,2025-07-30,North,Furniture,Office Chair,Partner,3,7200,20,17280.0,1814.84
+ORD-10359,2025-07-30,North,Furniture,Study Desk,Retail,3,9800,10,26460.0,1735.41
+ORD-11259,2025-07-30,South,Furniture,Study Desk,Retail,2,9800,5,18620.0,4525.67
+ORD-10891,2025-07-31,South,Furniture,Study Desk,Online,7,9800,5,65170.0,11845.5
+ORD-10195,2025-07-31,West,Electronics,Headphones,Online,4,2400,5,9120.0,1656.42
+ORD-10353,2025-07-31,East,Stationery,Notebook Pack,Online,2,320,15,544.0,119.77
+ORD-10954,2025-07-31,East,Electronics,Headphones,Online,5,2400,0,12000.0,2552.53
+ORD-10572,2025-08-01,North,Furniture,Office Chair,Online,2,7200,15,12240.0,1225.94
+ORD-10456,2025-08-01,North,Stationery,Notebook Pack,Retail,7,320,5,2128.0,590.09
+ORD-10422,2025-08-03,South,Electronics,Smartwatch,Online,4,6500,0,26000.0,7661.13
+ORD-10158,2025-08-03,South,Electronics,Headphones,Online,3,2400,0,7200.0,2454.6
+ORD-11080,2025-08-03,North,Electronics,Laptop,Partner,6,54000,10,291600.0,59463.48
+ORD-10932,2025-08-04,West,Stationery,Notebook Pack,Online,5,320,5,1520.0,155.6
+ORD-11009,2025-08-04,East,Furniture,Study Desk,Retail,2,9800,10,17640.0,2751.51
+ORD-11169,2025-08-04,West,Electronics,Headphones,Retail,4,2400,10,8640.0,1118.16
+ORD-10397,2025-08-05,South,Accessories,Backpack,Retail,1,1500,0,1500.0,267.37
+ORD-10306,2025-08-05,East,Electronics,Laptop,Partner,2,54000,15,91800.0,22460.24
+ORD-11148,2025-08-05,South,Accessories,Backpack,Retail,7,1500,0,10500.0,2704.5
+ORD-11557,2025-08-06,North,Electronics,Headphones,Retail,7,2400,5,15960.0,3288.53
+ORD-11455,2025-08-06,South,Stationery,Notebook Pack,Online,7,320,0,2240.0,663.93
+ORD-11108,2025-08-07,North,Electronics,Headphones,Retail,1,2400,0,2400.0,743.61
+ORD-10218,2025-08-07,North,Electronics,Laptop,Retail,3,54000,5,153900.0,42626.74
+ORD-10163,2025-08-07,East,Furniture,Office Chair,Online,6,7200,0,43200.0,9096.01
+ORD-10502,2025-08-07,North,Electronics,Smartwatch,Partner,4,6500,20,20800.0,3548.12
+ORD-11251,2025-08-08,West,Accessories,Backpack,Partner,5,1500,10,6750.0,1126.76
+ORD-10676,2025-08-08,South,Furniture,Office Chair,Retail,5,7200,0,36000.0,10561.18
+ORD-11263,2025-08-09,East,Furniture,Office Chair,Retail,6,7200,15,36720.0,5090.83
+ORD-11343,2025-08-10,West,Stationery,Notebook Pack,Partner,4,320,0,1280.0,411.6
+ORD-10341,2025-08-10,South,Stationery,Notebook Pack,Retail,8,320,5,2432.0,444.73
+ORD-10967,2025-08-10,East,Furniture,Office Chair,Partner,7,7200,10,45360.0,9446.42
+ORD-11260,2025-08-11,North,Electronics,Smartwatch,Retail,6,6500,0,39000.0,10862.79
+ORD-11490,2025-08-11,South,Furniture,Office Chair,Retail,4,7200,10,25920.0,5227.99
+ORD-11044,2025-08-11,East,Furniture,Office Chair,Online,8,7200,0,57600.0,20066.31
+ORD-10369,2025-08-11,West,Furniture,Office Chair,Online,1,7200,5,6840.0,980.5
+ORD-10029,2025-08-11,West,Electronics,Laptop,Retail,3,54000,10,145800.0,24637.08
+ORD-11179,2025-08-13,North,Stationery,Notebook Pack,Partner,7,320,10,2016.0,387.86
+ORD-10096,2025-08-13,West,Accessories,Backpack,Partner,3,1500,15,3825.0,764.65
+ORD-10170,2025-08-14,West,Electronics,Laptop,Retail,5,54000,15,229500.0,43479.94
+ORD-11296,2025-08-14,South,Furniture,Study Desk,Online,5,9800,5,46550.0,9702.3
+ORD-10424,2025-08-15,South,Stationery,Notebook Pack,Retail,7,320,0,2240.0,748.6
+ORD-10698,2025-08-15,West,Electronics,Smartwatch,Retail,1,6500,0,6500.0,1759.2
+ORD-11156,2025-08-15,East,Furniture,Study Desk,Retail,6,9800,10,52920.0,
+ORD-11453,2025-08-16,East,Electronics,Smartwatch,Online,4,6500,10,23400.0,5355.4
+ORD-10380,2025-08-16,North,Electronics,Smartwatch,Retail,2,6500,15,11050.0,2974.58
+ORD-11425,2025-08-17,South,Electronics,Laptop,Retail,4,54000,0,216000.0,49813.71
+ORD-10800,2025-08-17,South,Furniture,Study Desk,Partner,6,9800,15,49980.0,9184.58
+ORD-11037,2025-08-18,South,Electronics,Laptop,Partner,2,54000,10,97200.0,18660.07
+ORD-11113,2025-08-18,North,Furniture,Study Desk,Partner,1,9800,5,9310.0,1862.32
+ORD-10536,2025-08-18,East,Furniture,Office Chair,Online,7,7200,0,50400.0,14407.72
+ORD-10012,2025-08-18,East,Furniture,Study Desk,Retail,7,9800,0,68600.0,12209.74
+ORD-10711,2025-08-19,North,Electronics,Headphones,Online,8,2400,10,17280.0,3760.83
+ORD-10032,2025-08-19,North,Electronics,Headphones,Partner,8,2400,10,17280.0,3371.71
+ORD-10229,2025-08-19,North,Electronics,Laptop,Online,2,54000,10,97200.0,14957.11
+ORD-10592,2025-08-20,North,Electronics,Headphones,Retail,2,2400,0,4800.0,980.22
+ORD-11130,2025-08-21,North,Furniture,Office Chair,Online,8,7200,0,57600.0,13992.0
+ORD-11332,2025-08-21,South,Electronics,Laptop,Online,8,54000,10,388800.0,91830.63
+ORD-11382,2025-08-22,West,Accessories,Backpack,Partner,2,1500,0,3000.0,678.49
+ORD-11180,2025-08-22,West,Stationery,Notebook Pack,Online,2,320,5,608.0,132.01
+ORD-10065,2025-08-22,South,Electronics,Smartwatch,Retail,1,6500,0,6500.0,1011.5
+ORD-11102,2025-08-22,East,Accessories,Backpack,Retail,5,1500,10,6750.0,1801.74
+ORD-10730,2025-08-23,North,Electronics,Smartwatch,Online,3,6500,0,19500.0,4685.32
+ORD-10562,2025-08-24,North,Electronics,Headphones,Online,6,2400,5,13680.0,2929.23
+ORD-10752,2025-08-25,North,Furniture,Office Chair,Online,5,7200,5,34200.0,6241.51
+ORD-10871,2025-08-27,West,Furniture,Office Chair,Online,2,7200,0,14400.0,3711.39
+ORD-11337,2025-08-27,North,Electronics,Laptop,Partner,4,54000,10,194400.0,36134.52
+ORD-10644,2025-08-27,West,Electronics,Smartwatch,Online,5,6500,5,30875.0,6270.37
+ORD-10748,2025-08-27,North,Electronics,Laptop,Retail,7,54000,0,378000.0,100628.44
+ORD-10010,2025-08-27,North,Stationery,Notebook Pack,Retail,7,320,15,1904.0,241.25
+ORD-10278,2025-08-28,West,Electronics,Laptop,Retail,8,54000,0,432000.0,142347.53
+ORD-10455,2025-08-28,West,Electronics,Smartwatch,Retail,2,6500,15,11050.0,1905.12
+ORD-11418,2025-08-28,West,Stationery,Notebook Pack,Retail,8,320,0,2560.0,518.21
+ORD-11394,2025-08-28,South,Stationery,Notebook Pack,Online,2,320,15,544.0,96.31
+ORD-10246,2025-08-28,South,Furniture,Office Chair,Retail,7,7200,0,50400.0,13184.11
+ORD-10376,2025-08-30,West,Furniture,Office Chair,Retail,1,7200,10,6480.0,617.87
+ORD-10222,2025-08-30,North,Electronics,Smartwatch,Online,5,6500,10,29250.0,6432.6
+ORD-10295,2025-08-31,North,Accessories,Backpack,Retail,4,1500,15,5100.0,1061.09
+ORD-10888,2025-08-31,North,Furniture,Study Desk,Retail,4,9800,0,39200.0,9359.8
+ORD-10872,2025-09-01,West,Stationery,Notebook Pack,Partner,4,320,20,1024.0,200.96
+ORD-10956,2025-09-01,North,Electronics,Headphones,Retail,6,2400,15,12240.0,1397.35
+ORD-11579,2025-09-01,East,Electronics,Headphones,Online,8,2400,0,19200.0,3484.77
+ORD-10249,2025-09-01,West,Electronics,Smartwatch,Retail,5,6500,10,29250.0,3743.59
+ORD-10921,2025-09-01,South,Stationery,Notebook Pack,Online,2,320,15,544.0,65.91
+ORD-10152,2025-09-02,South,Stationery,Notebook Pack,Retail,4,320,0,1280.0,332.87
+ORD-10916,2025-09-02,North,Furniture,Study Desk,Online,6,9800,0,58800.0,14664.8
+ORD-10647,2025-09-03,South,Furniture,Office Chair,Online,5,7200,20,28800.0,4057.84
+ORD-10089,2025-09-04,East,Accessories,Backpack,Partner,8,1500,0,12000.0,2816.57
+ORD-10544,2025-09-04,North,Electronics,Laptop,Online,5,54000,20,216000.0,34586.73
+ORD-11330,2025-09-04,South,Furniture,Office Chair,Online,1,7200,0,7200.0,1515.12
+ORD-10693,2025-09-04,West,Electronics,Headphones,Online,3,2400,15,6120.0,1068.07
+ORD-10557,2025-09-04,West,Furniture,Study Desk,Online,5,9800,20,39200.0,3462.35
+ORD-11120,2025-09-06,East,Electronics,Headphones,Online,3,2400,10,6480.0,927.67
+ORD-10395,2025-09-07,South,Furniture,Office Chair,Partner,3,7200,0,21600.0,4613.64
+ORD-10686,2025-09-07,South,Furniture,Study Desk,Retail,2,9800,15,16660.0,2717.78
+ORD-11024,2025-09-07,East,Accessories,Backpack,Partner,3,1500,5,4275.0,835.46
+ORD-10705,2025-09-08,East,Stationery,Notebook Pack,Retail,4,320,0,1280.0,268.02
+ORD-10320,2025-09-08,West,Stationery,Notebook Pack,Online,3,320,5,912.0,198.77
+ORD-10015,2025-09-08,South,Accessories,Backpack,Online,2,1500,0,3000.0,578.72
+ORD-11550,2025-09-10,North,Furniture,Study Desk,Retail,1,9800,15,8330.0,866.48
+ORD-10801,2025-09-10,South,Accessories,Backpack,Online,1,1500,5,1425.0,300.96
+ORD-10486,2025-09-10,East,Accessories,Backpack,Online,1,1500,0,1500.0,260.39
+ORD-11020,2025-09-11,West,Electronics,Laptop,Online,8,54000,10,388800.0,72612.6
+ORD-10766,2025-09-11,South,Electronics,Laptop,Online,7,54000,15,321300.0,38818.79
+ORD-10934,2025-09-11,North,Electronics,Headphones,Retail,6,2400,10,12960.0,2399.78
+ORD-10995,2025-09-12,South,Accessories,Backpack,Retail,5,1500,0,7500.0,1822.91
+ORD-11575,2025-09-12,East,Electronics,Headphones,Online,6,2400,20,11520.0,2086.02
+ORD-10461,2025-09-12,West,Stationery,Notebook Pack,Online,2,320,10,576.0,105.76
+ORD-11590,2025-09-13,North,Electronics,Smartwatch,Retail,2,6500,5,12350.0,2496.89
+ORD-10993,2025-09-13,East,Stationery,Notebook Pack,Retail,6,320,0,1920.0,426.88
+ORD-11217,2025-09-13,South,Furniture,Office Chair,Retail,1,7200,20,5760.0,720.94
+ORD-11274,2025-09-14,East,Accessories,Backpack,Online,8,1500,15,10200.0,1730.21
+ORD-11419,2025-09-15,West,Accessories,Backpack,Retail,7,1500,5,9975.0,3073.75
+ORD-10577,2025-09-15,South,Accessories,Backpack,Partner,4,1500,0,6000.0,2155.56
+ORD-11472,2025-09-15,East,Accessories,Backpack,Retail,8,1500,15,10200.0,2228.25
+ORD-11126,2025-09-16,East,Stationery,Notebook Pack,Online,5,320,0,1600.0,442.31
+ORD-10987,2025-09-17,West,Electronics,Headphones,Retail,1,2400,0,2400.0,712.14
+ORD-10100,2025-09-17,East,Electronics,Headphones,Online,7,2400,0,16800.0,5073.05
+ORD-11008,2025-09-18,South,Electronics,Laptop,Retail,6,54000,10,291600.0,35295.96
+ORD-11498,2025-09-18,North,Furniture,Office Chair,Online,4,7200,10,25920.0,5784.52
+ORD-10475,2025-09-18,North,Electronics,Smartwatch,Retail,3,6500,10,17550.0,3303.14
+ORD-10130,2025-09-18,North,Stationery,Notebook Pack,Retail,8,320,5,2432.0,395.06
+ORD-10910,2025-09-18,North,Electronics,Smartwatch,Retail,1,6500,0,6500.0,2293.87
+ORD-10750,2025-09-19,West,Electronics,Smartwatch,Retail,1,6500,10,5850.0,1551.08
+ORD-10061,2025-09-19,South,Electronics,Headphones,Retail,6,2400,0,14400.0,3341.28
+ORD-10242,2025-09-19,South,Electronics,Headphones,Partner,4,2400,20,7680.0,1750.18
+ORD-10785,2025-09-19,East,Electronics,Headphones,Online,3,2400,15,6120.0,1258.06
+ORD-10645,2025-09-20,East,Electronics,Laptop,Retail,1,54000,0,54000.0,13388.81
+ORD-10703,2025-09-20,West,Electronics,Smartwatch,Retail,7,6500,0,45500.0,12942.0
+ORD-10767,2025-09-21,East,Electronics,Smartwatch,Online,8,6500,10,46800.0,9931.55
+ORD-11016,2025-09-21,North,Electronics,Smartwatch,Retail,6,6500,10,35100.0,7294.26
+ORD-10992,2025-09-21,South,Accessories,Backpack,Online,7,1500,0,10500.0,2425.95
+ORD-10684,2025-09-21,East,Stationery,Notebook Pack,Online,6,320,10,1728.0,343.18
+ORD-11100,2025-09-21,South,Electronics,Smartwatch,Retail,7,6500,0,45500.0,10121.81
+ORD-10917,2025-09-21,West,Stationery,Notebook Pack,Online,7,320,5,2128.0,681.44
+ORD-10365,2025-09-22,South,Furniture,Office Chair,Retail,7,7200,0,50400.0,12229.27
+ORD-10209,2025-09-22,North,Accessories,Backpack,Online,2,1500,5,2850.0,483.77
+ORD-11049,2025-09-22,West,Electronics,Laptop,Online,6,54000,10,291600.0,54661.39
+ORD-11571,2025-09-23,North,Stationery,Notebook Pack,Retail,3,320,10,864.0,155.07
+ORD-10643,2025-09-23,South,Electronics,Smartwatch,Partner,5,6500,0,32500.0,8221.34
+ORD-10447,2025-09-23,East,Electronics,Headphones,Online,7,2400,15,14280.0,2565.0
+ORD-11204,2025-09-23,North,Electronics,Headphones,Retail,1,2400,10,2160.0,448.71
+ORD-10084,2025-09-23,West,Electronics,Headphones,,6,2400,5,13680.0,3924.45
+ORD-11235,2025-09-24,North,Electronics,Headphones,Retail,8,2400,0,19200.0,4577.68
+ORD-10236,2025-09-24,South,Furniture,Study Desk,Retail,8,9800,0,78400.0,18452.48
+ORD-10885,2025-09-25,North,Furniture,Study Desk,Retail,1,9800,15,8330.0,1700.14
+ORD-11211,2025-09-25,East,Furniture,Study Desk,,5,9800,0,49000.0,11374.88
+ORD-10493,2025-09-26,East,Stationery,Notebook Pack,Retail,2,320,0,640.0,143.25
+ORD-11446,2025-09-26,North,Accessories,Backpack,Retail,5,1500,0,7500.0,1336.1
+ORD-10656,2025-09-26,South,Electronics,Headphones,Partner,5,2400,20,9600.0,1633.46
+ORD-10531,2025-09-27,West,Electronics,Smartwatch,Retail,3,6500,5,18525.0,4838.27
+ORD-11035,2025-09-27,West,Furniture,Office Chair,Online,7,7200,0,50400.0,12337.1
+ORD-10093,2025-09-27,South,Electronics,Headphones,Retail,2,2400,15,4080.0,814.01
+ORD-10543,2025-09-27,North,Electronics,Laptop,Partner,5,54000,10,243000.0,43434.98
+ORD-10628,2025-09-29,South,Electronics,Smartwatch,Retail,1,6500,5,6175.0,1405.5
+ORD-10763,2025-09-29,West,Furniture,Study Desk,Partner,7,9800,0,68600.0,19410.85
+ORD-10280,2025-09-29,West,Accessories,Backpack,Partner,4,1500,0,6000.0,1424.94
+ORD-10371,2025-09-30,North,Electronics,Headphones,Partner,3,2400,0,7200.0,2391.1
+ORD-11114,2025-09-30,East,Stationery,Notebook Pack,Retail,5,320,20,1280.0,160.41
+ORD-11171,2025-09-30,North,Stationery,Notebook Pack,Online,8,320,20,2048.0,351.91
+ORD-11247,2025-09-30,West,Electronics,Smartwatch,Online,6,6500,10,35100.0,6414.73
+ORD-11420,2025-10-02,East,Furniture,Office Chair,Retail,10,7200,10,64800.0,14740.68
+ORD-11415,2025-10-02,North,Stationery,Notebook Pack,Partner,7,320,0,2240.0,645.92
+ORD-11068,2025-10-02,East,Electronics,Smartwatch,Retail,7,6500,5,43225.0,7669.04
+ORD-10211,2025-10-04,West,Electronics,Smartwatch,Online,7,6500,0,45500.0,11826.4
+ORD-10004,2025-10-05,North,Furniture,Study Desk,Retail,8,9800,20,62720.0,7841.34
+ORD-10396,2025-10-05,South,Electronics,Headphones,Online,7,2400,10,15120.0,2958.67
+ORD-10957,2025-10-06,North,Stationery,Notebook Pack,Online,6,320,5,1824.0,305.63
+ORD-10696,2025-10-06,West,Electronics,Headphones,Online,11,2400,0,26400.0,7376.72
+ORD-11061,2025-10-06,South,Accessories,Backpack,Online,9,1500,10,12150.0,2097.25
+ORD-11413,2025-10-08,North,Electronics,Smartwatch,Online,6,6500,0,39000.0,11647.53
+ORD-11499,2025-10-08,South,Stationery,Notebook Pack,Online,9,320,10,2592.0,579.16
+ORD-10022,2025-10-08,South,Stationery,Notebook Pack,Retail,6,320,0,1920.0,407.43
+ORD-10139,2025-10-09,South,Furniture,Study Desk,Online,7,9800,0,68600.0,15207.38
+ORD-10760,2025-10-10,West,Furniture,Study Desk,Online,9,9800,5,83790.0,17349.06
+ORD-10257,2025-10-11,East,Electronics,Headphones,Retail,4,2400,0,9600.0,2029.37
+ORD-11459,2025-10-11,South,Furniture,Office Chair,Retail,8,7200,15,48960.0,8833.45
+ORD-11548,2025-10-11,East,Electronics,Smartwatch,Partner,11,6500,0,71500.0,12526.01
+ORD-11333,2025-10-11,South,Accessories,Backpack,Online,5,1500,0,7500.0,2058.0
+ORD-10827,2025-10-12,East,Accessories,Backpack,Retail,5,1500,5,7125.0,1703.93
+ORD-11336,2025-10-12,North,Electronics,Headphones,Online,10,2400,20,19200.0,2823.52
+ORD-11385,2025-10-13,West,Electronics,Headphones,Retail,9,2400,5,20520.0,5033.15
+ORD-11090,2025-10-13,West,Furniture,Office Chair,Online,8,7200,5,54720.0,7648.83
+ORD-11116,2025-10-14,East,Stationery,Notebook Pack,Online,8,320,20,2048.0,276.48
+ORD-10912,2025-10-14,West,Electronics,Smartwatch,Online,5,6500,5,30875.0,6597.9
+ORD-11202,2025-10-15,North,Stationery,Notebook Pack,Retail,8,320,15,2176.0,485.23
+ORD-10863,2025-10-15,West,Electronics,Laptop,Retail,11,54000,0,594000.0,91219.45
+ORD-11218,2025-10-16,North,Furniture,Study Desk,Online,11,9800,10,97020.0,20127.69
+ORD-11188,2025-10-16,North,Stationery,Notebook Pack,Online,7,320,5,2128.0,383.13
+ORD-11396,2025-10-16,North,Stationery,Notebook Pack,Online,5,320,0,1600.0,521.78
+ORD-11299,2025-10-17,North,Electronics,Smartwatch,Online,6,6500,10,35100.0,11551.98
+ORD-11233,2025-10-18,South,Furniture,Study Desk,Retail,5,9800,15,41650.0,5417.27
+ORD-10503,2025-10-18,South,Electronics,Laptop,Retail,6,54000,5,307800.0,43919.47
+ORD-10011,2025-10-19,North,Furniture,Office Chair,Partner,7,7200,0,50400.0,14904.82
+ORD-10387,2025-10-19,West,Electronics,Headphones,Retail,5,2400,0,12000.0,3729.16
+ORD-10818,2025-10-19,North,Electronics,Laptop,Retail,9,54000,20,388800.0,87422.14
+ORD-11432,2025-10-21,North,Electronics,Laptop,Online,5,54000,5,256500.0,66336.71
+ORD-11187,2025-10-21,South,Stationery,Notebook Pack,Online,10,320,5,3040.0,627.81
+ORD-11026,2025-10-21,West,Furniture,Study Desk,Retail,4,9800,0,39200.0,9068.84
+ORD-11196,2025-10-22,North,Accessories,Backpack,Online,5,1500,10,6750.0,992.41
+ORD-11349,2025-10-22,South,Furniture,Study Desk,Retail,6,9800,20,47040.0,5783.17
+ORD-10265,2025-10-22,South,Stationery,Notebook Pack,Partner,7,320,5,2128.0,586.86
+ORD-10898,2025-10-22,North,Furniture,Office Chair,Retail,4,7200,10,25920.0,5232.65
+ORD-10627,2025-10-23,South,Furniture,Study Desk,Online,6,9800,20,47040.0,5703.4
+ORD-10867,2025-10-23,South,Electronics,Headphones,Retail,9,2400,0,21600.0,5125.33
+ORD-10203,2025-10-23,South,Stationery,Notebook Pack,Online,8,320,15,2176.0,563.3
+ORD-11010,2025-10-24,West,Stationery,Notebook Pack,Retail,4,320,0,1280.0,216.71
+ORD-10497,2025-10-24,South,Accessories,Backpack,Online,11,1500,5,15675.0,3457.4
+ORD-10053,2025-10-24,North,Electronics,Headphones,Partner,9,2400,15,18360.0,1960.84
+ORD-10312,2025-10-24,North,Stationery,Notebook Pack,Online,5,320,10,1440.0,68.67
+ORD-11112,2025-10-24,East,Electronics,Headphones,Retail,8,2400,10,17280.0,4692.56
+ORD-10754,2025-10-25,North,Electronics,Laptop,Partner,5,54000,0,270000.0,82521.21
+ORD-11484,2025-10-25,North,Furniture,Office Chair,Retail,6,7200,5,41040.0,8689.79
+ORD-11552,2025-10-25,South,Electronics,Headphones,Retail,7,2400,5,15960.0,2683.41
+ORD-11409,2025-10-25,South,Stationery,Notebook Pack,Retail,6,320,5,1824.0,412.52
+ORD-10937,2025-10-26,South,Electronics,Laptop,Online,6,54000,10,291600.0,55472.72
+ORD-11154,2025-10-26,West,Furniture,Study Desk,Online,4,9800,0,39200.0,7341.89
+ORD-11307,2025-10-26,South,Furniture,Office Chair,Partner,7,7200,10,45360.0,8551.31
+ORD-11317,2025-10-28,South,Accessories,Backpack,Partner,8,1500,15,10200.0,1940.72
+ORD-10834,2025-10-28,West,Accessories,Backpack,Online,5,1500,15,6375.0,951.88
+ORD-10823,2025-10-28,North,Stationery,Notebook Pack,Retail,8,320,0,2560.0,842.24
+ORD-10416,2025-10-29,West,Furniture,Study Desk,Online,11,9800,0,107800.0,30769.29
+ORD-10440,2025-10-29,West,Electronics,Laptop,Partner,7,54000,10,340200.0,85643.98
+ORD-11312,2025-10-30,South,Stationery,Notebook Pack,Online,7,320,5,2128.0,495.42
+ORD-11402,2025-10-30,North,Furniture,Office Chair,Partner,4,7200,10,25920.0,4319.93
+ORD-10851,2025-10-30,East,Accessories,Backpack,Online,9,1500,0,13500.0,3072.5
+ORD-10283,2025-10-30,West,Electronics,Smartwatch,Online,11,6500,10,64350.0,6072.11
+ORD-11454,2025-10-30,North,Electronics,Headphones,Retail,9,2400,20,17280.0,3239.55
+ORD-10715,2025-10-31,South,Stationery,Notebook Pack,Online,11,320,5,3344.0,664.94
+ORD-11540,2025-10-31,West,Furniture,Office Chair,Retail,8,7200,20,46080.0,7507.34
+ORD-10751,2025-10-31,West,Electronics,Headphones,Retail,4,2400,0,9600.0,1125.54
+ORD-10688,2025-10-31,South,Electronics,Laptop,Partner,10,54000,5,513000.0,110761.44
+ORD-11361,2025-10-31,East,Accessories,Backpack,Retail,4,1500,0,6000.0,1629.91
+ORD-10669,2025-10-31,East,Electronics,Laptop,Retail,7,54000,20,302400.0,58144.56
+ORD-10526,2025-10-31,North,Furniture,Study Desk,Retail,6,9800,10,52920.0,9807.97
+ORD-11528,2025-11-03,West,Electronics,Headphones,Retail,11,2400,5,25080.0,7667.81
+ORD-11286,2025-11-03,North,Electronics,Laptop,Online,8,54000,10,388800.0,60041.42
+ORD-11245,2025-11-04,West,Accessories,Backpack,Online,10,1500,20,12000.0,981.99
+ORD-11588,2025-11-05,North,Stationery,Notebook Pack,Online,8,320,5,2432.0,573.01
+ORD-10384,2025-11-05,West,Accessories,Backpack,Online,7,1500,10,9450.0,2337.72
+ORD-10431,2025-11-06,North,Furniture,Office Chair,Online,11,7200,5,75240.0,22566.92
+ORD-11303,2025-11-06,South,Electronics,Laptop,Retail,10,54000,0,540000.0,119385.98
+ORD-11595,2025-11-06,North,Stationery,Notebook Pack,Retail,10,320,0,3200.0,419.91
+ORD-10083,2025-11-07,West,Electronics,Laptop,Online,11,54000,0,594000.0,134856.6
+ORD-11072,2025-11-07,East,Electronics,Headphones,Online,7,2400,0,16800.0,3898.48
+ORD-10733,2025-11-07,North,Stationery,Notebook Pack,Online,5,320,10,1440.0,251.92
+ORD-10017,2025-11-07,West,Electronics,Smartwatch,Partner,7,6500,5,43225.0,11131.56
+ORD-10985,2025-11-07,South,Accessories,Backpack,Retail,8,1500,5,11400.0,2574.76
+ORD-10415,2025-11-07,West,Electronics,Laptop,Online,8,54000,15,367200.0,67597.49
+ORD-11597,2025-11-08,North,Electronics,Laptop,Retail,10,54000,0,540000.0,118001.43
+ORD-11355,2025-11-08,North,Stationery,Notebook Pack,Retail,8,320,0,2560.0,736.87
+ORD-11047,2025-11-08,South,Electronics,Laptop,Retail,10,54000,0,540000.0,74513.77
+ORD-10483,2025-11-09,West,Electronics,Smartwatch,Online,8,6500,10,46800.0,16733.17
+ORD-10844,2025-11-10,North,Electronics,Smartwatch,Retail,8,6500,5,49400.0,11778.51
+ORD-10146,2025-11-10,South,Stationery,Notebook Pack,Online,10,320,15,2720.0,450.84
+ORD-10704,2025-11-10,North,Electronics,Laptop,Online,6,54000,0,324000.0,48961.25
+ORD-10578,2025-11-11,East,Stationery,Notebook Pack,Retail,11,320,10,3168.0,465.71
+ORD-10509,2025-11-11,North,Stationery,Notebook Pack,Retail,7,320,10,2016.0,295.83
+ORD-10038,2025-11-11,East,Electronics,Laptop,Partner,5,54000,0,270000.0,54163.17
+ORD-10720,2025-11-11,North,Stationery,Notebook Pack,Online,6,320,0,1920.0,457.14
+ORD-11240,2025-11-11,South,Electronics,Smartwatch,Online,11,6500,0,71500.0,23721.53
+ORD-11161,2025-11-11,East,Electronics,Laptop,Retail,8,54000,0,432000.0,116548.3
+ORD-11291,2025-11-11,West,Electronics,Headphones,Online,11,2400,20,21120.0,2775.58
+ORD-10876,2025-11-12,West,Furniture,Study Desk,Retail,5,9800,10,44100.0,9030.15
+ORD-11598,2025-11-13,North,Electronics,Smartwatch,Retail,11,6500,15,60775.0,8772.26
+ORD-11059,2025-11-13,West,Electronics,Headphones,Retail,9,2400,0,21600.0,5780.59
+ORD-10971,2025-11-13,South,Electronics,Headphones,Retail,6,2400,0,14400.0,4234.35
+ORD-10729,2025-11-13,West,Electronics,Smartwatch,Online,4,6500,15,22100.0,4652.02
+ORD-11410,2025-11-13,West,Electronics,Laptop,Retail,6,54000,0,324000.0,81736.0
+ORD-11318,2025-11-14,South,Electronics,Headphones,Online,5,2400,0,12000.0,2607.7
+ORD-11369,2025-11-14,West,Furniture,Office Chair,Retail,9,7200,0,64800.0,10304.9
+ORD-10559,2025-11-14,West,Furniture,Office Chair,Partner,11,7200,15,67320.0,15964.48
+ORD-11387,2025-11-14,West,Stationery,Notebook Pack,Online,8,320,0,2560.0,584.33
+ORD-11350,2025-11-15,West,Accessories,Backpack,Partner,7,1500,0,10500.0,2589.75
+ORD-10338,2025-11-15,North,Accessories,Backpack,Online,5,1500,0,7500.0,1151.96
+ORD-10567,2025-11-16,South,Stationery,Notebook Pack,Retail,4,320,0,1280.0,387.06
+ORD-10556,2025-11-17,West,Furniture,Office Chair,Retail,10,7200,0,72000.0,21948.23
+ORD-11034,2025-11-17,East,Furniture,Study Desk,Retail,11,9800,10,97020.0,12137.46
+ORD-10368,2025-11-18,North,Stationery,Notebook Pack,Online,10,320,5,3040.0,572.82
+ORD-10085,2025-11-19,North,Electronics,Headphones,Online,4,2400,0,9600.0,2589.03
+ORD-11503,2025-11-19,South,Furniture,Office Chair,Partner,9,7200,15,55080.0,7219.46
+ORD-10014,2025-11-20,West,Electronics,Smartwatch,Retail,9,6500,10,52650.0,10394.72
+ORD-10419,2025-11-20,West,Electronics,Headphones,Retail,10,2400,15,20400.0,2888.4
+ORD-10479,2025-11-20,North,Electronics,Smartwatch,Retail,6,6500,10,35100.0,8966.4
+ORD-11089,2025-11-21,West,Accessories,Backpack,Online,10,1500,10,13500.0,2907.48
+ORD-10613,2025-11-21,West,Electronics,Laptop,Online,10,54000,10,486000.0,114664.68
+ORD-11468,2025-11-21,East,Furniture,Office Chair,Online,6,7200,15,36720.0,7535.08
+ORD-10689,2025-11-21,East,Accessories,Backpack,Online,5,1500,10,6750.0,1027.33
+ORD-10950,2025-11-21,West,Electronics,Headphones,Online,6,2400,5,13680.0,2930.65
+ORD-10568,2025-11-22,West,Electronics,Headphones,Retail,11,2400,0,26400.0,7176.92
+ORD-11243,2025-11-22,East,Electronics,Laptop,Online,6,54000,10,291600.0,74754.01
+ORD-10901,2025-11-22,South,Accessories,Backpack,Retail,11,1500,0,16500.0,3893.92
+ORD-11190,2025-11-22,South,Accessories,Backpack,Online,4,1500,0,6000.0,2048.02
+ORD-10081,2025-11-23,North,Electronics,Headphones,Online,6,2400,15,12240.0,1622.39
+ORD-11523,2025-11-23,South,Accessories,Backpack,Partner,4,1500,0,6000.0,1062.49
+ORD-10855,2025-11-23,East,Electronics,Headphones,Partner,7,2400,5,15960.0,5284.98
+ORD-10589,2025-11-23,South,Stationery,Notebook Pack,Partner,6,320,15,1632.0,381.21
+ORD-11225,2025-11-23,East,Electronics,Headphones,Retail,7,2400,0,16800.0,4889.31
+ORD-11320,2025-11-23,North,Electronics,Smartwatch,Online,4,6500,0,26000.0,6887.25
+ORD-10546,2025-11-24,South,Electronics,Headphones,Retail,4,2400,5,9120.0,1581.79
+ORD-10092,2025-11-24,North,Stationery,Notebook Pack,Partner,5,320,10,1440.0,266.03
+ORD-10939,2025-11-24,West,Electronics,Laptop,,4,54000,15,183600.0,37229.47
+ORD-11461,2025-11-24,North,Furniture,Study Desk,Retail,6,9800,0,58800.0,15565.0
+ORD-10515,2025-11-24,South,Stationery,Notebook Pack,Retail,10,320,0,3200.0,638.08
+ORD-10554,2025-11-25,North,Electronics,Laptop,Online,5,54000,0,270000.0,57512.16
+ORD-10310,2025-11-25,North,Accessories,Backpack,Partner,4,1500,0,6000.0,1246.78
+ORD-11581,2025-11-25,West,Accessories,Backpack,Retail,6,1500,0,9000.0,2128.63
+ORD-10095,2025-11-26,West,Furniture,Study Desk,Retail,4,9800,0,39200.0,9497.91
+ORD-10492,2025-11-26,East,Furniture,Study Desk,,6,9800,5,55860.0,12165.13
+ORD-10110,2025-11-27,West,Accessories,Backpack,Online,6,1500,10,8100.0,1725.97
+ORD-10481,2025-11-28,West,Electronics,Laptop,Online,9,54000,10,437400.0,79305.34
+ORD-11136,2025-11-28,West,Furniture,Study Desk,Online,4,9800,5,37240.0,10476.59
+ORD-10620,2025-11-29,North,Stationery,Notebook Pack,,4,320,5,1216.0,357.74
+ORD-10573,2025-11-29,North,Furniture,Office Chair,Retail,6,7200,0,43200.0,9825.6
+ORD-10435,2025-11-29,North,Electronics,Headphones,Online,8,2400,0,19200.0,4808.11
+ORD-10091,2025-11-29,East,Electronics,Laptop,Retail,6,54000,0,324000.0,82406.79
+ORD-10174,2025-11-29,South,Electronics,Laptop,Retail,9,54000,15,413100.0,
+ORD-11412,2025-11-30,South,Electronics,Headphones,Retail,8,2400,10,17280.0,3547.05
+ORD-11165,2025-12-01,North,Stationery,Notebook Pack,Online,1,320,0,320.0,105.42
+ORD-10200,2025-12-01,South,Electronics,Laptop,Retail,4,54000,10,194400.0,15726.2
+ORD-10087,2025-12-01,South,Electronics,Laptop,Retail,3,54000,10,145800.0,26563.6
+ORD-10058,2025-12-02,East,Electronics,Smartwatch,Online,7,6500,0,45500.0,11114.71
+ORD-10007,2025-12-02,South,Electronics,Headphones,Online,8,2400,10,17280.0,1634.52
+ORD-10889,2025-12-03,South,Accessories,Backpack,Partner,2,1500,10,2700.0,477.09
+ORD-10864,2025-12-03,South,Furniture,Study Desk,Retail,2,9800,0,19600.0,4519.23
+ORD-11489,2025-12-03,East,Furniture,Office Chair,Partner,8,7200,5,54720.0,14777.17
+ORD-10153,2025-12-03,North,Stationery,Notebook Pack,Retail,4,320,10,1152.0,206.45
+ORD-10680,2025-12-04,East,Electronics,Headphones,Retail,1,2400,5,2280.0,661.78
+ORD-11398,2025-12-05,South,Electronics,Headphones,Retail,7,2400,10,15120.0,3958.86
+ORD-11491,2025-12-05,West,Electronics,Headphones,Online,5,2400,0,12000.0,3113.79
+ORD-11427,2025-12-06,South,Electronics,Smartwatch,Partner,1,6500,10,5850.0,1277.2
+ORD-10683,2025-12-06,North,Electronics,Headphones,Online,8,2400,10,17280.0,3627.02
+ORD-10495,2025-12-07,West,Stationery,Notebook Pack,Partner,8,320,15,2176.0,420.98
+ORD-10255,2025-12-07,North,Furniture,Study Desk,Online,8,9800,10,70560.0,15157.7
+ORD-10057,2025-12-07,South,Furniture,Office Chair,Online,1,7200,5,6840.0,1159.33
+ORD-10432,2025-12-08,North,Stationery,Notebook Pack,Retail,7,320,10,2016.0,363.65
+ORD-10181,2025-12-08,North,Furniture,Study Desk,Online,7,9800,0,68600.0,19666.2
+ORD-10457,2025-12-08,West,Electronics,Laptop,Online,3,54000,0,162000.0,37991.65
+ORD-11311,2025-12-11,West,Furniture,Study Desk,Online,7,9800,15,58310.0,5916.15
+ORD-11029,2025-12-11,North,Furniture,Study Desk,Retail,1,9800,0,9800.0,2539.54
+ORD-10552,2025-12-11,North,Electronics,Smartwatch,Retail,6,6500,15,33150.0,5258.07
+ORD-10403,2025-12-12,East,Electronics,Headphones,Online,8,2400,10,17280.0,4124.61
+ORD-10558,2025-12-12,East,Accessories,Backpack,Retail,2,1500,5,2850.0,
+ORD-11531,2025-12-14,South,Electronics,Headphones,Online,8,2400,20,15360.0,2160.76
+ORD-10437,2025-12-14,North,Accessories,Backpack,Retail,4,1500,0,6000.0,1395.18
+ORD-10160,2025-12-14,North,Furniture,Office Chair,Online,7,7200,0,50400.0,14016.45
+ORD-10966,2025-12-15,North,Accessories,Backpack,Retail,7,1500,0,10500.0,2651.09
+ORD-11073,2025-12-15,East,Electronics,Smartwatch,Online,8,6500,0,52000.0,7964.75
+ORD-11284,2025-12-16,South,Stationery,Notebook Pack,Online,3,320,0,960.0,191.34
+ORD-11003,2025-12-16,West,Furniture,Office Chair,Online,1,7200,5,6840.0,1490.18
+ORD-10608,2025-12-16,North,Stationery,Notebook Pack,Partner,1,320,10,288.0,55.07
+ORD-11377,2025-12-17,South,Electronics,Smartwatch,Retail,48,6500,10,280800.0,26789.6
+ORD-11170,2025-12-18,East,Electronics,Smartwatch,Retail,8,6500,20,41600.0,5076.93
+ORD-10938,2025-12-19,East,Electronics,Headphones,Partner,7,2400,0,16800.0,3805.54
+ORD-10019,2025-12-19,West,Stationery,Notebook Pack,Partner,2,320,5,608.0,149.5
+ORD-10742,2025-12-19,West,Accessories,Backpack,Online,5,1500,0,7500.0,1949.38
+ORD-10390,2025-12-19,West,Electronics,Laptop,Online,2,54000,0,108000.0,26107.73
+ORD-11363,2025-12-19,South,Electronics,Smartwatch,Partner,4,6500,15,22100.0,3839.63
+ORD-10370,2025-12-20,West,Accessories,Backpack,,4,1500,0,6000.0,1780.66
+ORD-11456,2025-12-20,North,Accessories,Backpack,Retail,1,1500,0,1500.0,351.65
+ORD-10121,2025-12-22,North,Accessories,Backpack,Online,8,1500,5,11400.0,2385.9
+ORD-10949,2025-12-22,South,Furniture,Study Desk,Retail,4,9800,0,39200.0,9726.47
+ORD-11529,2025-12-22,West,Electronics,Smartwatch,Online,5,6500,5,30875.0,7925.24
+ORD-11273,2025-12-23,North,Electronics,Headphones,Retail,4,2400,5,9120.0,1941.48
+ORD-11572,2025-12-23,North,Accessories,Backpack,Retail,3,1500,0,4500.0,1072.15
+ORD-10959,2025-12-23,West,Furniture,Study Desk,Partner,6,9800,10,52920.0,8496.77
+ORD-10274,2025-12-23,West,Electronics,Smartwatch,Retail,6,6500,15,33150.0,7325.03
+ORD-11055,2025-12-24,West,Electronics,Smartwatch,Online,5,6500,0,32500.0,9021.53
+ORD-11184,2025-12-24,South,Furniture,Study Desk,Retail,8,9800,10,70560.0,14089.96
+ORD-11205,2025-12-24,South,Electronics,Headphones,Partner,3,2400,20,5760.0,1249.39
+ORD-10309,2025-12-25,South,Stationery,Notebook Pack,Online,2,320,5,608.0,164.02
+ORD-10178,2025-12-26,South,Electronics,Laptop,Online,7,54000,15,321300.0,85029.89
+ORD-11134,2025-12-26,South,Furniture,Office Chair,Online,6,7200,5,41040.0,8073.06
+ORD-10585,2025-12-26,West,Furniture,Study Desk,Partner,6,9800,0,58800.0,8269.18
+ORD-10795,2025-12-26,South,Electronics,Headphones,Online,5,2400,0,12000.0,3908.86
+ORD-10423,2025-12-26,North,Stationery,Notebook Pack,Online,2,320,0,640.0,144.99
+ORD-11373,2025-12-28,South,Electronics,Smartwatch,Online,4,6500,0,26000.0,5860.48
+ORD-10537,2025-12-28,North,Stationery,Notebook Pack,Retail,5,320,15,1360.0,208.26
+ORD-10563,2025-12-29,West,Stationery,Notebook Pack,Retail,7,320,0,2240.0,446.76
+ORD-10230,2025-12-29,South,Electronics,Laptop,Retail,4,54000,10,194400.0,30964.08
+ORD-11255,2025-12-31,North,Electronics,Headphones,Retail,8,2400,10,17280.0,2513.12
+ORD-10282,2025-12-31,South,Electronics,Smartwatch,Online,6,6500,15,33150.0,694.38
+ORD-10984,2025-12-31,North,Electronics,Smartwatch,Online,7,6500,0,45500.0,12327.49
+ORD-11042,2024-02-07,West,Accessories,Backpack,Online,2,1500,15,2550.0,504.11
+ORD-10644,2025-08-27,West,Electronics,Smartwatch,Online,5,6500,5,30875.0,6270.37
+ORD-10548,2024-07-16,East,Electronics,Headphones,Online,3,2400,15,6120.0,1028.71
+ORD-10871,2025-08-27,West,Furniture,Office Chair,Online,2,7200,0,14400.0,3711.39
+ORD-10751,2025-10-31,West,Electronics,Headphones,Retail,4,2400,0,9600.0,1125.54
+ORD-11221,2025-06-28,North,Accessories,Backpack,Online,8,1500,10,10800.0,1798.72
