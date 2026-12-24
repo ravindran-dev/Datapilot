@@ -21,7 +21,7 @@ from .. import config
 T = TypeVar("T", bound=BaseModel)
 
 # Defaults checked against each provider's documentation in December 2026. Override with LLM_MODEL.
-DEFAULT_MODELS = {"gemini": "gemini-4-hydrogen", "groq": "openai/gpt-oss-120b", "ollama": "qwen3.5:4b"}
+DEFAULT_MODELS = {"gemini": "gemini-3.5-flash-lite", "groq": "openai/gpt-oss-120b", "ollama": "qwen3.5:4b"}
 
 
 class LLMError(RuntimeError):
@@ -85,6 +85,8 @@ class LLM:
             reason = {400: "rejected the request (check the API key and model name)", 401: "rejected the API key",
                       403: "rejected the API key", 404: f"does not know the model '{self.model}'",
                       429: "rate limit reached"}.get(res.status_code, f"returned error {res.status_code}")
+            if res.status_code == 429 and "PerDay" in res.text:
+                reason = f"daily free quota used up for {self.model}"
             raise LLMError(f"{self.provider} {reason}")
         try:
             return self._text(res.json())
@@ -116,7 +118,8 @@ class FallbackLLM:
             try:
                 reply = llm.complete_json(system, user, schema)
             except LLMError as exc:
-                _failed_at[llm.provider] = time.monotonic()
+                # a used-up daily quota will not recover in a minute, so leave that model alone for an hour
+                _failed_at[llm.provider] = time.monotonic() + (3600 if "daily" in str(exc) else 0)
                 errors.append(str(exc))
                 if notify and i + 1 < len(ready):
                     notify(f"{exc}. Switching to {ready[i + 1].model}.")

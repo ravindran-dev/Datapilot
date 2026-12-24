@@ -189,7 +189,7 @@ def test_chain_follows_the_settings(monkeypatch):
     monkeypatch.setattr(config, "LLM_PROVIDER", "gemini")
     monkeypatch.setattr(config, "LLM_MODEL", "")
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
-    assert [m.model for m in client.get_llm().models] == ["gemini-4-hydrogen", "qwen3.5:4b"]
+    assert [m.model for m in client.get_llm().models] == ["gemini-3.5-flash-lite", "qwen3.5:4b"]
     monkeypatch.delenv("GEMINI_API_KEY")
     assert client.status()["model"] == "qwen3.5:4b" and "not set" in client.status()["note"]
     monkeypatch.setattr(config, "LLM_FALLBACK", "none")
@@ -235,3 +235,13 @@ def test_a_model_answer_without_a_tool_is_not_trusted(use_llm):
     use_llm({"steps": [], "reply": "Paris, population 2,100,000."})
     final, _ = ask("What is the capital of France?")
     assert "2,100,000" not in final["text"] and "can't match" in final["text"]
+
+
+def test_counting_coolest_and_units():
+    path = str(SAMPLES_DIR / "weather.csv")
+    heavy, _ = ask("How many days had heavy rain?", path)
+    assert "149 rows match (Heavy rain)" in heavy["text"]
+    coolest, _ = ask("Which city is coolest on average by daytime high?", path)
+    assert coolest["text"].startswith("Bengaluru")
+    rain, _ = ask("Which city gets the most rain?", path)
+    assert "(mm) (mm)" not in rain["text"] and "°c" not in coolest["text"]

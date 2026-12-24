@@ -87,25 +87,38 @@ def main():
 
     cases = [(i, d, None, q, e) for i, d, q, e in QUESTIONS] + [(i, d, first, q, e) for i, d, first, q, e in FOLLOW_UPS]
     rows = []
+    fell_back = lambda notes: any("unavailable" in n for n in notes)  # noqa: E731
     for case_id, dataset, first, question, expected in cases:
         time.sleep(args.delay)
         client._failed_at.clear()
-        history, last_steps, seconds, notices = [], None, None, []
-        try:
-            if first:
-                reply, last_steps, _ = answer(dataset, first, [], None)
-                history = [{"role": "user", "content": first}, {"role": "assistant", "content": reply}]
-                time.sleep(args.delay)
-            start = time.perf_counter()
-            reply, _, notices = answer(dataset, question, history, last_steps)
-            seconds = round(time.perf_counter() - start, 3)
-            ok = correct(reply, expected)
-        except client.LLMError as exc:
-            reply, ok = f"ERROR: {exc}", False
+        for attempt in range(3):
+            history, last_steps, seconds, notices, problem = [], None, None, [], ""
+            try:
+                if first:
+                    reply, last_steps, notices = answer(dataset, first, [], None)
+                    problem = "; ".join(notices) if fell_back(notices) else ""
+                    history = [{"role": "user", "content": first}, {"role": "assistant", "content": reply}]
+                    time.sleep(args.delay)
+                if not problem:
+                    start = time.perf_counter()
+                    reply, _, notices = answer(dataset, question, history, last_steps)
+                    seconds = round(time.perf_counter() - start, 3)
+                    problem = "; ".join(notices) if fell_back(notices) else ""
+            except client.LLMError as exc:
+                problem = str(exc)
+            if not problem:
+                break
+            # A score is only meaningful if the model itself answered, so never count a fallback.
+            if "daily" in problem or attempt == 2:
+                sys.exit(f"Stopped at {case_id}, nothing saved: {problem}")
+            print(f"{case_id} model unavailable, waiting 65 s: {problem}", flush=True)
+            client._failed_at.clear()
+            time.sleep(65)
+        ok = correct(reply, expected)
         rows.append({"id": case_id, "dataset": dataset, "question": question, "correct": ok, "seconds": seconds,
                      "expected": [e if isinstance(e, str) else round(float(e), 4) for e in expected],
                      "reply": reply, "notices": notices})
-        print(f"{case_id} {'PASS' if ok else 'FAIL'} {seconds}s  {question}")
+        print(f"{case_id} {'PASS' if ok else 'FAIL'} {seconds}s  {question}", flush=True)
 
     times = sorted(r["seconds"] for r in rows if r["seconds"] is not None)
     summary = {
@@ -113,7 +126,6 @@ def main():
         "questions": len(rows), "correct": sum(r["correct"] for r in rows),
         "accuracy_pct": round(100 * sum(r["correct"] for r in rows) / len(rows), 1),
         "median_seconds": times[len(times) // 2] if times else None, "max_seconds": times[-1] if times else None,
-        "model_failures": sum(bool(r["notices"]) and args.mode == "agents" for r in rows),
     }
     out = ROOT / "eval" / "results" / f"{args.mode}.json"
     out.parent.mkdir(exist_ok=True)

@@ -16,12 +16,12 @@ UNIT_TOKENS = {"pct", "c", "mm", "kmh", "id", "kg", "km", "f"}
 SYNONYMS = {  # used only when the word matches no column directly
     "sale": ["revenue", "amount"], "income": ["revenue"], "earning": ["profit", "revenue"], "money": ["revenue"],
     "turnover": ["revenue"], "temperature": ["temp"], "hot": ["temp", "max"], "hottest": ["temp", "max"],
-    "warm": ["temp", "max"], "cold": ["temp", "min"], "coldest": ["temp", "min"], "rain": ["rainfall"],
+    "warm": ["temp", "max"], "cold": ["temp", "min"], "coldest": ["temp", "min"], "coolest": ["temp", "max"], "rain": ["rainfall"],
     "wettest": ["rainfall"], "rainiest": ["rainfall"], "windiest": ["wind"], "score": ["average", "mark"],
     "grade": ["average", "mark"], "performance": ["average", "mark"], "humid": ["humidity"], "math": ["mathematic"],
 }
 TOP = r"\b(top|highest|most|best|largest|biggest|maximum|max|greatest|leading|hottest|wettest|rainiest|windiest|popular|strongest)\b"
-LOW = r"\b(bottom|lowest|least|worst|smallest|minimum|min|fewest|coldest|weakest|poorest)\b"
+LOW = r"\b(bottom|lowest|least|worst|smallest|minimum|min|fewest|coldest|coolest|cooler|weakest|poorest)\b"
 METRIC_PRIORITY = ["revenue", "sales", "amount", "income", "average", "score", "marks", "temp", "profit", "value", "price"]
 
 
@@ -191,6 +191,9 @@ def question_plan(question: str, profile: dict, last_steps: list[dict] | None = 
     explicit = next((AGG_WORDS[w] for w in words if w in AGG_WORDS and AGG_WORDS[w] in ("sum", "mean", "median")), None)
     superlative = "min" if has(LOW) else "max" if has(TOP) else None
     counting = has(r"\bhow many\b|\bnumber of\b|\bcount\b")
+    # "How many days had heavy rain?" counts rows, even though "rain" also names a column
+    if counting and has(r"\bhow many (days|rows|records|entries|orders|students|times)\b|\bnumber of (days|rows|records|orders|students)\b"):
+        metrics = []
     metric = metrics[0] if metrics else None
     agg = explicit or (default_agg(metric) if metric else "sum")
     measure = {"metric": metric, "agg": agg} if metric else {}

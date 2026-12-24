@@ -2,13 +2,12 @@
   "summary": {
     "mode": "offline",
     "model": "built-in rules",
-    "date": "2026-12-24T12:57",
+    "date": "2026-12-24T14:30",
     "questions": 27,
     "correct": 27,
     "accuracy_pct": 100.0,
-    "median_seconds": 0.037,
-    "max_seconds": 0.115,
-    "model_failures": 0
+    "median_seconds": 0.024,
+    "max_seconds": 0.062
   },
   "rows": [
     {
@@ -16,7 +15,7 @@
       "dataset": "sales",
       "question": "What is the total revenue?",
       "correct": true,
-      "seconds": 0.049,
+      "seconds": 0.029,
       "expected": [
         81626210.0
       ],
@@ -28,7 +27,7 @@
       "dataset": "sales",
       "question": "Which region made the most money?",
       "correct": true,
-      "seconds": 0.035,
+      "seconds": 0.025,
       "expected": [
         "West"
       ],
@@ -40,7 +39,7 @@
       "dataset": "sales",
       "question": "Which region grew fastest?",
       "correct": true,
-      "seconds": 0.041,
+      "seconds": 0.031,
       "expected": [
         "South"
       ],
@@ -52,7 +51,7 @@
       "dataset": "sales",
       "question": "What was the total profit in 2025?",
       "correct": true,
-      "seconds": 0.039,
+      "seconds": 0.024,
       "expected": [
         9691255.08
       ],
@@ -64,7 +63,7 @@
       "dataset": "sales",
       "question": "How many units did we sell in total?",
       "correct": true,
-      "seconds": 0.039,
+      "seconds": 0.022,
       "expected": [
         8162.0
       ],
@@ -76,7 +75,7 @@
       "dataset": "sales",
       "question": "Which product earns the most revenue?",
       "correct": true,
-      "seconds": 0.042,
+      "seconds": 0.024,
       "expected": [
         "Laptop"
       ],
@@ -88,7 +87,7 @@
       "dataset": "sales",
       "question": "What is the average discount percentage?",
       "correct": true,
-      "seconds": 0.036,
+      "seconds": 0.026,
       "expected": [
         6.6065
       ],
@@ -100,7 +99,7 @@
       "dataset": "sales",
       "question": "How much revenue came from the Online channel?",
       "correct": true,
-      "seconds": 0.044,
+      "seconds": 0.029,
       "expected": [
         38618843.0
       ],
@@ -112,7 +111,7 @@
       "dataset": "sales",
       "question": "How many duplicate rows are in this data?",
       "correct": true,
-      "seconds": 0.056,
+      "seconds": 0.026,
       "expected": [
         6.0
       ],
@@ -124,7 +123,7 @@
       "dataset": "student_marks",
       "question": "Which department has the best average maths marks?",
       "correct": true,
-      "seconds": 0.048,
+      "seconds": 0.03,
       "expected": [
         "CSE"
       ],
@@ -136,7 +135,7 @@
       "dataset": "student_marks",
       "question": "How many students failed?",
       "correct": true,
-      "seconds": 0.03,
+      "seconds": 0.027,
       "expected": [
         30.0
       ],
@@ -148,7 +147,7 @@
       "dataset": "student_marks",
       "question": "What is the average programming score?",
       "correct": true,
-      "seconds": 0.028,
+      "seconds": 0.014,
       "expected": [
         66.281
       ],
@@ -160,7 +159,7 @@
       "dataset": "student_marks",
       "question": "What percentage of students passed?",
       "correct": true,
-      "seconds": 0.029,
+      "seconds": 0.018,
       "expected": [
         92.8571
       ],
@@ -172,7 +171,7 @@
       "dataset": "student_marks",
       "question": "How strongly are study hours and maths marks related?",
       "correct": true,
-      "seconds": 0.038,
+      "seconds": 0.026,
       "expected": [
         0.6273
       ],
@@ -184,7 +183,7 @@
       "dataset": "student_marks",
       "question": "How many students have attendance below 60?",
       "correct": true,
-      "seconds": 0.036,
+      "seconds": 0.024,
       "expected": [
         3.0
       ],
@@ -196,7 +195,7 @@
       "dataset": "student_marks",
       "question": "What is the highest physics mark?",
       "correct": true,
-      "seconds": 0.031,
+      "seconds": 0.021,
       "expected": [
         93.0
       ],
@@ -208,7 +207,7 @@
       "dataset": "student_marks",
       "question": "How many students are in the AIML department?",
       "correct": true,
-      "seconds": 0.028,
+      "seconds": 0.019,
       "expected": [
         112.0
       ],
@@ -220,11 +219,11 @@
       "dataset": "weather",
       "question": "Which city gets the most rain?",
       "correct": true,
-      "seconds": 0.115,
+      "seconds": 0.062,
       "expected": [
         "Bengaluru"
       ],
-      "reply": "Bengaluru is highest for total rainfall (mm) (mm) by city at 2,888.7, or 31.9% of the total. Delhi is lowest at 1,399.8.",
+      "reply": "Bengaluru is highest for total rainfall (mm) at 2,888.7, or 31.9% of the total. Delhi is lowest at 1,399.8.",
       "notices": []
     },
     {
@@ -232,7 +231,7 @@
       "dataset": "weather",
       "question": "What is the hottest temperature ever recorded in Delhi?",
       "correct": true,
-      "seconds": 0.029,
+      "seconds": 0.022,
       "expected": [
         45.1
       ],
@@ -244,7 +243,7 @@
       "dataset": "weather",
       "question": "What is the average humidity in Mumbai?",
       "correct": true,
-      "seconds": 0.041,
+      "seconds": 0.024,
       "expected": [
         79.2979
       ],
@@ -256,11 +255,11 @@
       "dataset": "weather",
       "question": "Which month sees the most rainfall?",
       "correct": true,
-      "seconds": 0.038,
+      "seconds": 0.027,
       "expected": [
         "July"
       ],
-      "reply": "July is highest for total rainfall (mm) (mm) by month at 1,656.6, or 18.3% of the total. February is lowest at 83.1.",
+      "reply": "July is highest for total rainfall (mm) at 1,656.6, or 18.3% of the total. February is lowest at 83.1.",
       "notices": []
     },
     {
@@ -268,11 +267,11 @@
       "dataset": "weather",
       "question": "How many days had heavy rain?",
       "correct": true,
-      "seconds": 0.034,
+      "seconds": 0.032,
       "expected": [
         149.0
       ],
-      "reply": "Total rainfall (mm) (Heavy rain) is 4,979, based on 149 rows. That is 54.99% of the overall total.",
+      "reply": "149 rows match (Heavy rain), which is 5.1% of the data.",
       "notices": []
     },
     {
@@ -280,7 +279,7 @@
       "dataset": "weather",
       "question": "Total rainfall in Chennai in 2024?",
       "correct": true,
-      "seconds": 0.032,
+      "seconds": 0.023,
       "expected": [
         1200.4
       ],
@@ -292,11 +291,11 @@
       "dataset": "weather",
       "question": "Which city is coolest on average by daytime high?",
       "correct": true,
-      "seconds": 0.028,
+      "seconds": 0.024,
       "expected": [
         "Bengaluru"
       ],
-      "reply": "Chennai is highest for average temp max (°c) (°C) by city at 33.23. Bengaluru is lowest at 28.03.",
+      "reply": "Bengaluru has the lowest average temp max (°C) at 28.03. Next: Delhi (30.74), Mumbai (31.16), Chennai (33.23).",
       "notices": []
     },
     {
@@ -304,7 +303,7 @@
       "dataset": "sales",
       "question": "What about East?",
       "correct": true,
-      "seconds": 0.037,
+      "seconds": 0.025,
       "expected": [
         2.2285
       ],
@@ -316,7 +315,7 @@
       "dataset": "sales",
       "question": "What about 2024?",
       "correct": true,
-      "seconds": 0.065,
+      "seconds": 0.02,
       "expected": [
         7366427.71
       ],
@@ -328,7 +327,7 @@
       "dataset": "weather",
       "question": "And in Delhi?",
       "correct": true,
-      "seconds": 0.035,
+      "seconds": 0.014,
       "expected": [
         56.2292
       ],

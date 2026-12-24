@@ -2,7 +2,8 @@
 
 Used in offline mode, when the LLM is unavailable, and to replace any LLM claim the Critic rejects.
 """
-from ..tools.analysis import label, pretty
+from ..tools.analysis import filter_text, label, pretty
+from ..tools.schemas import Filter
 
 
 def fmt(value) -> str:
@@ -13,6 +14,10 @@ def fmt(value) -> str:
     return f"{value:,.2f}".rstrip("0").rstrip(".") if isinstance(value, float) else f"{value:,}"
 
 
+def lower_first(text: str) -> str:
+    return text[:1].lower() + text[1:]  # keeps units such as °C as written
+
+
 def change(pct: float) -> str:
     return f"grew {fmt(pct)}%" if pct > 0 else f"fell {fmt(abs(pct))}%" if pct < 0 else "did not change"
 
@@ -20,7 +25,7 @@ def change(pct: float) -> str:
 def explain(r: dict) -> tuple[str, str]:
     """(short title, explanation) for one tool result."""
     f, a, tool = r["facts"], r["args"], r["tool"]
-    where = r["title"][r["title"].index(" ("):] if " (" in r["title"] else ""
+    where = filter_text([Filter(**x) for x in a.get("filters", [])])  # units in the title are not filters
     if tool == "aggregate":
         if not a.get("metric"):
             text = f"{fmt(f['value'])} rows match{where}, which is {fmt(f['share_of_rows_pct'])}% of the data." \
@@ -32,7 +37,7 @@ def explain(r: dict) -> tuple[str, str]:
         return r["title"], text
     if tool == "group_by":
         name = label(a.get("metric"), a.get("agg", "sum"))
-        text = f"{f['top_label']} is highest for {name.lower()}{where} at {fmt(f['top_value'])}"
+        text = f"{f['top_label']} is highest for {lower_first(name)}{where} at {fmt(f['top_value'])}"
         text += f", or {fmt(f['top_share_pct'])}% of the total." if "top_share_pct" in f else "."
         if f["groups"] > 1:
             text += f" {f['bottom_label']} is lowest at {fmt(f['bottom_value'])}."
@@ -41,7 +46,7 @@ def explain(r: dict) -> tuple[str, str]:
         first, rows = r["rows"][0], r["rows"]
         value = r.get("value", "value")
         word = "lowest" if a.get("ascending") else "highest"
-        metric = label(a["metric"], a.get("agg", "sum")).lower() if a.get("group") else pretty(a["metric"])
+        metric = lower_first(label(a["metric"], a.get("agg", "sum"))) if a.get("group") else pretty(a["metric"])
         text = f"{first[r['x']]} has the {word} {metric}{where} at {fmt(first[value])}."
         ties = f.get("rows_with_this_value", 1)
         if ties > 1:
@@ -63,9 +68,9 @@ def explain(r: dict) -> tuple[str, str]:
             if len(g) == 1:
                 only = f["fastest_label"]
                 return f"{only} {change(g[only]['growth_pct'])}", \
-                    f"{only} {change(g[only]['growth_pct'])} in {name.lower()} {span}: {fmt(g[only]['first'])} to {fmt(g[only]['last'])}."
+                    f"{only} {change(g[only]['growth_pct'])} in {lower_first(name)} {span}: {fmt(g[only]['first'])} to {fmt(g[only]['last'])}."
             text = f"{f['fastest_label']} grew fastest" if f["fastest_growth_pct"] > 0 else f"No group grew; {f['fastest_label']} fell least"
-            text += f": its {name.lower()} {change(f['fastest_growth_pct'])} {span}. {f['slowest_label']} was slowest; it {change(f['slowest_growth_pct'])}."
+            text += f": its {lower_first(name)} {change(f['fastest_growth_pct'])} {span}. {f['slowest_label']} was slowest; it {change(f['slowest_growth_pct'])}."
             return f"{f['fastest_label']} grew fastest" if f["fastest_growth_pct"] > 0 else f"{f['fastest_label']} fell least", text
         peak = f"It peaked in {f.get('peak_period')} at {fmt(f.get('peak_value'))} and was lowest in " \
                f"{f.get('low_period')} at {fmt(f.get('low_value'))}."
