@@ -16,8 +16,8 @@
 ## Interface checks
 Driven in headless Google Chrome at 1440×900, and at 390×844 for the sales dashboard: all three samples,
 chat follow-ups, trace drawer, report preview and PDF export, light theme and a bad file. The only console
-message was the expected HTTP 400 for the bad file. These visual checks were on Linux only; on Windows the automated tests and a
-scripted upload-to-PDF run pass, but the interface has not been looked at there.
+message was the expected HTTP 400 for the bad file. On Windows, screenshots of the landing page, dashboard, chat, agent trace
+and report were taken in Chrome on a GitHub runner (`screenshots` workflow) and looked correct.
 
 ## Evaluation method
 27 questions (24 single and 3 follow-ups) on the three synthetic samples. Expected answers are computed in
