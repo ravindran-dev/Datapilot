@@ -24,6 +24,7 @@ pandas.
 python run.py install     # once
 python run.py             # opens http://127.0.0.1:8000
 python run.py test        # tests
+python run.py eval        # offline evaluation
 ```
 On Linux the command may be `python3`.
 

@@ -23,6 +23,4 @@ jobs:
       - run: python run.py test
       - name: Start the app and use it
         run: python scripts/smoke.py
-      - run: python eval/run_eval.py offline
-        shell: bash
-        if: always()
+      - run: python run.py eval

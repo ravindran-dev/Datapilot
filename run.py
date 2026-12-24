@@ -3,6 +3,7 @@
     python run.py install    # creates .venv, installs Python and Node packages, builds the UI
     python run.py            # starts DataPilot and opens it in your browser
     python run.py test       # runs the tests
+    python run.py eval       # scores the offline rules on the evaluation questions
 """
 import argparse
 import os
@@ -64,7 +65,7 @@ def run(port: int, open_browser: bool):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="DataPilot")
-    parser.add_argument("command", nargs="?", default="run", choices=["run", "install", "test"])
+    parser.add_argument("command", nargs="?", default="run", choices=["run", "install", "test", "eval"])
     parser.add_argument("--port", type=int, default=8000)
     parser.add_argument("--no-browser", action="store_true")
     args = parser.parse_args()
@@ -73,5 +74,8 @@ if __name__ == "__main__":
     elif args.command == "test":
         check_installed()
         sh(PYTHON, "-m", "pytest", "-q", "backend/tests")
+    elif args.command == "eval":  # offline score; see eval/run_eval.py for the model runs
+        check_installed()
+        sh(PYTHON, "eval/run_eval.py", "offline")
     else:
         run(args.port, not args.no_browser)
