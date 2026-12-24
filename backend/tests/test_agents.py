@@ -201,3 +201,10 @@ def test_readable_names_and_no_month_to_month_growth_claims():
     assert "average average" not in text.lower() and "Top 2" not in text
     final, _ = ask("revenue trend by month")
     assert "peaked in" in final["text"] and "grew" not in final["text"]
+
+
+def test_a_named_column_beats_a_vague_word():
+    profile = profile_dataset(load_path(str(SAMPLES_DIR / "student_marks.csv")))
+    for question, metric in (("What is the average programming score?", "programming"),
+                             ("What is the average score?", "average_marks")):
+        assert question_plan(question, profile)[0][0]["args"]["metric"] == metric

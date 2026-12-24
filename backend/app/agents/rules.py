@@ -87,7 +87,9 @@ def match_columns(words: list[str], columns: list[dict]) -> list[str]:
     expanded = []  # (possible tokens, is it an aggregation word?)
     for w, s in zip(words, stems):
         options = {s, CANON.get(w, s)}
-        if s not in known:
+        # "programming score" means programming, not the overall average marks
+        vague = s in ("score", "grade", "performance") and any(o in known and o not in AGG_WORDS for o in stems)
+        if s not in known and not vague:
             options |= {stem(x) for x in SYNONYMS.get(s, SYNONYMS.get(w, []))}
         expanded.append((options, w in AGG_WORDS))
     found, used = [], set()

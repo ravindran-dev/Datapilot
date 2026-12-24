@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "mode": "offline",
+    "model": "built-in rules",
+    "date": "2026-12-24T12:56",
+    "questions": 27,
+    "correct": 26,
+    "accuracy_pct": 96.3,
+    "median_seconds": 0.03,
+    "max_seconds": 0.114,
+    "model_failures": 0
+  },
+  "rows": [
+    {
+      "id": "s01",
+      "dataset": "sales",
+      "question": "What is the total revenue?",
+      "correct": true,
+      "seconds": 0.05,
+      "expected": [
+        81626210.0
+      ],
+      "reply": "Total revenue is 81,626,210, based on 1,606 rows.",
+      "notices": []
+    },
+    {
+      "id": "s02",
+      "dataset": "sales",
+      "question": "Which region made the most money?",
+      "correct": true,
+      "seconds": 0.035,
+      "expected": [
+        "West"
+      ],
+      "reply": "West is highest for total revenue at 24,710,237, or 30.27% of the total. East is lowest at 15,132,999.",
+      "notices": []
+    },
+    {
+      "id": "s03",
+      "dataset": "sales",
+      "question": "Which region grew fastest?",
+      "correct": true,
+      "seconds": 0.04,
+      "expected": [
+        "South"
+      ],
+      "reply": "South grew fastest: its total revenue grew 54.93% from 2024 to 2025. East was slowest; it grew 2.23%.",
+      "notices": []
+    },
+    {
+      "id": "s04",
+      "dataset": "sales",
+      "question": "What was the total profit in 2025?",
+      "correct": true,
+      "seconds": 0.031,
+      "expected": [
+        9691255.08
+      ],
+      "reply": "Total profit (2025) is 9,691,255.08, based on 874 rows. That is 56.81% of the overall total.",
+      "notices": []
+    },
+    {
+      "id": "s05",
+      "dataset": "sales",
+      "question": "How many units did we sell in total?",
+      "correct": true,
+      "seconds": 0.028,
+      "expected": [
+        8162.0
+      ],
+      "reply": "Total units is 8,162, based on 1,606 rows.",
+      "notices": []
+    },
+    {
+      "id": "s06",
+      "dataset": "sales",
+      "question": "Which product earns the most revenue?",
+      "correct": true,
+      "seconds": 0.03,
+      "expected": [
+        "Laptop"
+      ],
+      "reply": "Laptop is highest for total revenue at 55,455,300, or 67.94% of the total. Notebook Pack is lowest at 452,640.",
+      "notices": []
+    },
+    {
+      "id": "s07",
+      "dataset": "sales",
+      "question": "What is the average discount percentage?",
+      "correct": true,
+      "seconds": 0.03,
+      "expected": [
+        6.6065
+      ],
+      "reply": "Average discount (%) is 6.61, based on 1,606 rows.",
+      "notices": []
+    },
+    {
+      "id": "s08",
+      "dataset": "sales",
+      "question": "How much revenue came from the Online channel?",
+      "correct": true,
+      "seconds": 0.031,
+      "expected": [
+        38618843.0
+      ],
+      "reply": "Online is highest for total revenue (Online) at 38,618,843, or 100% of the total.",
+      "notices": []
+    },
+    {
+      "id": "s09",
+      "dataset": "sales",
+      "question": "How many duplicate rows are in this data?",
+      "correct": true,
+      "seconds": 0.054,
+      "expected": [
+        6.0
+      ],
+      "reply": "The data quality score is 97 out of 100. There are 50 missing values and 6 duplicate rows. The column with the most gaps is channel, with 32 missing.",
+      "notices": []
+    },
+    {
+      "id": "m01",
+      "dataset": "student_marks",
+      "question": "Which department has the best average maths marks?",
+      "correct": true,
+      "seconds": 0.037,
+      "expected": [
+        "CSE"
+      ],
+      "reply": "CSE is highest for average maths at 62.17. AIML is lowest at 60.24.",
+      "notices": []
+    },
+    {
+      "id": "m02",
+      "dataset": "student_marks",
+      "question": "How many students failed?",
+      "correct": true,
+      "seconds": 0.028,
+      "expected": [
+        30.0
+      ],
+      "reply": "30 rows match (Fail), which is 7.14% of the data.",
+      "notices": []
+    },
+    {
+      "id": "m03",
+      "dataset": "student_marks",
+      "question": "What is the average programming score?",
+      "correct": false,
+      "seconds": 0.026,
+      "expected": [
+        66.281
+      ],
+      "reply": "Average marks is 63.63, based on 420 rows.",
+      "notices": []
+    },
+    {
+      "id": "m04",
+      "dataset": "student_marks",
+      "question": "What percentage of students passed?",
+      "correct": true,
+      "seconds": 0.025,
+      "expected": [
+        92.8571
+      ],
+      "reply": "390 rows match (Pass), which is 92.86% of the data.",
+      "notices": []
+    },
+    {
+      "id": "m05",
+      "dataset": "student_marks",
+      "question": "How strongly are study hours and maths marks related?",
+      "correct": true,
+      "seconds": 0.047,
+      "expected": [
+        0.6273
+      ],
+      "reply": "Study hours and maths have a strong positive relationship (r = 0.63). They tend to rise together. Correlation does not prove cause.",
+      "notices": []
+    },
+    {
+      "id": "m06",
+      "dataset": "student_marks",
+      "question": "How many students have attendance below 60?",
+      "correct": true,
+      "seconds": 0.027,
+      "expected": [
+        3.0
+      ],
+      "reply": "3 rows match (attendance (%) below 60.0), which is 0.71% of the data.",
+      "notices": []
+    },
+    {
+      "id": "m07",
+      "dataset": "student_marks",
+      "question": "What is the highest physics mark?",
+      "correct": true,
+      "seconds": 0.025,
+      "expected": [
+        93.0
+      ],
+      "reply": "Maximum physics is 93, based on 420 rows.",
+      "notices": []
+    },
+    {
+      "id": "m08",
+      "dataset": "student_marks",
+      "question": "How many students are in the AIML department?",
+      "correct": true,
+      "seconds": 0.027,
+      "expected": [
+        112.0
+      ],
+      "reply": "112 rows match (AIML), which is 26.67% of the data.",
+      "notices": []
+    },
+    {
+      "id": "w01",
+      "dataset": "weather",
+      "question": "Which city gets the most rain?",
+      "correct": true,
+      "seconds": 0.114,
+      "expected": [
+        "Bengaluru"
+      ],
+      "reply": "Bengaluru is highest for total rainfall (mm) (mm) by city at 2,888.7, or 31.9% of the total. Delhi is lowest at 1,399.8.",
+      "notices": []
+    },
+    {
+      "id": "w02",
+      "dataset": "weather",
+      "question": "What is the hottest temperature ever recorded in Delhi?",
+      "correct": true,
+      "seconds": 0.028,
+      "expected": [
+        45.1
+      ],
+      "reply": "Maximum temp max (°C) (Delhi) is 45.1, based on 731 rows.",
+      "notices": []
+    },
+    {
+      "id": "w03",
+      "dataset": "weather",
+      "question": "What is the average humidity in Mumbai?",
+      "correct": true,
+      "seconds": 0.027,
+      "expected": [
+        79.2979
+      ],
+      "reply": "Average humidity (%) (Mumbai) is 79.3, based on 731 rows.",
+      "notices": []
+    },
+    {
+      "id": "w04",
+      "dataset": "weather",
+      "question": "Which month sees the most rainfall?",
+      "correct": true,
+      "seconds": 0.03,
+      "expected": [
+        "July"
+      ],
+      "reply": "July is highest for total rainfall (mm) (mm) by month at 1,656.6, or 18.3% of the total. February is lowest at 83.1.",
+      "notices": []
+    },
+    {
+      "id": "w05",
+      "dataset": "weather",
+      "question": "How many days had heavy rain?",
+      "correct": true,
+      "seconds": 0.038,
+      "expected": [
+        149.0
+      ],
+      "reply": "Total rainfall (mm) (Heavy rain) is 4,979, based on 149 rows. That is 54.99% of the overall total.",
+      "notices": []
+    },
+    {
+      "id": "w06",
+      "dataset": "weather",
+      "question": "Total rainfall in Chennai in 2024?",
+      "correct": true,
+      "seconds": 0.03,
+      "expected": [
+        1200.4
+      ],
+      "reply": "Total rainfall (mm) (Chennai; 2024) is 1,200.4, based on 366 rows. That is 13.26% of the overall total.",
+      "notices": []
+    },
+    {
+      "id": "w07",
+      "dataset": "weather",
+      "question": "Which city is coolest on average by daytime high?",
+      "correct": true,
+      "seconds": 0.036,
+      "expected": [
+        "Bengaluru"
+      ],
+      "reply": "Chennai is highest for average temp max (°c) (°C) by city at 33.23. Bengaluru is lowest at 28.03.",
+      "notices": []
+    },
+    {
+      "id": "f01",
+      "dataset": "sales",
+      "question": "What about East?",
+      "correct": true,
+      "seconds": 0.034,
+      "expected": [
+        2.2285
+      ],
+      "reply": "East grew 2.23% in total revenue from 2024 to 2025: 7,483,120 to 7,649,879.",
+      "notices": []
+    },
+    {
+      "id": "f02",
+      "dataset": "sales",
+      "question": "What about 2024?",
+      "correct": true,
+      "seconds": 0.031,
+      "expected": [
+        7366427.71
+      ],
+      "reply": "Total profit (2024) is 7,366,427.71, based on 732 rows. That is 43.19% of the overall total.",
+      "notices": []
+    },
+    {
+      "id": "f03",
+      "dataset": "weather",
+      "question": "And in Delhi?",
+      "correct": true,
+      "seconds": 0.028,
+      "expected": [
+        56.2292
+      ],
+      "reply": "Average humidity (%) (Delhi) is 56.23, based on 731 rows.",
+      "notices": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# DataPilot
+
+An AI agent for automated data analysis and visualization. Upload a CSV or Excel file and a team of
+agents profiles it, charts it, explains it and answers follow-up questions. All numbers are computed by
+pandas.
+
+![Dashboard](docs/screenshots/02-dashboard.png)
+
+## You need
+- Python 3.11 or newer
+- Node.js 20.19 or newer (only to build the interface)
+- Optional: a [Gemini API key](https://aistudio.google.com/apikey), and/or [Ollama](https://ollama.com) with `qwen3.5:4b`
+
+## Install and run
+```bash
+python run.py install     # once
+python run.py             # opens http://127.0.0.1:8000
+python run.py test        # tests
+```
+On Linux the command may be `python3`.
+
+## Choose the model
+`python run.py install` creates `.env`. Put your key there:
+
+```
+LLM_PROVIDER=gemini
+GEMINI_API_KEY=your-key
+LLM_FALLBACK=ollama
+```
+
+Order of use: **Gemini**, then **local Qwen** if Gemini fails, then **built-in rules**. A failed model is
+skipped for a minute. Set `LLM_PROVIDER=mock` to use no model at all. Never commit `.env`.
+
+With the local fallback, run `ollama pull qwen3.5:4b` once. Its first answer can be slow while it loads.
+
+## Sample data
+`samples/` holds three **synthetic** datasets made by `samples/generate.py` with fixed seeds.
+
+## Layout
+```
+backend/app/   agents, tools, llm, memory, api, report
+backend/tests/ unit, agent and API tests
+frontend/src/  React interface
+eval/          questions with known answers and the runner
+docs/          phase documents
+```
+
+## Limits
+One table per session, descriptive analysis only, English questions. Without a model, the built-in rules
+understand common phrasings but not every sentence. The Critic checks numbers and highest/lowest names;
+it cannot judge every kind of wording.
