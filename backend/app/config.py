@@ -22,4 +22,5 @@ LLM_MODEL = os.getenv("LLM_MODEL", "").strip()
 # Used when the main provider fails: a local Qwen model through Ollama. Set to "none" to turn it off.
 LLM_FALLBACK = os.getenv("LLM_FALLBACK", "ollama").strip().lower()
 LLM_FALLBACK_MODEL = os.getenv("LLM_FALLBACK_MODEL", "").strip()
+GEMINI_THINKING = os.getenv("GEMINI_THINKING", "low").strip().lower()
 LLM_TIMEOUT = float(os.getenv("LLM_TIMEOUT", "45"))

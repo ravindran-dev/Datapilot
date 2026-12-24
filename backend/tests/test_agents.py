@@ -6,6 +6,7 @@ import pytest
 from app.agents import analyst as analyst_module, planner as planner_module
 from app.agents.critic import check_text
 from app.agents.graph import run
+from app.agents.prompts import facts_for_llm
 from app.agents.rules import question_plan, suggestions
 from app.config import SAMPLES_DIR
 from app import config
@@ -89,7 +90,7 @@ def by_region(small):
 @pytest.mark.parametrize("text,ok", [
     ("South is highest at 700, or 65.4% of the total.", True), ("South made 0.7k.", True), ("South made 701.", False),
     ("North is highest at 250.", False), ("There are 3 regions, and South is highest.", True), ("The total was 1.1k.", True),
-    ("Revenue will reach 2,000.", False),
+    ("Revenue will reach 2,000.", False), ("South is highest at $700.", False),
 ])
 def test_critic_checks_numbers_and_names(by_region, text, ok):
     assert (check_text(text, by_region) == []) is ok
@@ -188,7 +189,7 @@ def test_chain_follows_the_settings(monkeypatch):
     monkeypatch.setattr(config, "LLM_PROVIDER", "gemini")
     monkeypatch.setattr(config, "LLM_MODEL", "")
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
-    assert [m.model for m in client.get_llm().models] == ["gemini-helium", "qwen3.5:4b"]
+    assert [m.model for m in client.get_llm().models] == ["gemini-4-hydrogen", "qwen3.5:4b"]
     monkeypatch.delenv("GEMINI_API_KEY")
     assert client.status()["model"] == "qwen3.5:4b" and "not set" in client.status()["note"]
     monkeypatch.setattr(config, "LLM_FALLBACK", "none")
@@ -208,3 +209,29 @@ def test_a_named_column_beats_a_vague_word():
     for question, metric in (("What is the average programming score?", "programming"),
                              ("What is the average score?", "average_marks")):
         assert question_plan(question, profile)[0][0]["args"]["metric"] == metric
+
+
+def test_a_poor_llm_overview_plan_is_repaired(use_llm):
+    use_llm({"steps": [{"tool": "group_by", "args": {"group": "region", "metric": "count", "agg": "count"}},
+                       {"tool": "data_quality", "args": {}}]}, {"summary": "Here is the overview."})
+    events = list(run({"mode": "overview", "path": SALES}))
+    final = next(e for e in events if e["type"] == "final")
+    assert len(final["charts"]) >= 5
+    assert all(e["ok"] for e in events if e["type"] == "tool")
+    assert any("Dropped 1 invalid" in e.get("detail", "") for e in events)
+
+
+def test_month_to_month_growth_is_hidden_from_the_model():
+    monthly = run_tool(load_path(SALES), "trend", {"date": "order_date", "metric": "revenue"})
+    yearly = run_tool(load_path(SALES), "trend", {"date": "order_date", "metric": "revenue", "freq": "year"})
+    assert "growth" not in facts_for_llm(monthly) and "peak_period" in facts_for_llm(monthly)
+    assert "growth" in facts_for_llm(yearly)
+
+
+def test_a_model_answer_without_a_tool_is_not_trusted(use_llm):
+    use_llm({"steps": [], "reply": "There are 0 duplicate rows."}, {"summary": "There are 6 duplicate rows."})
+    final, _ = ask("How many duplicate rows are there?")
+    assert "0 duplicate" not in final["text"] and "6 duplicate rows" in final["text"]
+    use_llm({"steps": [], "reply": "Paris, population 2,100,000."})
+    final, _ = ask("What is the capital of France?")
+    assert "2,100,000" not in final["text"] and "can't match" in final["text"]

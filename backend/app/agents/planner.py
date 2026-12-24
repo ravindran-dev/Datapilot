@@ -2,11 +2,13 @@
 import json
 
 from ..llm.client import LLMError, get_llm
+from ..tools.analysis import ToolError, run_tool
 from ..tools.loader import load_path
 from . import rules
 from .prompts import PLANNER, schema_text
 from .state import Plan, State
 from .trace import emit, traced
+from .visualizer import chart_for
 
 
 def sample_rows(path: str) -> list[dict]:
@@ -36,6 +38,38 @@ def llm_plan(llm, state: State) -> Plan:
     return plan
 
 
+OVERVIEW_CHARTS = 5
+
+
+def repair_overview(steps: list[dict], state: State) -> tuple[list[dict], int]:
+    """A dashboard must not depend on the model getting every call right. Drop the steps that
+    cannot run, then top up from the built-in plan until there is enough to show."""
+    df = load_path(state["path"])
+    good, dropped, charts = [], 0, 0
+
+    def add(step) -> bool:
+        nonlocal charts
+        try:
+            result = run_tool(df, step["tool"], step["args"])
+        except ToolError:
+            return False
+        if step not in good:
+            good.append(step)
+            charts += chart_for({**result, "id": "r0"}) is not None
+        return True
+
+    for step in steps:
+        dropped += not add(step)
+    for step in rules.overview_plan(state["profile"])[0]:
+        if charts >= OVERVIEW_CHARTS or len(good) >= 8:
+            break
+        same = any(s["tool"] == step["tool"] and s["args"].get("group") == step["args"].get("group") for s in good)
+        if not same:
+            add(step)
+    good.sort(key=lambda s: s["tool"] in ("data_quality", "describe"))  # lead with findings, not housekeeping
+    return good, dropped
+
+
 @traced("Planner", "Choosing which tools to run")
 def planner(state: State):
     question, llm = state.get("question", ""), get_llm()
@@ -46,6 +80,14 @@ def planner(state: State):
             plan, source = llm_plan(llm, state), llm.model
         except LLMError as exc:
             emit("notice", message=f"AI model unavailable: {exc}. Using built-in rules for this step.")
+    if plan is not None and not plan.steps:
+        # The model wants to answer without running a tool. Its words have not been checked, so
+        # first see whether the rules can compute it, and never show a number it made up.
+        steps, why, reply = rules.question_plan(question, state["profile"], state.get("last_steps"))
+        if steps:
+            plan, source = Plan(reasoning=why, steps=steps), "built-in rules"
+        elif any(ch.isdigit() for ch in plan.reply):
+            plan = Plan(reasoning=why, reply=reply)
     if plan is None:
         if state["mode"] == "overview":
             steps, why = rules.overview_plan(state["profile"])
@@ -56,6 +98,14 @@ def planner(state: State):
         else:
             steps, why, reply = rules.question_plan(question, state["profile"], state.get("last_steps"))
         plan = Plan(reasoning=why, steps=steps, reply=reply)
+    note = ""
+    if source != "built-in rules" and state["mode"] == "overview":
+        before = [s.model_dump() for s in plan.steps]
+        steps, dropped = repair_overview(before, state)
+        added = len(steps) - (len(before) - dropped)
+        if dropped or added:
+            note = f" Dropped {dropped} invalid and added {added} standard steps."
+        plan = Plan(reasoning=plan.reasoning, steps=steps)
     tools = ", ".join(dict.fromkeys(s.tool for s in plan.steps)) or "no tools needed"
     return {"plan": plan.model_dump(), "problems": [], "retry_target": ""}, \
-        f"{plan.reasoning or 'Plan ready.'} Tools: {tools}", inputs | {"planned by": source}
+        f"{plan.reasoning or 'Plan ready.'} Tools: {tools}{note}", inputs | {"planned by": source}

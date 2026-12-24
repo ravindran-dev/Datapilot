@@ -147,3 +147,8 @@ def test_reads_semicolons_excel_and_day_first_dates():
 def test_bad_files_get_friendly_errors(raw, name, message):
     with pytest.raises(DataFileError, match=message):
         parse_bytes(raw, name)
+
+
+def test_total_counts_rows_that_have_no_group(sales):
+    f = run_tool(sales, "group_by", {"group": "channel", "metric": "profit"})["facts"]
+    assert f["total"] == round(sales["profit"].sum(), 2)

@@ -190,6 +190,11 @@ def group_by(df: pd.DataFrame, a: S.GroupByArgs) -> dict:
     whole = totals.sum() if additive and (ranked >= 0).all() else 0
     if len(ranked) > MAX_GROUPS and whole:
         whole = ranked.sum()
+    if whole and not ordered:
+        blank = int(df[group].isna().sum())
+        if blank:  # shares and totals are of all rows, including those with no group
+            whole = reduce(df, metric, a.agg)
+            notes.append(f"{blank} rows have no {pretty(group)} recorded, so the groups do not add up to the total.")
     if split:
         order_split = list(reduce(df.groupby(df[split], observed=True), metric, a.agg)
                            .sort_values(ascending=False).index[:8])
@@ -396,4 +401,4 @@ def run_tool(df: pd.DataFrame, name: str, args: dict) -> dict:
         raise
     except (ValueError, TypeError, KeyError, OverflowError) as exc:
         raise ToolError(f"{name} could not run: {exc}") from exc
-    return {"tool": name, "args": parsed.model_dump(exclude_defaults=True), **out}
+    return {"tool": name, "args": parsed.model_dump(exclude_defaults=True, exclude_none=True), **out}

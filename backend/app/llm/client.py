@@ -21,7 +21,7 @@ from .. import config
 T = TypeVar("T", bound=BaseModel)
 
 # Defaults checked against each provider's documentation in December 2026. Override with LLM_MODEL.
-DEFAULT_MODELS = {"gemini": "gemini-helium", "groq": "openai/gpt-oss-120b", "ollama": "qwen3.5:4b"}
+DEFAULT_MODELS = {"gemini": "gemini-4-hydrogen", "groq": "openai/gpt-oss-120b", "ollama": "qwen3.5:4b"}
 
 
 class LLMError(RuntimeError):
@@ -44,7 +44,7 @@ class LLM:
                     {"x-goog-api-key": self._key},
                     {"systemInstruction": {"parts": [{"text": system}]},
                      "contents": [{"role": "user", "parts": [{"text": user}]}],
-                     "generationConfig": {"responseMimeType": "application/json"}})
+                     "generationConfig": {"responseMimeType": "application/json", **self._thinking()}})
         if self.provider == "groq":
             return ("https://api.groq.com/openai/v1/chat/completions", {"Authorization": f"Bearer {self._key}"},
                     {"model": self.model, "messages": messages, "temperature": 0.1,
@@ -52,6 +52,11 @@ class LLM:
         return (os.getenv("OLLAMA_URL", "http://localhost:11434") + "/api/chat", {},
                 {"model": self.model, "messages": messages, "format": "json", "stream": False, "think": False,
                  "options": {"temperature": 0.1, "num_ctx": 8192}})
+
+    def _thinking(self) -> dict:
+        """Gemini 3 and newer think deeply by default. Our tasks are short, so ask for less and answer sooner."""
+        level = config.GEMINI_THINKING
+        return {"thinkingConfig": {"thinkingLevel": level}} if level and "-2." not in self.model else {}
 
     def _text(self, data: dict) -> str:
         if self.provider == "gemini":

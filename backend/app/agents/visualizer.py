@@ -62,7 +62,7 @@ def chart_for(r: dict) -> dict | None:
         gaps = sorted((x for x in rows if x["missing"]), key=lambda x: -x["missing"])
         if not gaps:
             return None
-        cats, series = [x["column"] for x in gaps], [{"name": "missing values", "data": [x["missing"] for x in gaps]}]
+        cats, series = [pretty(x["column"]) for x in gaps], [{"name": "missing values", "data": [x["missing"] for x in gaps]}]
         kind, options, measure = "hbar", ["hbar", "bar"], "missing values"
         spec["title"] = "Missing values by column"
     if len(series) > MAX_SERIES:

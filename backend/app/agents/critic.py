@@ -45,6 +45,9 @@ def check_text(text: str, results: list[dict]) -> list[str]:
     known |= {float(len(r["rows"])) for r in results}
     wrong = [t.strip() for t in NUMBER.findall(text) if not supported(t.strip(), known)]
     problems = [f"the number {n} is not in the results" for n in dict.fromkeys(wrong)]
+    data = str([r["rows"] for r in results])
+    problems += [f"the data does not say the currency is {sign}" for sign in "$€£₹"
+                 if sign in text and sign not in data]
     if len(results) == 1:  # "South is highest" must name the group that really is highest
         f, up = results[0]["facts"], not results[0]["args"].get("ascending")
         top = f.get("fastest_label") or (f.get("top_label") if up else None)

@@ -305,7 +305,8 @@ def suggestions(profile: dict) -> list[str]:
     out = []
     if metrics:
         main = pretty(metrics[0])
-        measure = label(metrics[0], default_agg(metrics[0])).lower()
+        measure = label(metrics[0], default_agg(metrics[0]))
+        measure = measure[0].lower() + measure[1:]  # keep units such as °C as written
         if groups:
             out.append(f"Which {pretty(groups[0])} has the highest {measure}?")
             if dates and span_days(profile, dates[0]) >= 700:
